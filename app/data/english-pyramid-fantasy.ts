@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Jon\'s Chelsea shipped three at the City Ground and still somehow scored twice, which is the football equivalent of turning up late, pissing in the plant pot, then asking for a medal. Forest 3-2 Chelsea. Minus 1 for the sieve. Jon is on 481 and still top, which feels illegal.\n\nDave\'s Scunthorpe United battered Wealdstone 4-1 at home like they owed them rent. Plus 3 for the win, plus 1 for the goal glut. Dave is on 325 and remains the human speed bump at the bottom.\n\nAsh watched Wealdstone get done 4-1 away (minus 1 for conceding a hatful) then Southampton blanked Middlesbrough 2-0 at home for plus 4. Net plus 3 on the night. Ash is on 400, still mid-table mediocrity with better PR.\n\nBen\'s Middlesbrough turned up at St Mary\'s, did fuck all, lost 2-0, and banked a heroic zero. Ben is on 429.\n\nScott (442), Chris (422) and Nest (364) sat this Friday out like they had better things on. They did not. Table: Jon 481, Scott 442, Ben 429, Chris 422, Ash 400, Nest 364, Dave 325.';
+  'Scott\'s Crawley Town served up a boring 0-0 against Exeter City. Minus 1 for the 0-0, net minus 1. Then Wolves served up a boring 0-0 against Lincoln City. Minus 1 for the 0-0, net minus 1. Scott is on 440.\n\nBen\'s Notts County served up a boring 0-0 against MK Dons. Minus 1 for the 0-0, plus 1 for the red, net zero. Then Barrow won 2-1 at Woking. Plus 4 for the away win, net plus 4. Ben is on 433.\n\nChris\'s Aldershot Town won 1-0 at AFC Fylde. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Lincoln City served up a boring 0-0 against Wolves. Minus 1 for the 0-0, net minus 1. Chris is on 426.\n\nAsh\'s MK Dons served up a boring 0-0 against Notts County. Minus 1 for the 0-0, net minus 1. Then Preston North End drew 1-1 with Norwich City. Plus 1 for the draw, net plus 1. Ash is on 400.\n\nNest\'s Blackburn Rovers beat Charlton Athletic 1-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, plus 1 for the red, net plus 5. Then Bristol Rovers lost 3-1 at home to Tranmere Rovers. No win points, minus 1 for leaking three, net minus 1. Nest is on 368.\n\nDave\'s Charlton Athletic lost 1-0 at Blackburn Rovers. No win points, net zero. Then Tranmere Rovers won 3-1 at Bristol Rovers. Plus 4 for the away win, plus 1 for three or more, net plus 5. Then Cambridge United won 2-1 at Peterborough United. Plus 4 for the away win, net plus 4. Dave is on 334.\n\nJon still leads on 481 without a club kicking a ball.\n\nTable: Jon 481, Scott 440, Ben 433, Chris 426, Ash 400, Nest 368, Dave 334.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -13284,6 +13284,105 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayTeam: { name: 'Middlesbrough', tla: 'MID' },
     homeGoals: 2,
     awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-11-28-blk-cha',
+    utcDate: '2026-11-28T12:30Z',
+    homeTeam: { name: 'Blackburn Rovers', tla: 'BLK' },
+    awayTeam: { name: 'Charlton Athletic', tla: 'CHA' },
+    homeGoals: 1,
+    awayGoals: 0,
+    homeRedCards: 1,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-11-28-brst-trn',
+    utcDate: '2026-11-28T12:30Z',
+    homeTeam: { name: 'Bristol Rovers', tla: 'BRST' },
+    awayTeam: { name: 'Tranmere Rovers', tla: 'TRN' },
+    homeGoals: 1,
+    awayGoals: 3,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-11-28-exe-cra',
+    utcDate: '2026-11-28T12:30Z',
+    homeTeam: { name: 'Exeter City', tla: 'EXE' },
+    awayTeam: { name: 'Crawley Town', tla: 'CRA' },
+    homeGoals: 0,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result and red cards (ESPN + FotMob). */
+    id: '2026-11-28-fyl-ald',
+    utcDate: '2026-11-28T12:30Z',
+    homeTeam: { name: 'AFC Fylde', tla: 'FYL' },
+    awayTeam: { name: 'Aldershot Town', tla: 'ALD' },
+    homeGoals: 0,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-11-28-lin-wol',
+    utcDate: '2026-11-28T12:30Z',
+    homeTeam: { name: 'Lincoln City', tla: 'LIN' },
+    awayTeam: { name: 'Wolverhampton Wanderers', tla: 'WOL' },
+    homeGoals: 0,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-11-28-mkd-nco',
+    utcDate: '2026-11-28T12:30Z',
+    homeTeam: { name: 'Milton Keynes Dons', tla: 'MKD' },
+    awayTeam: { name: 'Notts County', tla: 'NCO' },
+    homeGoals: 0,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 1,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-11-28-pet-cam',
+    utcDate: '2026-11-28T12:30Z',
+    homeTeam: { name: 'Peterborough United', tla: 'PET' },
+    awayTeam: { name: 'Cambridge United', tla: 'CAM' },
+    homeGoals: 1,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-11-28-pne-nor',
+    utcDate: '2026-11-28T12:30Z',
+    homeTeam: { name: 'Preston North End', tla: 'PNE' },
+    awayTeam: { name: 'Norwich City', tla: 'NOR' },
+    homeGoals: 1,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 1,
+  },
+  {
+    /** Verified final result and red cards (ESPN + FotMob). */
+    id: '2026-11-28-wok-brw',
+    utcDate: '2026-11-28T12:30Z',
+    homeTeam: { name: 'Woking', tla: 'WOK' },
+    awayTeam: { name: 'Barrow', tla: 'BRW' },
+    homeGoals: 1,
+    awayGoals: 2,
     homeRedCards: 0,
     awayRedCards: 0,
   },
