@@ -13299,7 +13299,7 @@ export type EnglishPyramidFixture = {
   postponed?: boolean;
 };
 
-/** Sweepstake fixtures for all 98 clubs (PL → NL South; title + survival drafts). ESPN covers PL→NL; NL North/South from Football Web Pages. League matches only — cup ties excluded. Fetched 2026-11-25 via npm run english-pyramid:fetch-fixtures. */
+/** Sweepstake fixtures for all 98 clubs (PL → NL South; title + survival drafts). ESPN covers PL→NL; NL North/South from Football Web Pages. League matches only — cup ties excluded. Fetched 2026-11-28 via npm run english-pyramid:fetch-fixtures. */
 export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
   {
     id: '2026-08-08-bil-dov',
@@ -19378,14 +19378,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Chester FC', tla: 'CHF' },
   },
   {
-    id: '2026-11-17-ssh-hbo',
-    utcDate: '2026-11-17T19:45:00Z',
-    homeTeam: { name: 'South Shields', tla: 'SSH' },
-    awayTeam: { name: 'Harborough Town', tla: 'HBO' },
-    /** League match postponed — no ledger result until it is rearranged. */
-    postponed: true,
-  },
-  {
     id: '2026-11-17-ton-chu',
     utcDate: '2026-11-17T19:45:00Z',
     homeTeam: { name: 'Tonbridge Angels', tla: 'TON' },
@@ -20974,12 +20966,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Dorking Wanderers', tla: 'DOR' },
   },
   {
-    id: '2026-12-08-dov-bil',
-    utcDate: '2026-12-08T19:45:00Z',
-    homeTeam: { name: 'Dover Athletic', tla: 'DOV' },
-    awayTeam: { name: 'Billericay Town', tla: 'BIL' },
-  },
-  {
     id: '2026-12-08-hbo-klt',
     utcDate: '2026-12-08T19:45:00Z',
     homeTeam: { name: 'Harborough Town', tla: 'HBO' },
@@ -21002,12 +20988,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2026-12-08T19:45:00Z',
     homeTeam: { name: 'Horsham', tla: 'HOR' },
     awayTeam: { name: 'Torquay United', tla: 'TOR' },
-  },
-  {
-    id: '2026-12-08-hrb-sby',
-    utcDate: '2026-12-08T19:45:00Z',
-    homeTeam: { name: 'Hampton & Richmond Borough', tla: 'HRB' },
-    awayTeam: { name: 'Salisbury', tla: 'SBY' },
   },
   {
     id: '2026-12-08-mac-mar',
@@ -22882,6 +22862,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Manchester United', tla: 'MUN' },
   },
   {
+    id: '2027-01-02-wea-ald',
+    utcDate: '2027-01-02T13:00Z',
+    homeTeam: { name: 'Wealdstone', tla: 'WEA' },
+    awayTeam: { name: 'Aldershot Town', tla: 'ALD' },
+  },
+  {
     id: '2027-01-02-aft-tru',
     utcDate: '2027-01-02T15:00:00Z',
     homeTeam: { name: 'AFC Totton', tla: 'AFT' },
@@ -23108,12 +23094,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-01-02T15:00Z',
     homeTeam: { name: 'Tamworth', tla: 'TAM' },
     awayTeam: { name: 'Gateshead', tla: 'GAT' },
-  },
-  {
-    id: '2027-01-02-wea-ald',
-    utcDate: '2027-01-02T15:00Z',
-    homeTeam: { name: 'Wealdstone', tla: 'WEA' },
-    awayTeam: { name: 'Aldershot Town', tla: 'ALD' },
   },
   {
     id: '2027-01-02-wok-scu',
@@ -23914,10 +23894,28 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Leeds United', tla: 'LEE' },
   },
   {
+    id: '2027-01-19-dov-bil',
+    utcDate: '2027-01-19T19:45:00Z',
+    homeTeam: { name: 'Dover Athletic', tla: 'DOV' },
+    awayTeam: { name: 'Billericay Town', tla: 'BIL' },
+  },
+  {
+    id: '2027-01-19-hrb-sby',
+    utcDate: '2027-01-19T19:45:00Z',
+    homeTeam: { name: 'Hampton & Richmond Borough', tla: 'HRB' },
+    awayTeam: { name: 'Salisbury', tla: 'SBY' },
+  },
+  {
     id: '2027-01-19-spt-heb',
     utcDate: '2027-01-19T19:45:00Z',
     homeTeam: { name: 'Southport', tla: 'SPT' },
     awayTeam: { name: 'Hebburn Town', tla: 'HEB' },
+  },
+  {
+    id: '2027-01-19-ssh-hbo',
+    utcDate: '2027-01-19T19:45:00Z',
+    homeTeam: { name: 'South Shields', tla: 'SSH' },
+    awayTeam: { name: 'Harborough Town', tla: 'HBO' },
   },
   {
     id: '2027-01-19-acc-yor',
