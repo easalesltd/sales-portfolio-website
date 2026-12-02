@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Jon\'s Stockport County won 2-0 at Mansfield Town. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Newport County drew 2-2 with Walsall. Plus 1 for the draw, net plus 1. Then Oxford United beat Wednesday 2-1 at home. Plus 3 for the home win, net plus 3. Jon is on 493.\n\nScott\'s Luton Town won 2-0 at Blackpool. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Burton Albion drew 1-1 with Wigan Athletic. Plus 1 for the draw, net plus 1. Then Chesterfield beat Exeter City 1-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Then Crawley Town lost 3-0 at home to Port Vale. No win points, minus 1 for leaking three, net minus 1. Scott is on 484.\n\nChris\'s Barnet beat Rotherham United 3-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, plus 1 for three or more, net plus 5. Then Cheltenham Town lost 2-1 at home to Rochdale. No win points, net zero. Then AFC Wimbledon drew 1-1 with Notts County. Plus 1 for the draw, net plus 1. Then Wednesday lost 2-1 at Oxford United. No win points, net zero. Chris is on 460.\n\nBen\'s Grimsby Town beat Colchester United 2-1 at home. Plus 3 for the home win, net plus 3. Then Huddersfield Town beat Stevenage 1-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Then Notts County drew 1-1 with AFC Wimbledon. Plus 1 for the draw, net plus 1. Then Fleetwood Town won 1-0 at Northampton Town. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Coventry City beat Ipswich 2-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Ben is on 456.\n\nAsh\'s Leyton Orient beat Peterborough United 2-1 at home. Plus 3 for the home win, net plus 3. Then MK Dons drew 1-1 with Bradford City. Plus 1 for the draw, net plus 1. Then York City beat Shrewsbury Town 4-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Shrewsbury Town lost 4-1 at York City. No win points, minus 1 for leaking three, net minus 1. Ash is on 419.\n\nNest\'s Accrington Stanley lost 2-0 at home to Crewe Alexandra. No win points, net zero. Then Leicester lost 3-0 at Cambridge United. No win points, minus 1 for leaking three, net minus 1. Then Bristol Rovers served up a boring 0-0 against Oldham Athletic. Minus 1 for the 0-0, net minus 1. Then Bromley drew 2-2 with Plymouth Argyle. Plus 1 for the draw, net plus 1. Nest is on 384.\n\nDave\'s Cambridge United beat Leicester 3-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, plus 1 for three or more, net plus 5. Then Port Vale won 3-0 at Crawley Town. Plus 4 for the away win, plus 1 for the clean sheet, plus 1 for three or more, net plus 6. Then Plymouth Argyle drew 2-2 with Bromley. Plus 1 for the draw, net plus 1. Then Ipswich lost 2-0 at Coventry City. No win points, net zero. Dave is on 363.\n\nTable: Jon 493, Scott 484, Chris 460, Ben 456, Ash 419, Nest 384, Dave 363.';
+  'Nest\'s Harborough Town stopped playing like a wet leaflet and beat Radcliffe 3-0 at home. Home win, shutout, three in the net. That is 5 points, and the straight red shown to Radcliffe does nothing for her because it was not her lot getting marched. Nest is on 389.\n\nDave\'s Marine beat Bedford Town 2-1 at home in the sort of mud-fight Crosby specialises in. No clean sheet, no three-goal sweetener, just a home win worth 3. Dave is on 366 and still propping the table up with his face.\n\nJon\'s Bedford Town were the ones trudging off after that 2-1, which is worth precisely nothing. Macclesfield did not even get changed: Southport postponed them because a burst pipe took the water out of the ground. Jon stays top on 493, bone dry, while everyone else argues with a plumber.\n\nScott is parked on 484. Chris is on 460. Ben is on 456. Ash is on 419. None of that lot had a National League North club in this late post, so they can keep their opinions in their pockets.\n\nTable: Jon 493, Scott 484, Chris 460, Ben 456, Ash 419, Nest 389, Dave 366.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -14276,6 +14276,28 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     homeRedCards: 0,
     awayRedCards: 0,
   },
+  {
+    /** Verified final result (Radcliffe FC report, Harborough Mail, Sporting Life, FWP vidiprinter). Callum McFadzean straight red for Radcliffe. */
+    id: '2026-12-01-hbo-rad',
+    utcDate: '2026-12-01T19:45:00Z',
+    homeTeam: { name: 'Harborough Town', tla: 'HBO' },
+    awayTeam: { name: 'Radcliffe', tla: 'RAD' },
+    homeGoals: 3,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 1,
+  },
+  {
+    /** Verified final result (Marine FC, Bedford Independent, Sporting Life). No dismissals. */
+    id: '2026-12-01-mar-bed',
+    utcDate: '2026-12-01T19:45:00Z',
+    homeTeam: { name: 'Marine', tla: 'MAR' },
+    awayTeam: { name: 'Bedford Town', tla: 'BED' },
+    homeGoals: 2,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
 ];
 
 export type EnglishPyramidFixture = {
@@ -21469,6 +21491,8 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2026-12-01T19:45:00Z',
     homeTeam: { name: 'Southport', tla: 'SPT' },
     awayTeam: { name: 'Macclesfield', tla: 'MAC' },
+    /** Postponed 1 Dec 2026: burst pipe, no water at Southport. No rearranged date yet. */
+    postponed: true,
   },
   {
     id: '2026-12-01-acc-cax',
