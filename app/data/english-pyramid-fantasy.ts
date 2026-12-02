@@ -14057,7 +14057,7 @@ export type EnglishPyramidFixture = {
   postponed?: boolean;
 };
 
-/** Sweepstake fixtures for all 98 clubs (PL → NL South; title + survival drafts). ESPN covers PL→NL; NL North/South from Football Web Pages. League matches only — cup ties excluded. Fetched 2026-11-28 via npm run english-pyramid:fetch-fixtures. */
+/** Sweepstake fixtures for all 98 clubs (PL → NL South; title + survival drafts). ESPN covers PL→NL; NL North/South from Football Web Pages. League matches only — cup ties excluded. Fetched 2026-12-02 via npm run english-pyramid:fetch-fixtures. */
 export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
   {
     id: '2026-08-08-bil-dov',
@@ -21596,14 +21596,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Birmingham City', tla: 'BIR' },
   },
   {
-    id: '2026-12-05-kid-scu',
-    utcDate: '2026-12-05T15:00Z',
-    homeTeam: { name: 'Kidderminster Harriers', tla: 'KID' },
-    awayTeam: { name: 'Scunthorpe United', tla: 'SCU' },
-    /** League match postponed — no ledger result until it is rearranged. */
-    postponed: true,
-  },
-  {
     id: '2026-12-05-lee-ips',
     utcDate: '2026-12-05T15:00Z',
     homeTeam: { name: 'Leeds United', tla: 'LEE' },
@@ -24278,6 +24270,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-01-12T19:45:00Z',
     homeTeam: { name: 'Walton & Hersham', tla: 'WAH' },
     awayTeam: { name: 'Dover Athletic', tla: 'DOV' },
+  },
+  {
+    id: '2027-01-12-kid-scu',
+    utcDate: '2027-01-12T19:45Z',
+    homeTeam: { name: 'Kidderminster Harriers', tla: 'KID' },
+    awayTeam: { name: 'Scunthorpe United', tla: 'SCU' },
   },
   {
     id: '2027-01-12-nco-blp',
