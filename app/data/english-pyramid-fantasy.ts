@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Nest\'s Harborough Town stopped playing like a wet leaflet and beat Radcliffe 3-0 at home. Home win, shutout, three in the net. That is 5 points, and the straight red shown to Radcliffe does nothing for her because it was not her lot getting marched. Nest is on 389.\n\nDave\'s Marine beat Bedford Town 2-1 at home in the sort of mud-fight Crosby specialises in. No clean sheet, no three-goal sweetener, just a home win worth 3. Dave is on 366 and still propping the table up with his face.\n\nJon\'s Bedford Town were the ones trudging off after that 2-1, which is worth precisely nothing. Macclesfield did not even get changed: Southport postponed them because a burst pipe took the water out of the ground. Jon stays top on 493, bone dry, while everyone else argues with a plumber.\n\nScott is parked on 484. Chris is on 460. Ben is on 456. Ash is on 419. None of that lot had a National League North club in this late post, so they can keep their opinions in their pockets.\n\nTable: Jon 493, Scott 484, Chris 460, Ben 456, Ash 419, Nest 389, Dave 366.';
+  'Jon\'s Chelsea beat Palace 2-1 at home. Plus 3 for the home win, net plus 3. Jon is on 496.\n\nScott\'s Hull City drew 1-1 with Forest. Plus 1 for the draw, net plus 1. Then Arsenal drew 1-1 with Brentford. Plus 1 for the draw, net plus 1. Scott is on 486.\n\nChris\'s Palace lost 2-1 at Chelsea. No win points, net zero. Then Newcastle beat United 2-1 at home. Plus 3 for the home win, net plus 3. Chris is on 463.\n\nBen\'s Liverpool beat Sunderland 2-1 at home. Plus 3 for the home win, net plus 3. Ben is on 459.\n\nAsh\'s Sunderland lost 2-1 at Liverpool. No win points, net zero. Then United lost 2-1 at Newcastle. No win points, net zero. Ash is on 419.\n\nNest\'s Leeds United lost 2-0 at City. No win points, net zero. Then Villa beat Everton 2-1 at home. Plus 3 for the home win, net plus 3. Nest is on 392.\n\nDave\'s City beat Leeds United 2-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Dave is on 370.\n\nTable: Jon 496, Scott 486, Chris 463, Ben 459, Ash 419, Nest 392, Dave 370.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -14293,6 +14293,83 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     utcDate: '2026-12-01T19:45:00Z',
     homeTeam: { name: 'Marine', tla: 'MAR' },
     awayTeam: { name: 'Bedford Town', tla: 'BED' },
+    homeGoals: 2,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-02-che-cry',
+    utcDate: '2026-12-02T19:30Z',
+    homeTeam: { name: 'Chelsea', tla: 'CHE' },
+    awayTeam: { name: 'Crystal Palace', tla: 'CRY' },
+    homeGoals: 2,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-02-hul-nfo',
+    utcDate: '2026-12-02T19:30Z',
+    homeTeam: { name: 'Hull City', tla: 'HUL' },
+    awayTeam: { name: 'Nottingham Forest', tla: 'NFO' },
+    homeGoals: 1,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-02-liv-sun',
+    utcDate: '2026-12-02T19:30Z',
+    homeTeam: { name: 'Liverpool', tla: 'LIV' },
+    awayTeam: { name: 'Sunderland', tla: 'SUN' },
+    homeGoals: 2,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-02-mci-lee',
+    utcDate: '2026-12-02T19:30Z',
+    homeTeam: { name: 'Manchester City', tla: 'MCI' },
+    awayTeam: { name: 'Leeds United', tla: 'LEE' },
+    homeGoals: 2,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-02-avl-eve',
+    utcDate: '2026-12-02T20:15Z',
+    homeTeam: { name: 'Aston Villa', tla: 'AVL' },
+    awayTeam: { name: 'Everton', tla: 'EVE' },
+    homeGoals: 2,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-02-bre-ars',
+    utcDate: '2026-12-02T20:15Z',
+    homeTeam: { name: 'Brentford', tla: 'BRE' },
+    awayTeam: { name: 'Arsenal', tla: 'ARS' },
+    homeGoals: 1,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-02-new-mun',
+    utcDate: '2026-12-02T20:15Z',
+    homeTeam: { name: 'Newcastle United', tla: 'NEW' },
+    awayTeam: { name: 'Manchester United', tla: 'MUN' },
     homeGoals: 2,
     awayGoals: 1,
     homeRedCards: 0,
