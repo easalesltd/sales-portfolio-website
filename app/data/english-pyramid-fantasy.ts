@@ -14310,7 +14310,7 @@ export type EnglishPyramidFixture = {
   postponed?: boolean;
 };
 
-/** Sweepstake fixtures for all 98 clubs (PL → NL South; title + survival drafts). ESPN covers PL→NL; NL North/South from Football Web Pages. League matches only — cup ties excluded. Fetched 2026-12-02 via npm run english-pyramid:fetch-fixtures. */
+/** Sweepstake fixtures for all 98 clubs (PL → NL South; title + survival drafts). ESPN covers PL→NL; NL North/South from Football Web Pages. League matches only — cup ties excluded. Fetched 2026-12-03 via npm run english-pyramid:fetch-fixtures. */
 export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
   {
     id: '2026-08-08-bil-dov',
@@ -21491,7 +21491,7 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2026-12-01T19:45:00Z',
     homeTeam: { name: 'Southport', tla: 'SPT' },
     awayTeam: { name: 'Macclesfield', tla: 'MAC' },
-    /** Postponed 1 Dec 2026: burst pipe, no water at Southport. No rearranged date yet. */
+    /** League match postponed — no ledger result until it is rearranged. */
     postponed: true,
   },
   {
@@ -21733,14 +21733,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2026-12-05T15:00:00Z',
     homeTeam: { name: 'Dagenham & Redbridge', tla: 'DAG' },
     awayTeam: { name: 'Folkestone Invicta', tla: 'FOL' },
-  },
-  {
-    id: '2026-12-05-dov-hem',
-    utcDate: '2026-12-05T15:00:00Z',
-    homeTeam: { name: 'Dover Athletic', tla: 'DOV' },
-    awayTeam: { name: 'Hemel Hempstead Town', tla: 'HEM' },
-    /** League match postponed — no ledger result until it is rearranged. */
-    postponed: true,
   },
   {
     id: '2026-12-05-ebb-tor',
@@ -26141,6 +26133,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Manchester United', tla: 'MUN' },
   },
   {
+    id: '2027-02-02-dov-hem',
+    utcDate: '2027-02-02T19:45:00Z',
+    homeTeam: { name: 'Dover Athletic', tla: 'DOV' },
+    awayTeam: { name: 'Hemel Hempstead Town', tla: 'HEM' },
+  },
+  {
     id: '2027-02-02-lut-cam',
     utcDate: '2027-02-02T19:45Z',
     homeTeam: { name: 'Luton Town', tla: 'LUT' },
@@ -26159,6 +26157,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Barnet', tla: 'BAR' },
   },
   {
+    id: '2027-02-05-alt-sol',
+    utcDate: '2027-02-05T19:45Z',
+    homeTeam: { name: 'Altrincham', tla: 'ALT' },
+    awayTeam: { name: 'Solihull Moors', tla: 'SOL' },
+  },
+  {
     id: '2027-02-05-brc-mid',
     utcDate: '2027-02-05T20:00Z',
     homeTeam: { name: 'Bristol City', tla: 'BRC' },
@@ -26175,6 +26179,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-02-06T12:30Z',
     homeTeam: { name: 'Charlton Athletic', tla: 'CHA' },
     awayTeam: { name: 'Wolverhampton Wanderers', tla: 'WOL' },
+  },
+  {
+    id: '2027-02-06-hrn-wea',
+    utcDate: '2027-02-06T12:30Z',
+    homeTeam: { name: 'Hornchurch', tla: 'HRN' },
+    awayTeam: { name: 'Wealdstone', tla: 'WEA' },
   },
   {
     id: '2027-02-06-lei-mkd',
@@ -26339,12 +26349,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Walsall', tla: 'WAL' },
   },
   {
-    id: '2027-02-06-alt-sol',
-    utcDate: '2027-02-06T15:00Z',
-    homeTeam: { name: 'Altrincham', tla: 'ALT' },
-    awayTeam: { name: 'Solihull Moors', tla: 'SOL' },
-  },
-  {
     id: '2027-02-06-ars-liv',
     utcDate: '2027-02-06T15:00Z',
     homeTeam: { name: 'Arsenal', tla: 'ARS' },
@@ -26361,12 +26365,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-02-06T15:00Z',
     homeTeam: { name: 'Birmingham City', tla: 'BIR' },
     awayTeam: { name: 'Stoke City', tla: 'STK' },
-  },
-  {
-    id: '2027-02-06-bore-std',
-    utcDate: '2027-02-06T15:00Z',
-    homeTeam: { name: 'Boreham Wood', tla: 'BORE' },
-    awayTeam: { name: 'Southend United', tla: 'STD' },
   },
   {
     id: '2027-02-06-bost-sut',
@@ -26489,12 +26487,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Gateshead', tla: 'GAT' },
   },
   {
-    id: '2027-02-06-hrn-wea',
-    utcDate: '2027-02-06T15:00Z',
-    homeTeam: { name: 'Hornchurch', tla: 'HRN' },
-    awayTeam: { name: 'Wealdstone', tla: 'WEA' },
-  },
-  {
     id: '2027-02-06-hud-cam',
     utcDate: '2027-02-06T15:00Z',
     homeTeam: { name: 'Huddersfield Town', tla: 'HUD' },
@@ -26565,6 +26557,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-02-06T15:00Z',
     homeTeam: { name: 'Wycombe Wanderers', tla: 'WYC' },
     awayTeam: { name: 'Stockport County', tla: 'STP' },
+  },
+  {
+    id: '2027-02-06-bore-std',
+    utcDate: '2027-02-06T17:30Z',
+    homeTeam: { name: 'Boreham Wood', tla: 'BORE' },
+    awayTeam: { name: 'Southend United', tla: 'STD' },
   },
   {
     id: '2027-02-07-blk-bur',
@@ -26753,6 +26751,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Manchester City', tla: 'MCI' },
   },
   {
+    id: '2027-02-12-hpl-scu',
+    utcDate: '2027-02-12T19:45Z',
+    homeTeam: { name: 'Hartlepool United', tla: 'HPL' },
+    awayTeam: { name: 'Scunthorpe United', tla: 'SCU' },
+  },
+  {
     id: '2027-02-12-bir-der',
     utcDate: '2027-02-12T20:00Z',
     homeTeam: { name: 'Birmingham City', tla: 'BIR' },
@@ -26763,6 +26767,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-02-13T12:30Z',
     homeTeam: { name: 'Bristol City', tla: 'BRC' },
     awayTeam: { name: 'Southampton', tla: 'SOU' },
+  },
+  {
+    id: '2027-02-13-fgr-sut',
+    utcDate: '2027-02-13T12:30Z',
+    homeTeam: { name: 'Forest Green Rovers', tla: 'FGR' },
+    awayTeam: { name: 'Sutton United', tla: 'SUT' },
   },
   {
     id: '2027-02-13-mil-blk',
@@ -26939,12 +26949,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Accrington Stanley', tla: 'ACC' },
   },
   {
-    id: '2027-02-13-fgr-sut',
-    utcDate: '2027-02-13T15:00Z',
-    homeTeam: { name: 'Forest Green Rovers', tla: 'FGR' },
-    awayTeam: { name: 'Sutton United', tla: 'SUT' },
-  },
-  {
     id: '2027-02-13-gat-wea',
     utcDate: '2027-02-13T15:00Z',
     homeTeam: { name: 'Gateshead', tla: 'GAT' },
@@ -26955,12 +26959,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-02-13T15:00Z',
     homeTeam: { name: 'Grimsby Town', tla: 'GRI' },
     awayTeam: { name: 'Cheltenham Town', tla: 'CHT' },
-  },
-  {
-    id: '2027-02-13-hpl-scu',
-    utcDate: '2027-02-13T15:00Z',
-    homeTeam: { name: 'Hartlepool United', tla: 'HPL' },
-    awayTeam: { name: 'Scunthorpe United', tla: 'SCU' },
   },
   {
     id: '2027-02-13-hrn-alt',
@@ -27041,12 +27039,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Bromley', tla: 'BRO' },
   },
   {
-    id: '2027-02-13-wok-car',
-    utcDate: '2027-02-13T15:00Z',
-    homeTeam: { name: 'Woking', tla: 'WOK' },
-    awayTeam: { name: 'Carlisle United', tla: 'CAR' },
-  },
-  {
     id: '2027-02-13-wol-shu',
     utcDate: '2027-02-13T15:00Z',
     homeTeam: { name: 'Wolverhampton Wanderers', tla: 'WOL' },
@@ -27075,6 +27067,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-02-13T17:30Z',
     homeTeam: { name: 'Lincoln City', tla: 'LIN' },
     awayTeam: { name: 'Preston North End', tla: 'PNE' },
+  },
+  {
+    id: '2027-02-13-wok-car',
+    utcDate: '2027-02-13T17:30Z',
+    homeTeam: { name: 'Woking', tla: 'WOK' },
+    awayTeam: { name: 'Carlisle United', tla: 'CAR' },
   },
   {
     id: '2027-02-14-cdf-bol',
@@ -27311,10 +27309,22 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Cardiff City', tla: 'CDF' },
   },
   {
+    id: '2027-02-19-wea-tam',
+    utcDate: '2027-02-19T19:45Z',
+    homeTeam: { name: 'Wealdstone', tla: 'WEA' },
+    awayTeam: { name: 'Tamworth', tla: 'TAM' },
+  },
+  {
     id: '2027-02-19-mid-bir',
     utcDate: '2027-02-19T20:00Z',
     homeTeam: { name: 'Middlesbrough', tla: 'MID' },
     awayTeam: { name: 'Birmingham City', tla: 'BIR' },
+  },
+  {
+    id: '2027-02-20-ald-brw',
+    utcDate: '2027-02-20T12:30Z',
+    homeTeam: { name: 'Aldershot Town', tla: 'ALD' },
+    awayTeam: { name: 'Barrow', tla: 'BRW' },
   },
   {
     id: '2027-02-20-cht-cra',
@@ -27339,6 +27349,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-02-20T12:30Z',
     homeTeam: { name: 'Sheffield United', tla: 'SHU' },
     awayTeam: { name: 'Stoke City', tla: 'STK' },
+  },
+  {
+    id: '2027-02-20-std-gat',
+    utcDate: '2027-02-20T12:30Z',
+    homeTeam: { name: 'Southend United', tla: 'STD' },
+    awayTeam: { name: 'Gateshead', tla: 'GAT' },
   },
   {
     id: '2027-02-20-wba-wol',
@@ -27473,12 +27489,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Barnet', tla: 'BAR' },
   },
   {
-    id: '2027-02-20-ald-brw',
-    utcDate: '2027-02-20T15:00Z',
-    homeTeam: { name: 'Aldershot Town', tla: 'ALD' },
-    awayTeam: { name: 'Barrow', tla: 'BRW' },
-  },
-  {
     id: '2027-02-20-alt-fyl',
     utcDate: '2027-02-20T15:00Z',
     homeTeam: { name: 'Altrincham', tla: 'ALT' },
@@ -27593,12 +27603,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Newport County', tla: 'NWP' },
   },
   {
-    id: '2027-02-20-har-bore',
-    utcDate: '2027-02-20T15:00Z',
-    homeTeam: { name: 'Harrogate Town', tla: 'HAR' },
-    awayTeam: { name: 'Boreham Wood', tla: 'BORE' },
-  },
-  {
     id: '2027-02-20-hud-mnf',
     utcDate: '2027-02-20T15:00Z',
     homeTeam: { name: 'Huddersfield Town', tla: 'HUD' },
@@ -27683,12 +27687,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Wrexham', tla: 'WXM' },
   },
   {
-    id: '2027-02-20-std-gat',
-    utcDate: '2027-02-20T15:00Z',
-    homeTeam: { name: 'Southend United', tla: 'STD' },
-    awayTeam: { name: 'Gateshead', tla: 'GAT' },
-  },
-  {
     id: '2027-02-20-sun-eve',
     utcDate: '2027-02-20T15:00Z',
     homeTeam: { name: 'Sunderland', tla: 'SUN' },
@@ -27719,12 +27717,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Gillingham', tla: 'GIL' },
   },
   {
-    id: '2027-02-20-wea-tam',
-    utcDate: '2027-02-20T15:00Z',
-    homeTeam: { name: 'Wealdstone', tla: 'WEA' },
-    awayTeam: { name: 'Tamworth', tla: 'TAM' },
-  },
-  {
     id: '2027-02-20-wor-hpl',
     utcDate: '2027-02-20T15:00Z',
     homeTeam: { name: 'Worthing', tla: 'WOR' },
@@ -27735,6 +27727,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-02-20T15:00Z',
     homeTeam: { name: 'Wycombe Wanderers', tla: 'WYC' },
     awayTeam: { name: 'Leyton Orient', tla: 'LEY' },
+  },
+  {
+    id: '2027-02-20-har-bore',
+    utcDate: '2027-02-20T17:30Z',
+    homeTeam: { name: 'Harrogate Town', tla: 'HAR' },
+    awayTeam: { name: 'Boreham Wood', tla: 'BORE' },
   },
   {
     id: '2027-02-21-whu-mil',
@@ -27929,10 +27927,22 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Worthing', tla: 'WOR' },
   },
   {
+    id: '2027-02-26-tam-hal',
+    utcDate: '2027-02-26T19:45Z',
+    homeTeam: { name: 'Tamworth', tla: 'TAM' },
+    awayTeam: { name: 'FC Halifax Town', tla: 'HAL' },
+  },
+  {
     id: '2027-02-26-bir-wba',
     utcDate: '2027-02-26T20:00Z',
     homeTeam: { name: 'Birmingham City', tla: 'BIR' },
     awayTeam: { name: 'West Bromwich Albion', tla: 'WBA' },
+  },
+  {
+    id: '2027-02-27-ald-kid',
+    utcDate: '2027-02-27T12:30Z',
+    homeTeam: { name: 'Aldershot Town', tla: 'ALD' },
+    awayTeam: { name: 'Kidderminster Harriers', tla: 'KID' },
   },
   {
     id: '2027-02-27-bar-wal',
@@ -27951,6 +27961,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-02-27T12:30Z',
     homeTeam: { name: 'Cambridge United', tla: 'CAM' },
     awayTeam: { name: 'Peterborough United', tla: 'PET' },
+  },
+  {
+    id: '2027-02-27-hrn-car',
+    utcDate: '2027-02-27T12:30Z',
+    homeTeam: { name: 'Hornchurch', tla: 'HRN' },
+    awayTeam: { name: 'Carlisle United', tla: 'CAR' },
   },
   {
     id: '2027-02-27-oxf-lut',
@@ -28091,12 +28107,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Port Vale', tla: 'PVL' },
   },
   {
-    id: '2027-02-27-ald-kid',
-    utcDate: '2027-02-27T15:00Z',
-    homeTeam: { name: 'Aldershot Town', tla: 'ALD' },
-    awayTeam: { name: 'Kidderminster Harriers', tla: 'KID' },
-  },
-  {
     id: '2027-02-27-alt-bost',
     utcDate: '2027-02-27T15:00Z',
     homeTeam: { name: 'Altrincham', tla: 'ALT' },
@@ -28199,12 +28209,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Sutton United', tla: 'SUT' },
   },
   {
-    id: '2027-02-27-hrn-car',
-    utcDate: '2027-02-27T15:00Z',
-    homeTeam: { name: 'Hornchurch', tla: 'HRN' },
-    awayTeam: { name: 'Carlisle United', tla: 'CAR' },
-  },
-  {
     id: '2027-02-27-hud-wyc',
     utcDate: '2027-02-27T15:00Z',
     homeTeam: { name: 'Huddersfield Town', tla: 'HUD' },
@@ -28305,12 +28309,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-02-27T15:00Z',
     homeTeam: { name: 'Stoke City', tla: 'STK' },
     awayTeam: { name: 'Bolton Wanderers', tla: 'BOL' },
-  },
-  {
-    id: '2027-02-27-tam-hal',
-    utcDate: '2027-02-27T15:00Z',
-    homeTeam: { name: 'Tamworth', tla: 'TAM' },
-    awayTeam: { name: 'FC Halifax Town', tla: 'HAL' },
   },
   {
     id: '2027-02-27-tot-liv',
@@ -28461,6 +28459,24 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-03-03T20:00Z',
     homeTeam: { name: 'Sunderland', tla: 'SUN' },
     awayTeam: { name: 'Manchester United', tla: 'MUN' },
+  },
+  {
+    id: '2027-03-05-hal-alt',
+    utcDate: '2027-03-05T19:45Z',
+    homeTeam: { name: 'FC Halifax Town', tla: 'HAL' },
+    awayTeam: { name: 'Altrincham', tla: 'ALT' },
+  },
+  {
+    id: '2027-03-06-sol-scu',
+    utcDate: '2027-03-06T12:30Z',
+    homeTeam: { name: 'Solihull Moors', tla: 'SOL' },
+    awayTeam: { name: 'Scunthorpe United', tla: 'SCU' },
+  },
+  {
+    id: '2027-03-06-sut-gat',
+    utcDate: '2027-03-06T12:30Z',
+    homeTeam: { name: 'Sutton United', tla: 'SUT' },
+    awayTeam: { name: 'Gateshead', tla: 'GAT' },
   },
   {
     id: '2027-03-06-aft-ebb',
@@ -28667,22 +28683,10 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Chesterfield', tla: 'CHS' },
   },
   {
-    id: '2027-03-06-hal-alt',
-    utcDate: '2027-03-06T15:00Z',
-    homeTeam: { name: 'FC Halifax Town', tla: 'HAL' },
-    awayTeam: { name: 'Altrincham', tla: 'ALT' },
-  },
-  {
     id: '2027-03-06-har-ald',
     utcDate: '2027-03-06T15:00Z',
     homeTeam: { name: 'Harrogate Town', tla: 'HAR' },
     awayTeam: { name: 'Aldershot Town', tla: 'ALD' },
-  },
-  {
-    id: '2027-03-06-kid-std',
-    utcDate: '2027-03-06T15:00Z',
-    homeTeam: { name: 'Kidderminster Harriers', tla: 'KID' },
-    awayTeam: { name: 'Southend United', tla: 'STD' },
   },
   {
     id: '2027-03-06-lei-nco',
@@ -28757,12 +28761,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Leyton Orient', tla: 'LEY' },
   },
   {
-    id: '2027-03-06-sol-scu',
-    utcDate: '2027-03-06T15:00Z',
-    homeTeam: { name: 'Solihull Moors', tla: 'SOL' },
-    awayTeam: { name: 'Scunthorpe United', tla: 'SCU' },
-  },
-  {
     id: '2027-03-06-sou-wat',
     utcDate: '2027-03-06T15:00Z',
     homeTeam: { name: 'Southampton', tla: 'SOU' },
@@ -28779,12 +28777,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-03-06T15:00Z',
     homeTeam: { name: 'Stockport County', tla: 'STP' },
     awayTeam: { name: 'Plymouth Argyle', tla: 'PLY' },
-  },
-  {
-    id: '2027-03-06-sut-gat',
-    utcDate: '2027-03-06T15:00Z',
-    homeTeam: { name: 'Sutton United', tla: 'SUT' },
-    awayTeam: { name: 'Gateshead', tla: 'GAT' },
   },
   {
     id: '2027-03-06-wga-cam',
@@ -28827,6 +28819,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-03-06T15:00Z',
     homeTeam: { name: 'Yeovil Town', tla: 'YEO' },
     awayTeam: { name: 'Barrow', tla: 'BRW' },
+  },
+  {
+    id: '2027-03-06-kid-std',
+    utcDate: '2027-03-06T17:30Z',
+    homeTeam: { name: 'Kidderminster Harriers', tla: 'KID' },
+    awayTeam: { name: 'Southend United', tla: 'STD' },
   },
   {
     id: '2027-03-09-bore-wor',
@@ -28995,6 +28993,18 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-03-10T19:45Z',
     homeTeam: { name: 'Hartlepool United', tla: 'HPL' },
     awayTeam: { name: 'FC Halifax Town', tla: 'HAL' },
+  },
+  {
+    id: '2027-03-12-yeo-std',
+    utcDate: '2027-03-12T19:45Z',
+    homeTeam: { name: 'Yeovil Town', tla: 'YEO' },
+    awayTeam: { name: 'Southend United', tla: 'STD' },
+  },
+  {
+    id: '2027-03-13-fgr-hrn',
+    utcDate: '2027-03-13T12:30Z',
+    homeTeam: { name: 'Forest Green Rovers', tla: 'FGR' },
+    awayTeam: { name: 'Hornchurch', tla: 'HRN' },
   },
   {
     id: '2027-03-13-bux-mor',
@@ -29183,12 +29193,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Bromley', tla: 'BRO' },
   },
   {
-    id: '2027-03-13-car-bore',
-    utcDate: '2027-03-13T15:00Z',
-    homeTeam: { name: 'Carlisle United', tla: 'CAR' },
-    awayTeam: { name: 'Boreham Wood', tla: 'BORE' },
-  },
-  {
     id: '2027-03-13-cdf-swa',
     utcDate: '2027-03-13T15:00Z',
     homeTeam: { name: 'Cardiff City', tla: 'CDF' },
@@ -29241,12 +29245,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-03-13T15:00Z',
     homeTeam: { name: 'Eastleigh', tla: 'ELH' },
     awayTeam: { name: 'Altrincham', tla: 'ALT' },
-  },
-  {
-    id: '2027-03-13-fgr-hrn',
-    utcDate: '2027-03-13T15:00Z',
-    homeTeam: { name: 'Forest Green Rovers', tla: 'FGR' },
-    awayTeam: { name: 'Hornchurch', tla: 'HRN' },
   },
   {
     id: '2027-03-13-gil-fle',
@@ -29399,16 +29397,16 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Lincoln City', tla: 'LIN' },
   },
   {
-    id: '2027-03-13-yeo-std',
-    utcDate: '2027-03-13T15:00Z',
-    homeTeam: { name: 'Yeovil Town', tla: 'YEO' },
-    awayTeam: { name: 'Southend United', tla: 'STD' },
-  },
-  {
     id: '2027-03-13-yor-rot',
     utcDate: '2027-03-13T15:00Z',
     homeTeam: { name: 'York City', tla: 'YOR' },
     awayTeam: { name: 'Rotherham United', tla: 'ROT' },
+  },
+  {
+    id: '2027-03-13-car-bore',
+    utcDate: '2027-03-13T17:30Z',
+    homeTeam: { name: 'Carlisle United', tla: 'CAR' },
+    awayTeam: { name: 'Boreham Wood', tla: 'BORE' },
   },
   {
     id: '2027-03-16-der-mid',
