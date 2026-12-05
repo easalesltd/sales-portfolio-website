@@ -134,6 +134,11 @@ const ESPN_OPPONENT_ABBREV_COLLISION = {
   'eng.3': { BAR: 'BSL' },
 };
 
+/** Bradford City moved from BRD to BRA on ESPN. Always store BRA so a refetch cannot duplicate the club. */
+const OPPONENT_ABBREV_ALIAS = {
+  'eng.3': { BRD: 'BRA' },
+};
+
 const TEAM_NAME_BY_CODE = {
   MCI: 'Manchester City',
   MUN: 'Manchester United',
@@ -434,7 +439,7 @@ function resolveTeam(slug, competitor, roster) {
 
   // Opponents keep ESPN abbrev only — never alias across leagues (e.g. eng.4 NEW = Newport, not Newcastle).
   return {
-    code: abbrev,
+    code: OPPONENT_ABBREV_ALIAS[slug]?.[abbrev] ?? abbrev,
     name: displayName,
     isOurs: false,
   };

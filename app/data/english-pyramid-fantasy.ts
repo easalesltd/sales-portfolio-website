@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Jon\'s Chelsea beat Liverpool 3-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, plus 1 for three or more, net plus 5. Then Birmingham City lost 2-1 at Charlton Athletic. No win points, net zero. Then Oxford United drew 1-1 with Peterborough United. Plus 1 for the draw, net plus 1. Then Portsmouth lost 2-0 at home to West Brom. No win points, plus 1 for the red, net plus 1. Then Altrincham drew 1-1 with Tamworth. Plus 1 for the draw, plus 1 for the red, net plus 2. Then Salford City lost 2-1 at Tranmere Rovers. No win points, net zero. Then Hartlepool United won 3-0 at Yeovil Town. Plus 4 for the away win, plus 1 for the clean sheet, plus 1 for three or more, net plus 6. Then Bedford Town drew 3-3 with Morecambe. Plus 1 for the draw, plus 1 for three or more, minus 1 for leaking three, net plus 1. Then Truro City won 2-1 at Farnborough. Plus 4 for the away win, net plus 4. Then Macclesfield lost 1-0 at home to Chorley. No win points, plus 1 for the red, net plus 1. Jon is on 517.\n\nScott\'s Bolton Wanderers beat Blackburn Rovers 3-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Hull City won 2-0 at Bournemouth. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Crawley Town won 2-0 at Walsall. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Wolves beat Southampton 4-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Oxford City served up a boring 0-0 against Chester FC. Minus 1 for the 0-0, plus 1 for the red, net zero. Then Darlington won 2-1 at Hednesford Town. Plus 4 for the away win, net plus 4. Then Horsham beat Weston-super-Mare 2-1 at home. Plus 3 for the home win, net plus 3. Then Weston-super-Mare lost 2-1 at Horsham. No win points, net zero. Scott is on 511.\n\nChris\'s Tonbridge Angels beat Dorking Wanderers 5-2 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Aldershot Town lost 5-2 at home to Forest Green. No win points, minus 1 for leaking three, plus 1 for the red, net zero. Then Forest Green won 5-2 at Aldershot Town. Plus 4 for the away win, plus 1 for three or more, net plus 5. Then Palace drew 3-3 with Villa. Plus 1 for the draw, plus 1 for three or more, minus 1 for leaking three, net plus 1. Then Lincoln City lost 3-2 at Cardiff City. No win points, minus 1 for leaking three, net minus 1. Then Maidstone United won 1-0 at AFC Totton. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Chester FC served up a boring 0-0 against Oxford City. Minus 1 for the 0-0, net minus 1. Then Hednesford Town lost 2-1 at home to Darlington. No win points, net zero. Chris is on 477.\n\nBen\'s Liverpool lost 3-0 at Chelsea. No win points, minus 1 for leaking three, plus 1 for the red, net zero. Then Middlesbrough drew 1-1 with Derby County. Plus 1 for the draw, net plus 1. Then Hebburn Town lost 2-0 at Hereford. No win points, net zero. Then Cardiff City beat Lincoln City 3-2 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Tamworth drew 1-1 with Altrincham. Plus 1 for the draw, net plus 1. Then Morecambe drew 3-3 with Bedford Town. Plus 1 for the draw, plus 1 for three or more, minus 1 for leaking three, net plus 1. Then Dagenham & Redbridge beat Folkestone Invicta 3-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Ben is on 476.\n\nAsh\'s Chelmsford City beat Slough Town 4-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Spalding United beat Buxton 3-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Southampton lost 4-1 at Wolves. No win points, minus 1 for leaking three, net minus 1. Then AFC Totton lost 1-0 at home to Maidstone United. No win points, net zero. Then South Shields beat King\'s Lynn Town 3-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Ash is on 433.\n\nNest\'s Blackburn Rovers lost 3-1 at Bolton Wanderers. No win points, minus 1 for leaking three, net minus 1. Then Hornchurch lost 3-2 at Gateshead. No win points, minus 1 for leaking three, net minus 1. Then Harborough Town drew 1-1 with Scarborough Athletic. Plus 1 for the draw, net plus 1. Then Farnham Town won 2-0 at Hampton & Richmond Borough. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Buxton lost 3-1 at Spalding United. No win points, minus 1 for leaking three, net minus 1. Then Villa drew 3-3 with Palace. Plus 1 for the draw, plus 1 for three or more, minus 1 for leaking three, net plus 1. Then Leeds United beat Ipswich 2-1 at home. Plus 3 for the home win, net plus 3. Then Southend United drew 1-1 with Harrogate Town. Plus 1 for the draw, net plus 1. Nest is on 402.\n\nDave\'s Marine drew 2-2 with Brackley Town. Plus 1 for the draw, net plus 1. Then Torquay United lost 2-1 at Ebbsfleet United. No win points, net zero. Then Worksop Town beat Radcliffe 3-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Charlton Athletic beat Birmingham City 2-1 at home. Plus 3 for the home win, net plus 3. Then Ipswich lost 2-1 at Leeds United. No win points, net zero. Then Tranmere Rovers beat Salford City 2-1 at home. Plus 3 for the home win, net plus 3. Then Walton & Hersham lost 4-1 at home to Billericay Town. No win points, minus 1 for leaking three, net minus 1. Dave is on 388.\n\nTable: Jon 517, Scott 511, Chris 477, Ben 476, Ash 433, Nest 402, Dave 388.';
+  'Jon\'s Chelsea beat Liverpool 3-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, plus 1 for three or more, net plus 5. Then Birmingham City lost 2-1 at Charlton Athletic. No win points, net zero. Then Oxford United drew 1-1 with Peterborough United. Plus 1 for the draw, net plus 1. Then Portsmouth lost 2-0 at home to West Brom. No win points, plus 1 for the red, net plus 1. Then Altrincham drew 1-1 with Tamworth. Plus 1 for the draw, plus 1 for the red, net plus 2. Then Salford City lost 2-1 at Tranmere Rovers. No win points, net zero. Then Hartlepool United won 3-0 at Yeovil Town. Plus 4 for the away win, plus 1 for the clean sheet, plus 1 for three or more, net plus 6. Then Bedford Town drew 3-3 with Morecambe. Plus 1 for the draw, plus 1 for three or more, minus 1 for leaking three, net plus 1. Then Truro City won 2-1 at Farnborough. Plus 4 for the away win, net plus 4. Then Macclesfield lost 1-0 at home to Chorley. No win points, plus 1 for the red, net plus 1. Jon is on 518.\n\nScott\'s Bolton Wanderers beat Blackburn Rovers 3-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Hull City won 2-0 at Bournemouth. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Crawley Town won 2-0 at Walsall. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Wolves beat Southampton 4-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Oxford City served up a boring 0-0 against Chester FC. Minus 1 for the 0-0, plus 1 for the red, net zero. Then Darlington won 2-1 at Hednesford Town. Plus 4 for the away win, net plus 4. Then Horsham beat Weston-super-Mare 2-1 at home. Plus 3 for the home win, net plus 3. Then Weston-super-Mare lost 2-1 at Horsham. No win points, net zero. Scott is on 511.\n\nChris\'s Tonbridge Angels beat Dorking Wanderers 5-2 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Aldershot Town lost 5-2 at home to Forest Green. No win points, minus 1 for leaking three, plus 1 for the red, net zero. Then Forest Green won 5-2 at Aldershot Town. Plus 4 for the away win, plus 1 for three or more, net plus 5. Then Palace drew 3-3 with Villa. Plus 1 for the draw, plus 1 for three or more, minus 1 for leaking three, net plus 1. Then Lincoln City lost 3-2 at Cardiff City. No win points, minus 1 for leaking three, net minus 1. Then Maidstone United won 1-0 at AFC Totton. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Chester FC served up a boring 0-0 against Oxford City. Minus 1 for the 0-0, net minus 1. Then Hednesford Town lost 2-1 at home to Darlington. No win points, net zero. Chris is on 477.\n\nBen\'s Liverpool lost 3-0 at Chelsea. No win points, minus 1 for leaking three, plus 1 for the red, net zero. Then Middlesbrough drew 1-1 with Derby County. Plus 1 for the draw, net plus 1. Then Hebburn Town lost 2-0 at Hereford. No win points, net zero. Then Cardiff City beat Lincoln City 3-2 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Tamworth drew 1-1 with Altrincham. Plus 1 for the draw, net plus 1. Then Morecambe drew 3-3 with Bedford Town. Plus 1 for the draw, plus 1 for three or more, minus 1 for leaking three, net plus 1. Then Dagenham & Redbridge beat Folkestone Invicta 3-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Ben is on 470.\n\nAsh\'s Chelmsford City beat Slough Town 4-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Spalding United beat Buxton 3-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Southampton lost 4-1 at Wolves. No win points, minus 1 for leaking three, net minus 1. Then AFC Totton lost 1-0 at home to Maidstone United. No win points, net zero. Then South Shields beat King\'s Lynn Town 3-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Ash is on 433.\n\nNest\'s Blackburn Rovers lost 3-1 at Bolton Wanderers. No win points, minus 1 for leaking three, net minus 1. Then Hornchurch lost 3-2 at Gateshead. No win points, minus 1 for leaking three, net minus 1. Then Harborough Town drew 1-1 with Scarborough Athletic. Plus 1 for the draw, net plus 1. Then Farnham Town won 2-0 at Hampton & Richmond Borough. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Buxton lost 3-1 at Spalding United. No win points, minus 1 for leaking three, net minus 1. Then Villa drew 3-3 with Palace. Plus 1 for the draw, plus 1 for three or more, minus 1 for leaking three, net plus 1. Then Leeds United beat Ipswich 2-1 at home. Plus 3 for the home win, net plus 3. Then Southend United drew 1-1 with Harrogate Town. Plus 1 for the draw, net plus 1. Nest is on 402.\n\nDave\'s Marine drew 2-2 with Brackley Town. Plus 1 for the draw, net plus 1. Then Torquay United lost 2-1 at Ebbsfleet United. No win points, net zero. Then Worksop Town beat Radcliffe 3-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Charlton Athletic beat Birmingham City 2-1 at home. Plus 3 for the home win, net plus 3. Then Ipswich lost 2-1 at Leeds United. No win points, net zero. Then Tranmere Rovers beat Salford City 2-1 at home. Plus 3 for the home win, net plus 3. Then Walton & Hersham lost 4-1 at home to Billericay Town. No win points, minus 1 for leaking three, net minus 1. Dave is on 380.\n\nTable: Jon 518, Scott 511, Chris 477, Ben 470, Ash 433, Nest 402, Dave 380.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -1907,17 +1907,6 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
   },
   {
     /** Verified final result (ESPN sync). */
-    id: '2026-08-20-shw-brd',
-    utcDate: '2026-08-20T19:00Z',
-    homeTeam: { name: 'Sheffield Wednesday', tla: 'SHW' },
-    awayTeam: { name: 'Bradford City', tla: 'BRD' },
-    homeGoals: 0,
-    awayGoals: 1,
-    homeRedCards: 0,
-    awayRedCards: 0,
-  },
-  {
-    /** Verified final result (ESPN sync). */
     id: '2026-08-21-ars-cov',
     utcDate: '2026-08-21T19:00Z',
     homeTeam: { name: 'Arsenal', tla: 'ARS' },
@@ -3288,17 +3277,6 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
   },
   {
     /** Verified final result (ESPN sync). */
-    id: '2026-08-29-ply-brd',
-    utcDate: '2026-08-29T14:00Z',
-    homeTeam: { name: 'Plymouth Argyle', tla: 'PLY' },
-    awayTeam: { name: 'Bradford City', tla: 'BRD' },
-    homeGoals: 2,
-    awayGoals: 0,
-    homeRedCards: 0,
-    awayRedCards: 0,
-  },
-  {
-    /** Verified final result (ESPN sync). */
     id: '2026-08-29-shr-sal',
     utcDate: '2026-08-29T14:00Z',
     homeTeam: { name: 'Shrewsbury Town', tla: 'SHR' },
@@ -3780,17 +3758,6 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     homeTeam: { name: 'Accrington Stanley', tla: 'ACC' },
     awayTeam: { name: 'Grimsby Town', tla: 'GRI' },
     homeGoals: 2,
-    awayGoals: 2,
-    homeRedCards: 0,
-    awayRedCards: 0,
-  },
-  {
-    /** Verified final result (ESPN sync). */
-    id: '2026-09-01-brd-cam',
-    utcDate: '2026-09-01T18:45Z',
-    homeTeam: { name: 'Bradford City', tla: 'BRD' },
-    awayTeam: { name: 'Cambridge United', tla: 'CAM' },
-    homeGoals: 1,
     awayGoals: 2,
     homeRedCards: 0,
     awayRedCards: 0,
@@ -5248,17 +5215,6 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayRedCards: 0,
   },
   {
-    /** Verified final result (ESPN sync). */
-    id: '2026-09-12-nco-brd',
-    utcDate: '2026-09-12T11:30Z',
-    homeTeam: { name: 'Notts County', tla: 'NCO' },
-    awayTeam: { name: 'Bradford City', tla: 'BRD' },
-    homeGoals: 0,
-    awayGoals: 1,
-    homeRedCards: 0,
-    awayRedCards: 0,
-  },
-  {
     /** Verified final result and red cards (ESPN + FotMob). */
     id: '2026-09-12-wor-brw',
     utcDate: '2026-09-12T11:30Z',
@@ -6477,17 +6433,6 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     homeGoals: 1,
     awayGoals: 2,
     homeRedCards: 0,
-    awayRedCards: 0,
-  },
-  {
-    /** Verified final result (ESPN sync). */
-    id: '2026-09-19-lut-brd',
-    utcDate: '2026-09-19T14:00Z',
-    homeTeam: { name: 'Luton Town', tla: 'LUT' },
-    awayTeam: { name: 'Bradford City', tla: 'BRD' },
-    homeGoals: 0,
-    awayGoals: 1,
-    homeRedCards: 1,
     awayRedCards: 0,
   },
   {
@@ -7820,17 +7765,6 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
   },
   {
     /** Verified final result (ESPN sync). */
-    id: '2026-10-10-brd-ley',
-    utcDate: '2026-10-10T14:00Z',
-    homeTeam: { name: 'Bradford City', tla: 'BRD' },
-    awayTeam: { name: 'Leyton Orient', tla: 'LEY' },
-    homeGoals: 0,
-    awayGoals: 0,
-    homeRedCards: 0,
-    awayRedCards: 0,
-  },
-  {
-    /** Verified final result (ESPN sync). */
     id: '2026-10-10-brst-bar',
     utcDate: '2026-10-10T14:00Z',
     homeTeam: { name: 'Bristol Rovers', tla: 'BRST' },
@@ -8941,17 +8875,6 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
   },
   {
     /** Verified final result (ESPN sync). */
-    id: '2026-10-20-btn-brd',
-    utcDate: '2026-10-20T18:45Z',
-    homeTeam: { name: 'Burton Albion', tla: 'BTN' },
-    awayTeam: { name: 'Bradford City', tla: 'BRD' },
-    homeGoals: 0,
-    awayGoals: 0,
-    homeRedCards: 0,
-    awayRedCards: 0,
-  },
-  {
-    /** Verified final result (ESPN sync). */
     id: '2026-10-20-cam-wyc',
     utcDate: '2026-10-20T18:45Z',
     homeTeam: { name: 'Cambridge United', tla: 'CAM' },
@@ -9685,17 +9608,6 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
   },
   {
     /** Verified final result (ESPN sync). */
-    id: '2026-10-24-oxf-brd',
-    utcDate: '2026-10-24T14:00Z',
-    homeTeam: { name: 'Oxford United', tla: 'OXF' },
-    awayTeam: { name: 'Bradford City', tla: 'BRD' },
-    homeGoals: 0,
-    awayGoals: 0,
-    homeRedCards: 0,
-    awayRedCards: 0,
-  },
-  {
-    /** Verified final result (ESPN sync). */
     id: '2026-10-24-pne-wba',
     utcDate: '2026-10-24T14:00Z',
     homeTeam: { name: 'Preston North End', tla: 'PNE' },
@@ -10348,17 +10260,6 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     homeGoals: 1,
     awayGoals: 0,
     homeRedCards: 0,
-    awayRedCards: 0,
-  },
-  {
-    /** Verified final result (ESPN sync). */
-    id: '2026-10-31-brd-hud',
-    utcDate: '2026-10-31T12:30Z',
-    homeTeam: { name: 'Bradford City', tla: 'BRD' },
-    awayTeam: { name: 'Huddersfield Town', tla: 'HUD' },
-    homeGoals: 0,
-    awayGoals: 3,
-    homeRedCards: 1,
     awayRedCards: 0,
   },
   {
@@ -14091,17 +13992,6 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
   },
   {
     /** Verified final result (ESPN sync). */
-    id: '2026-12-01-brd-mkd',
-    utcDate: '2026-12-01T19:45Z',
-    homeTeam: { name: 'Bradford City', tla: 'BRD' },
-    awayTeam: { name: 'Milton Keynes Dons', tla: 'MKD' },
-    homeGoals: 1,
-    awayGoals: 1,
-    homeRedCards: 0,
-    awayRedCards: 0,
-  },
-  {
-    /** Verified final result (ESPN sync). */
     id: '2026-12-01-btn-wga',
     utcDate: '2026-12-01T19:45Z',
     homeTeam: { name: 'Burton Albion', tla: 'BTN' },
@@ -15591,12 +15481,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Bradford City', tla: 'BRA' },
   },
   {
-    id: '2026-08-20-shw-brd',
-    utcDate: '2026-08-20T19:00Z',
-    homeTeam: { name: 'Sheffield Wednesday', tla: 'SHW' },
-    awayTeam: { name: 'Bradford City', tla: 'BRD' },
-  },
-  {
     id: '2026-08-21-ars-cov',
     utcDate: '2026-08-21T19:00Z',
     homeTeam: { name: 'Arsenal', tla: 'ARS' },
@@ -16329,12 +16213,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Bradford City', tla: 'BRA' },
   },
   {
-    id: '2026-08-29-ply-brd',
-    utcDate: '2026-08-29T14:00Z',
-    homeTeam: { name: 'Plymouth Argyle', tla: 'PLY' },
-    awayTeam: { name: 'Bradford City', tla: 'BRD' },
-  },
-  {
     id: '2026-08-29-shr-sal',
     utcDate: '2026-08-29T14:00Z',
     homeTeam: { name: 'Shrewsbury Town', tla: 'SHR' },
@@ -16596,12 +16474,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     id: '2026-09-01-bra-cam',
     utcDate: '2026-09-01T18:45Z',
     homeTeam: { name: 'Bradford City', tla: 'BRA' },
-    awayTeam: { name: 'Cambridge United', tla: 'CAM' },
-  },
-  {
-    id: '2026-09-01-brd-cam',
-    utcDate: '2026-09-01T18:45Z',
-    homeTeam: { name: 'Bradford City', tla: 'BRD' },
     awayTeam: { name: 'Cambridge United', tla: 'CAM' },
   },
   {
@@ -17403,12 +17275,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Bradford City', tla: 'BRA' },
   },
   {
-    id: '2026-09-12-nco-brd',
-    utcDate: '2026-09-12T11:30Z',
-    homeTeam: { name: 'Notts County', tla: 'NCO' },
-    awayTeam: { name: 'Bradford City', tla: 'BRD' },
-  },
-  {
     id: '2026-09-12-wor-brw',
     utcDate: '2026-09-12T11:30Z',
     homeTeam: { name: 'Worthing', tla: 'WOR' },
@@ -18067,12 +17933,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2026-09-19T14:00Z',
     homeTeam: { name: 'Luton Town', tla: 'LUT' },
     awayTeam: { name: 'Bradford City', tla: 'BRA' },
-  },
-  {
-    id: '2026-09-19-lut-brd',
-    utcDate: '2026-09-19T14:00Z',
-    homeTeam: { name: 'Luton Town', tla: 'LUT' },
-    awayTeam: { name: 'Bradford City', tla: 'BRD' },
   },
   {
     id: '2026-09-19-new-hul',
@@ -18791,12 +18651,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Leyton Orient', tla: 'LEY' },
   },
   {
-    id: '2026-10-10-brd-ley',
-    utcDate: '2026-10-10T14:00Z',
-    homeTeam: { name: 'Bradford City', tla: 'BRD' },
-    awayTeam: { name: 'Leyton Orient', tla: 'LEY' },
-  },
-  {
     id: '2026-10-10-brst-bar',
     utcDate: '2026-10-10T14:00Z',
     homeTeam: { name: 'Bristol Rovers', tla: 'BRST' },
@@ -19403,12 +19257,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Bradford City', tla: 'BRA' },
   },
   {
-    id: '2026-10-20-btn-brd',
-    utcDate: '2026-10-20T18:45Z',
-    homeTeam: { name: 'Burton Albion', tla: 'BTN' },
-    awayTeam: { name: 'Bradford City', tla: 'BRD' },
-  },
-  {
     id: '2026-10-20-cam-wyc',
     utcDate: '2026-10-20T18:45Z',
     homeTeam: { name: 'Cambridge United', tla: 'CAM' },
@@ -19805,12 +19653,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Bradford City', tla: 'BRA' },
   },
   {
-    id: '2026-10-24-oxf-brd',
-    utcDate: '2026-10-24T14:00Z',
-    homeTeam: { name: 'Oxford United', tla: 'OXF' },
-    awayTeam: { name: 'Bradford City', tla: 'BRD' },
-  },
-  {
     id: '2026-10-24-pne-wba',
     utcDate: '2026-10-24T14:00Z',
     homeTeam: { name: 'Preston North End', tla: 'PNE' },
@@ -20162,12 +20004,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     id: '2026-10-31-bra-hud',
     utcDate: '2026-10-31T12:30Z',
     homeTeam: { name: 'Bradford City', tla: 'BRA' },
-    awayTeam: { name: 'Huddersfield Town', tla: 'HUD' },
-  },
-  {
-    id: '2026-10-31-brd-hud',
-    utcDate: '2026-10-31T12:30Z',
-    homeTeam: { name: 'Bradford City', tla: 'BRD' },
     awayTeam: { name: 'Huddersfield Town', tla: 'HUD' },
   },
   {
@@ -20959,14 +20795,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2026-11-14T15:00Z',
     homeTeam: { name: 'Leicester City', tla: 'LEI' },
     awayTeam: { name: 'Bradford City', tla: 'BRA' },
-    /** League match postponed — no ledger result until it is rearranged. */
-    postponed: true,
-  },
-  {
-    id: '2026-11-14-lei-brd',
-    utcDate: '2026-11-14T15:00Z',
-    homeTeam: { name: 'Leicester City', tla: 'LEI' },
-    awayTeam: { name: 'Bradford City', tla: 'BRD' },
     /** League match postponed — no ledger result until it is rearranged. */
     postponed: true,
   },
@@ -22217,12 +22045,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Milton Keynes Dons', tla: 'MKD' },
   },
   {
-    id: '2026-12-01-brd-mkd',
-    utcDate: '2026-12-01T19:45Z',
-    homeTeam: { name: 'Bradford City', tla: 'BRD' },
-    awayTeam: { name: 'Milton Keynes Dons', tla: 'MKD' },
-  },
-  {
     id: '2026-12-01-btn-wga',
     utcDate: '2026-12-01T19:45Z',
     homeTeam: { name: 'Burton Albion', tla: 'BTN' },
@@ -22943,12 +22765,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'AFC Wimbledon', tla: 'WIM' },
   },
   {
-    id: '2026-12-12-brd-wim',
-    utcDate: '2026-12-12T15:00Z',
-    homeTeam: { name: 'Bradford City', tla: 'BRD' },
-    awayTeam: { name: 'AFC Wimbledon', tla: 'WIM' },
-  },
-  {
     id: '2026-12-12-brst-acc',
     utcDate: '2026-12-12T15:00Z',
     homeTeam: { name: 'Bristol Rovers', tla: 'BRST' },
@@ -23393,12 +23209,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Bradford City', tla: 'BRA' },
   },
   {
-    id: '2026-12-19-bro-brd',
-    utcDate: '2026-12-19T15:00Z',
-    homeTeam: { name: 'Bromley', tla: 'BRO' },
-    awayTeam: { name: 'Bradford City', tla: 'BRD' },
-  },
-  {
     id: '2026-12-19-bur-stk',
     utcDate: '2026-12-19T15:00Z',
     homeTeam: { name: 'Burnley', tla: 'BUR' },
@@ -23756,12 +23566,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     id: '2026-12-26-bra-stp',
     utcDate: '2026-12-26T15:00Z',
     homeTeam: { name: 'Bradford City', tla: 'BRA' },
-    awayTeam: { name: 'Stockport County', tla: 'STP' },
-  },
-  {
-    id: '2026-12-26-brd-stp',
-    utcDate: '2026-12-26T15:00Z',
-    homeTeam: { name: 'Bradford City', tla: 'BRD' },
     awayTeam: { name: 'Stockport County', tla: 'STP' },
   },
   {
@@ -25091,12 +24895,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Bromley', tla: 'BRO' },
   },
   {
-    id: '2027-01-09-brd-bro',
-    utcDate: '2027-01-09T15:00Z',
-    homeTeam: { name: 'Bradford City', tla: 'BRD' },
-    awayTeam: { name: 'Bromley', tla: 'BRO' },
-  },
-  {
     id: '2027-01-09-brst-rch',
     utcDate: '2027-01-09T15:00Z',
     homeTeam: { name: 'Bristol Rovers', tla: 'BRST' },
@@ -25661,12 +25459,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Burton Albion', tla: 'BTN' },
   },
   {
-    id: '2027-01-19-brd-btn',
-    utcDate: '2027-01-19T19:45Z',
-    homeTeam: { name: 'Bradford City', tla: 'BRD' },
-    awayTeam: { name: 'Burton Albion', tla: 'BTN' },
-  },
-  {
     id: '2027-01-19-brw-bore',
     utcDate: '2027-01-19T19:45Z',
     homeTeam: { name: 'Barrow', tla: 'BRW' },
@@ -25995,12 +25787,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-01-23T15:00Z',
     homeTeam: { name: 'Bristol City', tla: 'BRC' },
     awayTeam: { name: 'Bolton Wanderers', tla: 'BOL' },
-  },
-  {
-    id: '2027-01-23-brd-oxf',
-    utcDate: '2027-01-23T15:00Z',
-    homeTeam: { name: 'Bradford City', tla: 'BRD' },
-    awayTeam: { name: 'Oxford United', tla: 'OXF' },
   },
   {
     id: '2027-01-23-car-yeo',
@@ -26463,12 +26249,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-01-30T12:30Z',
     homeTeam: { name: 'Huddersfield Town', tla: 'HUD' },
     awayTeam: { name: 'Bradford City', tla: 'BRA' },
-  },
-  {
-    id: '2027-01-30-hud-brd',
-    utcDate: '2027-01-30T12:30Z',
-    homeTeam: { name: 'Huddersfield Town', tla: 'HUD' },
-    awayTeam: { name: 'Bradford City', tla: 'BRD' },
   },
   {
     id: '2027-01-30-liv-eve',
@@ -27125,12 +26905,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Plymouth Argyle', tla: 'PLY' },
   },
   {
-    id: '2027-02-06-brd-ply',
-    utcDate: '2027-02-06T15:00Z',
-    homeTeam: { name: 'Bradford City', tla: 'BRD' },
-    awayTeam: { name: 'Plymouth Argyle', tla: 'PLY' },
-  },
-  {
     id: '2027-02-06-bro-shw',
     utcDate: '2027-02-06T15:00Z',
     homeTeam: { name: 'Bromley', tla: 'BRO' },
@@ -27333,12 +27107,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-02-09T19:45Z',
     homeTeam: { name: 'Cambridge United', tla: 'CAM' },
     awayTeam: { name: 'Bradford City', tla: 'BRA' },
-  },
-  {
-    id: '2027-02-09-cam-brd',
-    utcDate: '2027-02-09T19:45Z',
-    homeTeam: { name: 'Cambridge United', tla: 'CAM' },
-    awayTeam: { name: 'Bradford City', tla: 'BRD' },
   },
   {
     id: '2027-02-09-col-brst',
@@ -28289,12 +28057,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Notts County', tla: 'NCO' },
   },
   {
-    id: '2027-02-20-brd-nco',
-    utcDate: '2027-02-20T15:00Z',
-    homeTeam: { name: 'Bradford City', tla: 'BRD' },
-    awayTeam: { name: 'Notts County', tla: 'NCO' },
-  },
-  {
     id: '2027-02-20-bre-cov',
     utcDate: '2027-02-20T15:00Z',
     homeTeam: { name: 'Brentford', tla: 'BRE' },
@@ -28898,12 +28660,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     id: '2027-02-27-bra-lei',
     utcDate: '2027-02-27T15:00Z',
     homeTeam: { name: 'Bradford City', tla: 'BRA' },
-    awayTeam: { name: 'Leicester City', tla: 'LEI' },
-  },
-  {
-    id: '2027-02-27-brd-lei',
-    utcDate: '2027-02-27T15:00Z',
-    homeTeam: { name: 'Bradford City', tla: 'BRD' },
     awayTeam: { name: 'Leicester City', tla: 'LEI' },
   },
   {
@@ -29942,12 +29698,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     id: '2027-03-13-bra-shw',
     utcDate: '2027-03-13T15:00Z',
     homeTeam: { name: 'Bradford City', tla: 'BRA' },
-    awayTeam: { name: 'Sheffield Wednesday', tla: 'SHW' },
-  },
-  {
-    id: '2027-03-13-brd-shw',
-    utcDate: '2027-03-13T15:00Z',
-    homeTeam: { name: 'Bradford City', tla: 'BRD' },
     awayTeam: { name: 'Sheffield Wednesday', tla: 'SHW' },
   },
   {
@@ -31181,12 +30931,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Bradford City', tla: 'BRA' },
   },
   {
-    id: '2027-03-29-stp-brd',
-    utcDate: '2027-03-29T14:00Z',
-    homeTeam: { name: 'Stockport County', tla: 'STP' },
-    awayTeam: { name: 'Bradford City', tla: 'BRD' },
-  },
-  {
     id: '2027-03-29-sut-yeo',
     utcDate: '2027-03-29T14:00Z',
     homeTeam: { name: 'Sutton United', tla: 'SUT' },
@@ -32075,12 +31819,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Bradford City', tla: 'BRA' },
   },
   {
-    id: '2027-04-10-wim-brd',
-    utcDate: '2027-04-10T14:00Z',
-    homeTeam: { name: 'AFC Wimbledon', tla: 'WIM' },
-    awayTeam: { name: 'Bradford City', tla: 'BRD' },
-  },
-  {
     id: '2027-04-10-wol-bir',
     utcDate: '2027-04-10T14:00Z',
     homeTeam: { name: 'Wolverhampton Wanderers', tla: 'WOL' },
@@ -32384,12 +32122,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     id: '2027-04-17-bra-lut',
     utcDate: '2027-04-17T14:00Z',
     homeTeam: { name: 'Bradford City', tla: 'BRA' },
-    awayTeam: { name: 'Luton Town', tla: 'LUT' },
-  },
-  {
-    id: '2027-04-17-brd-lut',
-    utcDate: '2027-04-17T14:00Z',
-    homeTeam: { name: 'Bradford City', tla: 'BRD' },
     awayTeam: { name: 'Luton Town', tla: 'LUT' },
   },
   {
@@ -32889,12 +32621,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-04-24T14:00Z',
     homeTeam: { name: 'Leyton Orient', tla: 'LEY' },
     awayTeam: { name: 'Bradford City', tla: 'BRA' },
-  },
-  {
-    id: '2027-04-24-ley-brd',
-    utcDate: '2027-04-24T14:00Z',
-    homeTeam: { name: 'Leyton Orient', tla: 'LEY' },
-    awayTeam: { name: 'Bradford City', tla: 'BRD' },
   },
   {
     id: '2027-04-24-lut-wyc',
@@ -33513,12 +33239,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-05-08T11:30Z',
     homeTeam: { name: 'Milton Keynes Dons', tla: 'MKD' },
     awayTeam: { name: 'Bradford City', tla: 'BRA' },
-  },
-  {
-    id: '2027-05-08-mkd-brd',
-    utcDate: '2027-05-08T11:30Z',
-    homeTeam: { name: 'Milton Keynes Dons', tla: 'MKD' },
-    awayTeam: { name: 'Bradford City', tla: 'BRD' },
   },
   {
     id: '2027-05-08-pet-ley',
