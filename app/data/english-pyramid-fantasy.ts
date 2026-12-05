@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Jon\'s Chelsea beat Liverpool 3-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, plus 1 for three or more, net plus 5. Then Birmingham City lost 2-1 at Charlton Athletic. No win points, net zero. Then Oxford United drew 1-1 with Peterborough United. Plus 1 for the draw, net plus 1. Then Portsmouth lost 2-0 at home to West Brom. No win points, plus 1 for the red, net plus 1. Then Altrincham drew 1-1 with Tamworth. Plus 1 for the draw, plus 1 for the red, net plus 2. Then Salford City lost 2-1 at Tranmere Rovers. No win points, net zero. Then Hartlepool United won 3-0 at Yeovil Town. Plus 4 for the away win, plus 1 for the clean sheet, plus 1 for three or more, net plus 6. Jon is on 511.\n\nScott\'s Bolton Wanderers beat Blackburn Rovers 3-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Hull City won 2-0 at Bournemouth. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Crawley Town won 2-0 at Walsall. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Wolves beat Southampton 4-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Scott is on 504.\n\nChris\'s Tonbridge Angels beat Dorking Wanderers 5-2 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Aldershot Town lost 5-2 at home to Forest Green. No win points, minus 1 for leaking three, plus 1 for the red, net zero. Then Forest Green won 5-2 at Aldershot Town. Plus 4 for the away win, plus 1 for three or more, net plus 5. Then Palace drew 3-3 with Villa. Plus 1 for the draw, plus 1 for three or more, minus 1 for leaking three, net plus 1. Then Lincoln City lost 3-2 at Cardiff City. No win points, minus 1 for leaking three, net minus 1. Chris is on 473.\n\nBen\'s Liverpool lost 3-0 at Chelsea. No win points, minus 1 for leaking three, plus 1 for the red, net zero. Then Middlesbrough drew 1-1 with Derby County. Plus 1 for the draw, net plus 1. Then Hebburn Town lost 2-0 at Hereford. No win points, net zero. Then Cardiff City beat Lincoln City 3-2 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Tamworth drew 1-1 with Altrincham. Plus 1 for the draw, net plus 1. Ben is on 471.\n\nAsh\'s Chelmsford City beat Slough Town 4-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Spalding United beat Buxton 3-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Southampton lost 4-1 at Wolves. No win points, minus 1 for leaking three, net minus 1. Ash is on 429.\n\nNest\'s Blackburn Rovers lost 3-1 at Bolton Wanderers. No win points, minus 1 for leaking three, net minus 1. Then Hornchurch lost 3-2 at Gateshead. No win points, minus 1 for leaking three, net minus 1. Then Harborough Town drew 1-1 with Scarborough Athletic. Plus 1 for the draw, net plus 1. Then Farnham Town won 2-0 at Hampton & Richmond Borough. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Buxton lost 3-1 at Spalding United. No win points, minus 1 for leaking three, net minus 1. Then Villa drew 3-3 with Palace. Plus 1 for the draw, plus 1 for three or more, minus 1 for leaking three, net plus 1. Then Leeds United beat Ipswich 2-1 at home. Plus 3 for the home win, net plus 3. Then Southend United drew 1-1 with Harrogate Town. Plus 1 for the draw, net plus 1. Nest is on 402.\n\nDave\'s Marine drew 2-2 with Brackley Town. Plus 1 for the draw, net plus 1. Then Torquay United lost 2-1 at Ebbsfleet United. No win points, net zero. Then Worksop Town beat Radcliffe 3-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Charlton Athletic beat Birmingham City 2-1 at home. Plus 3 for the home win, net plus 3. Then Ipswich lost 2-1 at Leeds United. No win points, net zero. Then Tranmere Rovers beat Salford City 2-1 at home. Plus 3 for the home win, net plus 3. Dave is on 389.\n\nTable: Jon 511, Scott 504, Chris 473, Ben 471, Ash 429, Nest 402, Dave 389.';
+  'Jon\'s Chelsea beat Liverpool 3-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, plus 1 for three or more, net plus 5. Then Birmingham City lost 2-1 at Charlton Athletic. No win points, net zero. Then Oxford United drew 1-1 with Peterborough United. Plus 1 for the draw, net plus 1. Then Portsmouth lost 2-0 at home to West Brom. No win points, plus 1 for the red, net plus 1. Then Altrincham drew 1-1 with Tamworth. Plus 1 for the draw, plus 1 for the red, net plus 2. Then Salford City lost 2-1 at Tranmere Rovers. No win points, net zero. Then Hartlepool United won 3-0 at Yeovil Town. Plus 4 for the away win, plus 1 for the clean sheet, plus 1 for three or more, net plus 6. Then Bedford Town drew 3-3 with Morecambe. Plus 1 for the draw, plus 1 for three or more, minus 1 for leaking three, net plus 1. Then Truro City won 2-1 at Farnborough. Plus 4 for the away win, net plus 4. Then Macclesfield lost 1-0 at home to Chorley. No win points, plus 1 for the red, net plus 1. Jon is on 517.\n\nScott\'s Bolton Wanderers beat Blackburn Rovers 3-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Hull City won 2-0 at Bournemouth. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Crawley Town won 2-0 at Walsall. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Wolves beat Southampton 4-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Oxford City served up a boring 0-0 against Chester FC. Minus 1 for the 0-0, plus 1 for the red, net zero. Then Darlington won 2-1 at Hednesford Town. Plus 4 for the away win, net plus 4. Then Horsham beat Weston-super-Mare 2-1 at home. Plus 3 for the home win, net plus 3. Then Weston-super-Mare lost 2-1 at Horsham. No win points, net zero. Scott is on 511.\n\nChris\'s Tonbridge Angels beat Dorking Wanderers 5-2 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Aldershot Town lost 5-2 at home to Forest Green. No win points, minus 1 for leaking three, plus 1 for the red, net zero. Then Forest Green won 5-2 at Aldershot Town. Plus 4 for the away win, plus 1 for three or more, net plus 5. Then Palace drew 3-3 with Villa. Plus 1 for the draw, plus 1 for three or more, minus 1 for leaking three, net plus 1. Then Lincoln City lost 3-2 at Cardiff City. No win points, minus 1 for leaking three, net minus 1. Then Maidstone United won 1-0 at AFC Totton. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Chester FC served up a boring 0-0 against Oxford City. Minus 1 for the 0-0, net minus 1. Then Hednesford Town lost 2-1 at home to Darlington. No win points, net zero. Chris is on 477.\n\nBen\'s Liverpool lost 3-0 at Chelsea. No win points, minus 1 for leaking three, plus 1 for the red, net zero. Then Middlesbrough drew 1-1 with Derby County. Plus 1 for the draw, net plus 1. Then Hebburn Town lost 2-0 at Hereford. No win points, net zero. Then Cardiff City beat Lincoln City 3-2 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Tamworth drew 1-1 with Altrincham. Plus 1 for the draw, net plus 1. Then Morecambe drew 3-3 with Bedford Town. Plus 1 for the draw, plus 1 for three or more, minus 1 for leaking three, net plus 1. Then Dagenham & Redbridge beat Folkestone Invicta 3-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Ben is on 476.\n\nAsh\'s Chelmsford City beat Slough Town 4-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Spalding United beat Buxton 3-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Southampton lost 4-1 at Wolves. No win points, minus 1 for leaking three, net minus 1. Then AFC Totton lost 1-0 at home to Maidstone United. No win points, net zero. Then South Shields beat King\'s Lynn Town 3-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Ash is on 433.\n\nNest\'s Blackburn Rovers lost 3-1 at Bolton Wanderers. No win points, minus 1 for leaking three, net minus 1. Then Hornchurch lost 3-2 at Gateshead. No win points, minus 1 for leaking three, net minus 1. Then Harborough Town drew 1-1 with Scarborough Athletic. Plus 1 for the draw, net plus 1. Then Farnham Town won 2-0 at Hampton & Richmond Borough. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Buxton lost 3-1 at Spalding United. No win points, minus 1 for leaking three, net minus 1. Then Villa drew 3-3 with Palace. Plus 1 for the draw, plus 1 for three or more, minus 1 for leaking three, net plus 1. Then Leeds United beat Ipswich 2-1 at home. Plus 3 for the home win, net plus 3. Then Southend United drew 1-1 with Harrogate Town. Plus 1 for the draw, net plus 1. Nest is on 402.\n\nDave\'s Marine drew 2-2 with Brackley Town. Plus 1 for the draw, net plus 1. Then Torquay United lost 2-1 at Ebbsfleet United. No win points, net zero. Then Worksop Town beat Radcliffe 3-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Charlton Athletic beat Birmingham City 2-1 at home. Plus 3 for the home win, net plus 3. Then Ipswich lost 2-1 at Leeds United. No win points, net zero. Then Tranmere Rovers beat Salford City 2-1 at home. Plus 3 for the home win, net plus 3. Then Walton & Hersham lost 4-1 at home to Billericay Town. No win points, minus 1 for leaking three, net minus 1. Dave is on 388.\n\nTable: Jon 517, Scott 511, Chris 477, Ben 476, Ash 433, Nest 402, Dave 388.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -14821,6 +14821,116 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayTeam: { name: 'Hartlepool United', tla: 'HPL' },
     homeGoals: 0,
     awayGoals: 3,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final score and red cards (Football Web Pages match details). */
+    id: '2026-12-05-aft-mai',
+    utcDate: '2026-12-05T15:00:00Z',
+    homeTeam: { name: 'AFC Totton', tla: 'AFT' },
+    awayTeam: { name: 'Maidstone United', tla: 'MAI' },
+    homeGoals: 0,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final score and red cards (Football Web Pages match details). */
+    id: '2026-12-05-bed-mor',
+    utcDate: '2026-12-05T15:00:00Z',
+    homeTeam: { name: 'Bedford Town', tla: 'BED' },
+    awayTeam: { name: 'Morecambe', tla: 'MOR' },
+    homeGoals: 3,
+    awayGoals: 3,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final score and red cards (Football Web Pages match details). */
+    id: '2026-12-05-chf-oxc',
+    utcDate: '2026-12-05T15:00:00Z',
+    homeTeam: { name: 'Chester FC', tla: 'CHF' },
+    awayTeam: { name: 'Oxford City', tla: 'OXC' },
+    homeGoals: 0,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 1,
+  },
+  {
+    /** Verified final score and red cards (Football Web Pages match details). */
+    id: '2026-12-05-dag-fol',
+    utcDate: '2026-12-05T15:00:00Z',
+    homeTeam: { name: 'Dagenham & Redbridge', tla: 'DAG' },
+    awayTeam: { name: 'Folkestone Invicta', tla: 'FOL' },
+    homeGoals: 3,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final score and red cards (Football Web Pages match details). */
+    id: '2026-12-05-far-tru',
+    utcDate: '2026-12-05T15:00:00Z',
+    homeTeam: { name: 'Farnborough', tla: 'FAR' },
+    awayTeam: { name: 'Truro City', tla: 'TRU' },
+    homeGoals: 1,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final score and red cards (Football Web Pages match details). */
+    id: '2026-12-05-hed-dar',
+    utcDate: '2026-12-05T15:00:00Z',
+    homeTeam: { name: 'Hednesford Town', tla: 'HED' },
+    awayTeam: { name: 'Darlington', tla: 'DAR' },
+    homeGoals: 1,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final score and red cards (Football Web Pages match details). */
+    id: '2026-12-05-hor-wsm',
+    utcDate: '2026-12-05T15:00:00Z',
+    homeTeam: { name: 'Horsham', tla: 'HOR' },
+    awayTeam: { name: 'Weston-super-Mare', tla: 'WSM' },
+    homeGoals: 2,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final score and red cards (Football Web Pages match details). */
+    id: '2026-12-05-mac-cho',
+    utcDate: '2026-12-05T15:00:00Z',
+    homeTeam: { name: 'Macclesfield', tla: 'MAC' },
+    awayTeam: { name: 'Chorley', tla: 'CHO' },
+    homeGoals: 0,
+    awayGoals: 1,
+    homeRedCards: 1,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final score and red cards (Football Web Pages match details). */
+    id: '2026-12-05-ssh-klt',
+    utcDate: '2026-12-05T15:00:00Z',
+    homeTeam: { name: 'South Shields', tla: 'SSH' },
+    awayTeam: { name: 'King\'s Lynn Town', tla: 'KLT' },
+    homeGoals: 3,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final score and red cards (Football Web Pages match details). */
+    id: '2026-12-05-wah-bil',
+    utcDate: '2026-12-05T15:00:00Z',
+    homeTeam: { name: 'Walton & Hersham', tla: 'WAH' },
+    awayTeam: { name: 'Billericay Town', tla: 'BIL' },
+    homeGoals: 1,
+    awayGoals: 4,
     homeRedCards: 0,
     awayRedCards: 0,
   },
