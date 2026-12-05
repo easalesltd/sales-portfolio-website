@@ -10,6 +10,10 @@ const {
   parseEspnScoreboard,
 } = require('./lib/english-pyramid-espn-scoreboard.cjs');
 const { fetchFotMobResultForFixture } = require('./lib/english-pyramid-fotmob.cjs');
+const {
+  OUR_NLN_NLS_CODES,
+  fetchBbcNlnNlsResultIndex,
+} = require('./lib/english-pyramid-fwp-nln-nls.cjs');
 
 const repoRoot = path.resolve(__dirname, '..');
 const dataPath = path.join(repoRoot, 'app/data/english-pyramid-fantasy.ts');
@@ -107,8 +111,17 @@ async function main() {
   const errors = [];
   const espnChecked = [];
   const fotMobChecked = [];
+  let bbcChecked = 0;
   const espnCache = new Map();
   const fotMobCache = { day: new Map(), detail: new Map() };
+  let bbcIndex = null;
+  try {
+    bbcIndex = await fetchBbcNlnNlsResultIndex();
+  } catch (error) {
+    console.warn(
+      `Skipping BBC National League North/South score check: ${error instanceof Error ? error.message : error}`,
+    );
+  }
 
   for (const match of manualMatches) {
     const slug =
@@ -123,23 +136,44 @@ async function main() {
       );
     }
 
-    if (
-      espnMatch &&
-      isEspnFinalPeriod(espnMatch.period) &&
-      espnMatch.homeGoals === match.homeGoals &&
-      espnMatch.awayGoals === match.awayGoals
-    ) {
-      espnChecked.push(match.id);
+    if (espnMatch && isEspnFinalPeriod(espnMatch.period)) {
+      if (
+        espnMatch.homeGoals !== match.homeGoals ||
+        espnMatch.awayGoals !== match.awayGoals
+      ) {
+        errors.push(
+          `${match.id}: ledger score ${match.homeGoals}-${match.awayGoals} but ESPN reports ${espnMatch.homeGoals}-${espnMatch.awayGoals}`,
+        );
+      } else {
+        espnChecked.push(match.id);
 
-      if (match.homeRedCards < espnMatch.homeRedCards) {
-        errors.push(
-          `${match.id}: ledger homeRedCards=${match.homeRedCards} but ESPN reports ${espnMatch.homeRedCards}`,
-        );
+        if (match.homeRedCards < espnMatch.homeRedCards) {
+          errors.push(
+            `${match.id}: ledger homeRedCards=${match.homeRedCards} but ESPN reports ${espnMatch.homeRedCards}`,
+          );
+        }
+        if (match.awayRedCards < espnMatch.awayRedCards) {
+          errors.push(
+            `${match.id}: ledger awayRedCards=${match.awayRedCards} but ESPN reports ${espnMatch.awayRedCards}`,
+          );
+        }
       }
-      if (match.awayRedCards < espnMatch.awayRedCards) {
-        errors.push(
-          `${match.id}: ledger awayRedCards=${match.awayRedCards} but ESPN reports ${espnMatch.awayRedCards}`,
-        );
+    }
+
+    if (
+      bbcIndex &&
+      (OUR_NLN_NLS_CODES.has(match.homeTla) || OUR_NLN_NLS_CODES.has(match.awayTla))
+    ) {
+      const bbcMatch = bbcIndex.get(
+        `${match.utcDate.slice(0, 10)}|${match.homeTla}|${match.awayTla}`,
+      );
+      if (bbcMatch) {
+        bbcChecked += 1;
+        if (bbcMatch.homeGoals !== match.homeGoals || bbcMatch.awayGoals !== match.awayGoals) {
+          errors.push(
+            `${match.id}: ledger score ${match.homeGoals}-${match.awayGoals} but BBC Sport reports ${bbcMatch.homeGoals}-${bbcMatch.awayGoals}`,
+          );
+        }
       }
     }
 
@@ -175,7 +209,7 @@ async function main() {
   }
 
   if (errors.length > 0) {
-    console.error('English pyramid red-card validation failed:');
+    console.error('English pyramid score and red-card validation failed:');
     for (const error of errors) {
       console.error(`- ${error}`);
     }
@@ -183,7 +217,8 @@ async function main() {
   }
 
   console.log(
-    `Validated English pyramid red cards against ESPN for ${espnChecked.length} ledger match(es) ` +
+    `Validated English pyramid scores and red cards against ESPN for ${espnChecked.length} ledger match(es), ` +
+      `BBC Sport for ${bbcChecked} National League North/South match(es), ` +
       `and FotMob for ${fotMobChecked.length} National League match(es).`,
   );
 }

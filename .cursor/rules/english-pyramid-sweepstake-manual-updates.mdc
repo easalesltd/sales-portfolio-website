@@ -64,7 +64,7 @@ When asked to update English pyramid scores (or by the scheduled GitHub workflow
 - Use team codes from `ENGLISH_PYRAMID_TEAM_BY_CODE` / `getEnglishPyramidTeamSearchTerms()` (club name variants for matching).
 - Check reliable UK sources: BBC Sport, Sky Sports, official league/club sites, Flashscore.
 - Add only final results: home/away teams (`tla` code), final goals, red-card tallies (including second-yellow dismissals).
-- Cross-check red-card tallies against ESPN before finishing any score update: run `npm run english-pyramid:validate` (includes `scripts/english-pyramid-validate-red-cards.cjs`). If ESPN reports reds for a finished ledger match and the ledger is lower, fix the ledger before pushing.
+- Cross-check red-card tallies against ESPN before finishing any score update: run `npm run english-pyramid:validate` (includes `scripts/english-pyramid-validate-red-cards.cjs`). If ESPN reports reds for a finished ledger match and the ledger is lower, fix the ledger before pushing. The same command fails when a recorded score disagrees with ESPN (Premier League through National League) or BBC Sport (National League North and South). A wrong goal line is no longer skipped.
 - When appending a new manual result, always set explicit `homeRedCards` and `awayRedCards` (use `0` when none). Never omit the fields.
 - FWP-synced NL North/South results set `redsUnchecked: true` (reds default to 0). When you verify a dismissal from BBC/Flashscore/Sky, set the correct red tallies and remove `redsUnchecked`.
 - **Every manual result must exist in `ENGLISH_PYRAMID_FIXTURES` with matching home/away TLAs.** The full-season fixture list is kept in-repo (unlike the rolling World Cup schedule), so `npm run english-pyramid:validate` fails if the ledger and fixtures drift apart or if a fixture is overdue with no result.
@@ -81,7 +81,7 @@ When asked to update English pyramid scores (or by the scheduled GitHub workflow
 - **Live UI scores:** ESPN for PL→NL; Football Web Pages competition day pages for NLN/NLS (`app/lib/english-pyramid-fwp-live-scores.ts`), polled with the matchday API refresh.
 - **Due fixtures:** `scripts/english-pyramid-due-fixtures.cjs` keeps fixtures due until recorded (no lookback expiry), with a matchday sweep fallback for same-day games.
 - **Due fixtures:** `scripts/english-pyramid-due-fixtures.cjs` keeps fixtures due until recorded (no lookback expiry), with a matchday sweep fallback for same-day games.
-- **Health check:** `.github/workflows/english-pyramid-health-check.yml` runs `npm run english-pyramid:validate` on a fixed schedule and fails loudly on overdue fixtures or ESPN red-card drift.
+- **Health check:** `.github/workflows/english-pyramid-health-check.yml` runs `npm run english-pyramid:validate` on a fixed schedule and fails loudly on overdue fixtures, a ledger score that disagrees with ESPN or BBC Sport, or ESPN red-card drift.
 - **Validate split:** `npm run english-pyramid:validate:scores` (ledger + reds + roast), `npm run english-pyramid:validate` (same).
 
 `.github/workflows/english-pyramid-score-agent.yml` runs on UK matchday windows (Europe/London), not US World Cup hours:

@@ -702,6 +702,73 @@ async function fetchAllNlnNlsFixturesFromBbc() {
   };
 }
 
+function bbcCodeForName(name) {
+  const decoded = decodeBbcHtml(name);
+  return (
+    BBC_NAME_TO_CODE[decoded] ||
+    BBC_NAME_TO_CODE[decoded.replace(/&/g, 'and')] ||
+    BBC_NAME_TO_CODE[decoded.replace(/\s+/g, ' ')] ||
+    null
+  );
+}
+
+/** Finished NL North/South scores from BBC month pages, keyed `YYYY-MM-DD|HOME|AWAY`. */
+function parseBbcMonthResults(html) {
+  const decoded = String(html || '').replace(/\\"/g, '"');
+  const results = [];
+  const pattern =
+    /"home":\{.*?"fullName":"([^"]+)".*?"fulltime":"(\d+)".*?"away":\{.*?"fullName":"([^"]+)".*?"fulltime":"(\d+)".*?"startDateTime":"([^"]+)"/g;
+
+  for (const match of decoded.matchAll(pattern)) {
+    results.push({
+      homeName: decodeBbcHtml(match[1]),
+      homeGoals: Number(match[2]),
+      awayName: decodeBbcHtml(match[3]),
+      awayGoals: Number(match[4]),
+      utcDate: match[5],
+    });
+  }
+
+  return results;
+}
+
+async function fetchBbcNlnNlsResultIndex(now = new Date()) {
+  const cutoff = now.toISOString().slice(0, 7);
+  const index = new Map();
+
+  for (const [leaguePath] of [
+    ['national-league-north', 'national-league-north'],
+    ['national-league-south', 'national-league-south'],
+  ]) {
+    for (const month of BBC_MONTHS) {
+      if (month > cutoff) continue;
+      let html;
+      try {
+        html = await fetchBbcMonthHtml(leaguePath, month);
+      } catch (error) {
+        console.warn(
+          `Skipping BBC score page ${leaguePath} ${month}: ${error instanceof Error ? error.message : error}`,
+        );
+        continue;
+      }
+      for (const row of parseBbcMonthResults(html)) {
+        const home = bbcCodeForName(row.homeName);
+        const away = bbcCodeForName(row.awayName);
+        if (!home || !away) continue;
+        if (!OUR_NLN_NLS_CODES.has(home) && !OUR_NLN_NLS_CODES.has(away)) continue;
+        index.set(`${row.utcDate.slice(0, 10)}|${home}|${away}`, {
+          homeGoals: row.homeGoals,
+          awayGoals: row.awayGoals,
+          homeTla: home,
+          awayTla: away,
+        });
+      }
+    }
+  }
+
+  return index;
+}
+
 async function fetchAllNlnNlsFixtures() {
   try {
     return await fetchAllNlnNlsFixturesFromFwp();
@@ -723,6 +790,8 @@ module.exports = {
   FWP_SLUG_BY_CODE,
   OUR_NLN_NLS_CODES,
   fetchAllNlnNlsFixtures,
+  fetchBbcNlnNlsResultIndex,
+  parseBbcMonthResults,
   fetchAllNlnNlsFixturesFromBbc,
   fetchAllNlnNlsFixturesFromFwp,
   fetchClubLeagueFixtures,
