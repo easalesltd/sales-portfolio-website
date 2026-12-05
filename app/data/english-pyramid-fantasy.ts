@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Jon\'s Fulham drew 1-1 with Spurs. Plus 1 for the draw, net plus 1. Jon is on 497.\n\nDave is still last on 370.\n\nTable: Jon 497, Scott 486, Chris 463, Ben 459, Ash 419, Nest 392, Dave 370.';
+  'Chris\'s West Ham drew 1-1 with Sheffield United. Plus 1 for the draw, net plus 1. Chris is on 464.\n\nAsh\'s Wealdstone beat Woking 2-1 at home. Plus 3 for the home win, net plus 3. Ash is on 422.\n\nNest\'s Sheffield United drew 1-1 with West Ham. Plus 1 for the draw, plus 1 for the red, net plus 2. Nest is on 394.\n\nJon still leads on 497 without a club kicking a ball. Dave is still last on 370.\n\nTable: Jon 497, Scott 486, Chris 464, Ben 459, Ash 422, Nest 394, Dave 370.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -14384,6 +14384,28 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     homeGoals: 1,
     awayGoals: 1,
     homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). FotMob cross-check unavailable: FotMob request failed (401) for https://www.fotmob.com/api/data/matches?date=20261204 */
+    id: '2026-12-04-wea-wok',
+    utcDate: '2026-12-04T19:45Z',
+    homeTeam: { name: 'Wealdstone', tla: 'WEA' },
+    awayTeam: { name: 'Woking', tla: 'WOK' },
+    homeGoals: 2,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-04-shu-whu',
+    utcDate: '2026-12-04T20:00Z',
+    homeTeam: { name: 'Sheffield United', tla: 'SHU' },
+    awayTeam: { name: 'West Ham United', tla: 'WHU' },
+    homeGoals: 1,
+    awayGoals: 1,
+    homeRedCards: 1,
     awayRedCards: 0,
   },
 ];
