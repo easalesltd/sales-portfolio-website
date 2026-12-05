@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Chris\'s West Ham drew 1-1 with Sheffield United. Plus 1 for the draw, net plus 1. Chris is on 464.\n\nAsh\'s Wealdstone beat Woking 2-1 at home. Plus 3 for the home win, net plus 3. Ash is on 422.\n\nNest\'s Sheffield United drew 1-1 with West Ham. Plus 1 for the draw, plus 1 for the red, net plus 2. Nest is on 394.\n\nJon still leads on 497 without a club kicking a ball. Dave is still last on 370.\n\nTable: Jon 497, Scott 486, Chris 464, Ben 459, Ash 422, Nest 394, Dave 370.';
+  'Jon\'s Chelsea beat Liverpool 3-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, plus 1 for three or more, net plus 5. Jon is on 501.\n\nScott\'s Bolton Wanderers beat Blackburn Rovers 3-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Scott is on 490.\n\nBen\'s Liverpool lost 3-0 at Chelsea. No win points, minus 1 for leaking three, plus 1 for the red, net zero. Then Middlesbrough drew 1-1 with Derby County. Plus 1 for the draw, net plus 1. Ben is on 466.\n\nNest\'s Blackburn Rovers lost 3-1 at Bolton Wanderers. No win points, minus 1 for leaking three, net minus 1. Then Hornchurch lost 3-2 at Gateshead. No win points, minus 1 for leaking three, net minus 1. Nest is on 392.\n\nDave is still last on 378.\n\nTable: Jon 501, Scott 490, Ben 466, Chris 464, Ash 422, Nest 392, Dave 378.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -14406,6 +14406,160 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     homeGoals: 1,
     awayGoals: 1,
     homeRedCards: 1,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-08-20-shw-bra',
+    utcDate: '2026-08-20T19:00Z',
+    homeTeam: { name: 'Sheffield Wednesday', tla: 'SHW' },
+    awayTeam: { name: 'Bradford City', tla: 'BRA' },
+    homeGoals: 0,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-08-29-ply-bra',
+    utcDate: '2026-08-29T14:00Z',
+    homeTeam: { name: 'Plymouth Argyle', tla: 'PLY' },
+    awayTeam: { name: 'Bradford City', tla: 'BRA' },
+    homeGoals: 2,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-09-01-bra-cam',
+    utcDate: '2026-09-01T18:45Z',
+    homeTeam: { name: 'Bradford City', tla: 'BRA' },
+    awayTeam: { name: 'Cambridge United', tla: 'CAM' },
+    homeGoals: 1,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-09-12-nco-bra',
+    utcDate: '2026-09-12T11:30Z',
+    homeTeam: { name: 'Notts County', tla: 'NCO' },
+    awayTeam: { name: 'Bradford City', tla: 'BRA' },
+    homeGoals: 0,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-09-19-lut-bra',
+    utcDate: '2026-09-19T14:00Z',
+    homeTeam: { name: 'Luton Town', tla: 'LUT' },
+    awayTeam: { name: 'Bradford City', tla: 'BRA' },
+    homeGoals: 0,
+    awayGoals: 1,
+    homeRedCards: 1,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-10-10-bra-ley',
+    utcDate: '2026-10-10T14:00Z',
+    homeTeam: { name: 'Bradford City', tla: 'BRA' },
+    awayTeam: { name: 'Leyton Orient', tla: 'LEY' },
+    homeGoals: 0,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-10-20-btn-bra',
+    utcDate: '2026-10-20T18:45Z',
+    homeTeam: { name: 'Burton Albion', tla: 'BTN' },
+    awayTeam: { name: 'Bradford City', tla: 'BRA' },
+    homeGoals: 0,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-10-24-oxf-bra',
+    utcDate: '2026-10-24T14:00Z',
+    homeTeam: { name: 'Oxford United', tla: 'OXF' },
+    awayTeam: { name: 'Bradford City', tla: 'BRA' },
+    homeGoals: 0,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-10-31-bra-hud',
+    utcDate: '2026-10-31T12:30Z',
+    homeTeam: { name: 'Bradford City', tla: 'BRA' },
+    awayTeam: { name: 'Huddersfield Town', tla: 'HUD' },
+    homeGoals: 0,
+    awayGoals: 3,
+    homeRedCards: 1,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-01-bra-mkd',
+    utcDate: '2026-12-01T19:45Z',
+    homeTeam: { name: 'Bradford City', tla: 'BRA' },
+    awayTeam: { name: 'Milton Keynes Dons', tla: 'MKD' },
+    homeGoals: 1,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-05-bol-blk',
+    utcDate: '2026-12-05T12:30Z',
+    homeTeam: { name: 'Bolton Wanderers', tla: 'BOL' },
+    awayTeam: { name: 'Blackburn Rovers', tla: 'BLK' },
+    homeGoals: 3,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-05-che-liv',
+    utcDate: '2026-12-05T12:30Z',
+    homeTeam: { name: 'Chelsea', tla: 'CHE' },
+    awayTeam: { name: 'Liverpool', tla: 'LIV' },
+    homeGoals: 3,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 1,
+  },
+  {
+    /** Verified final result (ESPN sync). FotMob cross-check unavailable: FotMob request failed (401) for https://www.fotmob.com/api/data/matches?date=20261205 */
+    id: '2026-12-05-gat-hrn',
+    utcDate: '2026-12-05T12:30Z',
+    homeTeam: { name: 'Gateshead', tla: 'GAT' },
+    awayTeam: { name: 'Hornchurch', tla: 'HRN' },
+    homeGoals: 3,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-05-mid-der',
+    utcDate: '2026-12-05T12:30Z',
+    homeTeam: { name: 'Middlesbrough', tla: 'MID' },
+    awayTeam: { name: 'Derby County', tla: 'DER' },
+    homeGoals: 1,
+    awayGoals: 1,
+    homeRedCards: 0,
     awayRedCards: 0,
   },
 ];
