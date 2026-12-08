@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Monday night in Essex and Ash\'s Chelmsford City finally did something useful. Three nil over Hemel Hempstead Town. Home win, clean sheet, three or more. Plus 5. Ash crawls to 448 and still looks like a man who packed a picnic for a relegation scrap.\n\nNobody else had a horse in that race. Jon stays smug on 518. Scott sits on 512 pretending six points is a gap and not a sneeze. Chris 478, Ben 469, Nest 402, Dave 382. Same corpse of a mid-table, just Ash less buried.\n\nTable: Jon 518, Scott 512, Chris 478, Ben 469, Ash 448, Nest 402, Dave 382.';
+  'Jon\'s Macclesfield beat Marine 2-1 at home. Plus 3 for the home win, net plus 3. Then Altrincham lost 1-0 at Aldershot Town. No win points, net zero. Then Hartlepool United drew 1-1 with Forest Green. Plus 1 for the draw, plus 2 for the reds, net plus 3. Then Birmingham City drew 3-3 with Watford. Plus 1 for the draw, plus 1 for three or more, minus 1 for leaking three, net plus 1. Jon is on 525.\n\nScott\'s Boreham Wood drew 2-2 with Sutton United. Plus 1 for the draw, net plus 1. Then Weston-super-Mare lost 2-0 at Chesham United. No win points, net zero. Then Kidderminster Harriers lost 3-1 at home to Carlisle United. No win points, minus 1 for leaking three, net minus 1. Then Wolves won 1-0 at QPR. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Bolton Wanderers won 2-1 at Swansea City. Plus 4 for the away win, net plus 4. Scott is on 521.\n\nChris\'s Aldershot Town beat Altrincham 1-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Then Forest Green drew 1-1 with Hartlepool United. Plus 1 for the draw, net plus 1. Then West Ham lost 2-0 at home to Middlesbrough. No win points, net zero. Chris is on 483.\n\nBen\'s Cardiff City drew 1-1 with West Brom. Plus 1 for the draw, net plus 1. Then Middlesbrough won 2-0 at West Ham. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Ben is on 475.\n\nAsh\'s Spalding United drew 1-1 with Radcliffe. Plus 1 for the draw, net plus 1. Then South Shields lost 1-0 at home to Scarborough Athletic. No win points, net zero. Then Carlisle United won 3-1 at Kidderminster Harriers. Plus 4 for the away win, plus 1 for three or more, net plus 5. Ash is on 454.\n\nNest\'s Chesham United beat Weston-super-Mare 2-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Then Harborough Town drew 2-2 with King\'s Lynn Town. Plus 1 for the draw, net plus 1. Then Buxton won 1-0 at Hereford. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Blackburn Rovers drew 2-2 with Norwich City. Plus 1 for the draw, net plus 1. Then Hornchurch lost 1-0 at Eastleigh. No win points, net zero. Then Sheffield United drew 2-2 with Millwall. Plus 1 for the draw, net plus 1. Then Southend United beat Boston United 3-2 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Nest is on 418.\n\nDave\'s Sutton United drew 2-2 with Boreham Wood. Plus 1 for the draw, net plus 1. Then Marine lost 2-1 at Macclesfield. No win points, net zero. Then Walton & Hersham drew 1-1 with Folkestone Invicta. Plus 1 for the draw, net plus 1. Then Charlton Athletic lost 2-0 at Wrexham. No win points, net zero. Dave is on 384.\n\nTable: Jon 525, Scott 521, Chris 483, Ben 475, Ash 454, Nest 418, Dave 384.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -14897,6 +14897,244 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayTeam: { name: 'Hemel Hempstead Town', tla: 'HEM' },
     homeGoals: 3,
     awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). FotMob cross-check unavailable: FotMob request failed (401) for https://www.fotmob.com/api/data/matches?date=20261208 */
+    id: '2026-12-08-bore-sut',
+    utcDate: '2026-12-08T19:00Z',
+    homeTeam: { name: 'Boreham Wood', tla: 'BORE' },
+    awayTeam: { name: 'Sutton United', tla: 'SUT' },
+    homeGoals: 2,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
+    id: '2026-12-08-chu-wsm',
+    utcDate: '2026-12-08T19:45:00Z',
+    homeTeam: { name: 'Chesham United', tla: 'CHU' },
+    awayTeam: { name: 'Weston-super-Mare', tla: 'WSM' },
+    homeGoals: 2,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
+  },
+  {
+    /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
+    id: '2026-12-08-hbo-klt',
+    utcDate: '2026-12-08T19:45:00Z',
+    homeTeam: { name: 'Harborough Town', tla: 'HBO' },
+    awayTeam: { name: 'King\'s Lynn Town', tla: 'KLT' },
+    homeGoals: 2,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
+  },
+  {
+    /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
+    id: '2026-12-08-her-bux',
+    utcDate: '2026-12-08T19:45:00Z',
+    homeTeam: { name: 'Hereford', tla: 'HER' },
+    awayTeam: { name: 'Buxton', tla: 'BUX' },
+    homeGoals: 0,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
+  },
+  {
+    /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
+    id: '2026-12-08-mac-mar',
+    utcDate: '2026-12-08T19:45:00Z',
+    homeTeam: { name: 'Macclesfield', tla: 'MAC' },
+    awayTeam: { name: 'Marine', tla: 'MAR' },
+    homeGoals: 2,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
+  },
+  {
+    /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
+    id: '2026-12-08-spa-rad',
+    utcDate: '2026-12-08T19:45:00Z',
+    homeTeam: { name: 'Spalding United', tla: 'SPA' },
+    awayTeam: { name: 'Radcliffe', tla: 'RAD' },
+    homeGoals: 1,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
+  },
+  {
+    /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
+    id: '2026-12-08-ssh-sca',
+    utcDate: '2026-12-08T19:45:00Z',
+    homeTeam: { name: 'South Shields', tla: 'SSH' },
+    awayTeam: { name: 'Scarborough Athletic', tla: 'SCA' },
+    homeGoals: 0,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
+  },
+  {
+    /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
+    id: '2026-12-08-wah-fol',
+    utcDate: '2026-12-08T19:45:00Z',
+    homeTeam: { name: 'Walton & Hersham', tla: 'WAH' },
+    awayTeam: { name: 'Folkestone Invicta', tla: 'FOL' },
+    homeGoals: 1,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
+  },
+  {
+    /** Verified final result (ESPN sync). FotMob cross-check unavailable: FotMob request failed (401) for https://www.fotmob.com/api/data/matches?date=20261208 */
+    id: '2026-12-08-ald-alt',
+    utcDate: '2026-12-08T19:45Z',
+    homeTeam: { name: 'Aldershot Town', tla: 'ALD' },
+    awayTeam: { name: 'Altrincham', tla: 'ALT' },
+    homeGoals: 1,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-08-blk-nor',
+    utcDate: '2026-12-08T19:45Z',
+    homeTeam: { name: 'Blackburn Rovers', tla: 'BLK' },
+    awayTeam: { name: 'Norwich City', tla: 'NOR' },
+    homeGoals: 2,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). FotMob cross-check unavailable: FotMob request failed (401) for https://www.fotmob.com/api/data/matches?date=20261208 */
+    id: '2026-12-08-elh-hrn',
+    utcDate: '2026-12-08T19:45Z',
+    homeTeam: { name: 'Eastleigh', tla: 'ELH' },
+    awayTeam: { name: 'Hornchurch', tla: 'HRN' },
+    homeGoals: 1,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). FotMob cross-check unavailable: FotMob request failed (401) for https://www.fotmob.com/api/data/matches?date=20261208 */
+    id: '2026-12-08-hpl-fgr',
+    utcDate: '2026-12-08T19:45Z',
+    homeTeam: { name: 'Hartlepool United', tla: 'HPL' },
+    awayTeam: { name: 'Forest Green Rovers', tla: 'FGR' },
+    homeGoals: 1,
+    awayGoals: 1,
+    homeRedCards: 2,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). FotMob cross-check unavailable: FotMob request failed (401) for https://www.fotmob.com/api/data/matches?date=20261208 */
+    id: '2026-12-08-kid-car',
+    utcDate: '2026-12-08T19:45Z',
+    homeTeam: { name: 'Kidderminster Harriers', tla: 'KID' },
+    awayTeam: { name: 'Carlisle United', tla: 'CAR' },
+    homeGoals: 1,
+    awayGoals: 3,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-08-mil-shu',
+    utcDate: '2026-12-08T19:45Z',
+    homeTeam: { name: 'Millwall', tla: 'MIL' },
+    awayTeam: { name: 'Sheffield United', tla: 'SHU' },
+    homeGoals: 2,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-08-qpr-wol',
+    utcDate: '2026-12-08T19:45Z',
+    homeTeam: { name: 'Queens Park Rangers', tla: 'QPR' },
+    awayTeam: { name: 'Wolverhampton Wanderers', tla: 'WOL' },
+    homeGoals: 0,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). FotMob cross-check unavailable: FotMob request failed (401) for https://www.fotmob.com/api/data/matches?date=20261208 */
+    id: '2026-12-08-std-bost',
+    utcDate: '2026-12-08T19:45Z',
+    homeTeam: { name: 'Southend United', tla: 'STD' },
+    awayTeam: { name: 'Boston United', tla: 'BOST' },
+    homeGoals: 3,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-08-swa-bol',
+    utcDate: '2026-12-08T19:45Z',
+    homeTeam: { name: 'Swansea City', tla: 'SWA' },
+    awayTeam: { name: 'Bolton Wanderers', tla: 'BOL' },
+    homeGoals: 1,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-08-wba-cdf',
+    utcDate: '2026-12-08T19:45Z',
+    homeTeam: { name: 'West Bromwich Albion', tla: 'WBA' },
+    awayTeam: { name: 'Cardiff City', tla: 'CDF' },
+    homeGoals: 1,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-08-wxm-cha',
+    utcDate: '2026-12-08T19:45Z',
+    homeTeam: { name: 'Wrexham', tla: 'WXM' },
+    awayTeam: { name: 'Charlton Athletic', tla: 'CHA' },
+    homeGoals: 2,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-08-bir-wat',
+    utcDate: '2026-12-08T20:00Z',
+    homeTeam: { name: 'Birmingham City', tla: 'BIR' },
+    awayTeam: { name: 'Watford', tla: 'WAT' },
+    homeGoals: 3,
+    awayGoals: 3,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-08-whu-mid',
+    utcDate: '2026-12-08T20:00Z',
+    homeTeam: { name: 'West Ham United', tla: 'WHU' },
+    awayTeam: { name: 'Middlesbrough', tla: 'MID' },
+    homeGoals: 0,
+    awayGoals: 2,
     homeRedCards: 0,
     awayRedCards: 0,
   },
