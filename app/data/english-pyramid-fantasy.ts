@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Jon\'s Fulham drew 2-2 with Everton. Plus 1 for the draw, net plus 1. Jon is on 518.\n\nScott\'s Arsenal drew 1-1 with Spurs. Plus 1 for the draw, net plus 1. Scott is on 512.\n\nChris\'s Newcastle lost 1-0 at home to Sunderland. No win points, plus 1 for the red, net plus 1. Chris is on 478.\n\nAsh\'s Preston North End drew 1-1 with Burnley. Plus 1 for the draw, net plus 1. Then Sunderland won 1-0 at Newcastle. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Ash is on 443.\n\nDave\'s Burnley drew 1-1 with Preston North End. Plus 1 for the draw, net plus 1. Dave is on 382.\n\nTable: Jon 518, Scott 512, Chris 478, Ben 469, Ash 443, Nest 402, Dave 382.';
+  'Monday night in Essex and Ash\'s Chelmsford City finally did something useful. Three nil over Hemel Hempstead Town. Home win, clean sheet, three or more. Plus 5. Ash crawls to 448 and still looks like a man who packed a picnic for a relegation scrap.\n\nNobody else had a horse in that race. Jon stays smug on 518. Scott sits on 512 pretending six points is a gap and not a sneeze. Chris 478, Ben 469, Nest 402, Dave 382. Same corpse of a mid-table, just Ash less buried.\n\nTable: Jon 518, Scott 512, Chris 478, Ben 469, Ash 448, Nest 402, Dave 382.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -14886,6 +14886,17 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayTeam: { name: 'Arsenal', tla: 'ARS' },
     homeGoals: 1,
     awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final score (Chelmsford City FC match report; Football Web Pages; The Fishy). Reds verified: yellow only (Tompkins), no dismissals. */
+    id: '2026-12-07-clm-hem',
+    utcDate: '2026-12-07T19:45:00Z',
+    homeTeam: { name: 'Chelmsford City', tla: 'CLM' },
+    awayTeam: { name: 'Hemel Hempstead Town', tla: 'HEM' },
+    homeGoals: 3,
+    awayGoals: 0,
     homeRedCards: 0,
     awayRedCards: 0,
   },
