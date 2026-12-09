@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Jon\'s Macclesfield beat Marine 2-1 at home. Plus 3 for the home win, net plus 3. Then Altrincham lost 1-0 at Aldershot Town. No win points, net zero. Then Hartlepool United drew 1-1 with Forest Green. Plus 1 for the draw, plus 2 for the reds, net plus 3. Then Birmingham City drew 3-3 with Watford. Plus 1 for the draw, plus 1 for three or more, minus 1 for leaking three, net plus 1. Jon is on 525.\n\nScott\'s Boreham Wood drew 2-2 with Sutton United. Plus 1 for the draw, net plus 1. Then Weston-super-Mare lost 2-0 at Chesham United. No win points, net zero. Then Kidderminster Harriers lost 3-1 at home to Carlisle United. No win points, minus 1 for leaking three, net minus 1. Then Wolves won 1-0 at QPR. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Bolton Wanderers won 2-1 at Swansea City. Plus 4 for the away win, net plus 4. Scott is on 521.\n\nChris\'s Aldershot Town beat Altrincham 1-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Then Forest Green drew 1-1 with Hartlepool United. Plus 1 for the draw, net plus 1. Then West Ham lost 2-0 at home to Middlesbrough. No win points, net zero. Chris is on 483.\n\nBen\'s Cardiff City drew 1-1 with West Brom. Plus 1 for the draw, net plus 1. Then Middlesbrough won 2-0 at West Ham. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Ben is on 475.\n\nAsh\'s Spalding United drew 1-1 with Radcliffe. Plus 1 for the draw, net plus 1. Then South Shields lost 1-0 at home to Scarborough Athletic. No win points, net zero. Then Carlisle United won 3-1 at Kidderminster Harriers. Plus 4 for the away win, plus 1 for three or more, net plus 5. Ash is on 454.\n\nNest\'s Chesham United beat Weston-super-Mare 2-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Then Harborough Town drew 2-2 with King\'s Lynn Town. Plus 1 for the draw, net plus 1. Then Buxton won 1-0 at Hereford. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Blackburn Rovers drew 2-2 with Norwich City. Plus 1 for the draw, net plus 1. Then Hornchurch lost 1-0 at Eastleigh. No win points, net zero. Then Sheffield United drew 2-2 with Millwall. Plus 1 for the draw, net plus 1. Then Southend United beat Boston United 3-2 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Nest is on 418.\n\nDave\'s Sutton United drew 2-2 with Boreham Wood. Plus 1 for the draw, net plus 1. Then Marine lost 2-1 at Macclesfield. No win points, net zero. Then Walton & Hersham drew 1-1 with Folkestone Invicta. Plus 1 for the draw, net plus 1. Then Charlton Athletic lost 2-0 at Wrexham. No win points, net zero. Dave is on 384.\n\nTable: Jon 525, Scott 521, Chris 483, Ben 475, Ash 454, Nest 418, Dave 384.';
+  'Jon\'s Macclesfield beat Marine 2-1 at home. Plus 3 for the home win, net plus 3. Then Altrincham lost 1-0 at Aldershot Town. No win points, net zero. Then Hartlepool United drew 1-1 with Forest Green. Plus 1 for the draw, plus 2 for the reds, net plus 3. Then Birmingham City drew 3-3 with Watford. Plus 1 for the draw, plus 1 for three or more, minus 1 for leaking three, net plus 1. Then Truro City won 6-1 at Maidenhead United. Plus 4 for the away win, plus 1 for three or more, net plus 5. Jon is on 530.\n\nScott\'s Boreham Wood drew 2-2 with Sutton United. Plus 1 for the draw, net plus 1. Then Weston-super-Mare lost 2-0 at Chesham United. No win points, net zero. Then Kidderminster Harriers lost 3-1 at home to Carlisle United. No win points, minus 1 for leaking three, net minus 1. Then Wolves won 1-0 at QPR. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Bolton Wanderers won 2-1 at Swansea City. Plus 4 for the away win, net plus 4. Scott is on 521.\n\nChris\'s Aldershot Town beat Altrincham 1-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Then Forest Green drew 1-1 with Hartlepool United. Plus 1 for the draw, net plus 1. Then West Ham lost 2-0 at home to Middlesbrough. No win points, net zero. Then Hednesford Town beat Merthyr Town 1-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Then Tonbridge Angels beat Braintree Town 3-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, plus 1 for three or more, net plus 5. Chris is on 492.\n\nBen\'s Cardiff City drew 1-1 with West Brom. Plus 1 for the draw, net plus 1. Then Middlesbrough won 2-0 at West Ham. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Ben is on 475.\n\nAsh\'s Spalding United drew 1-1 with Radcliffe. Plus 1 for the draw, net plus 1. Then South Shields lost 1-0 at home to Scarborough Athletic. No win points, net zero. Then Carlisle United won 3-1 at Kidderminster Harriers. Plus 4 for the away win, plus 1 for three or more, net plus 5. Ash is on 454.\n\nNest\'s Chesham United beat Weston-super-Mare 2-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Then Harborough Town drew 2-2 with King\'s Lynn Town. Plus 1 for the draw, net plus 1. Then Buxton won 1-0 at Hereford. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Blackburn Rovers drew 2-2 with Norwich City. Plus 1 for the draw, net plus 1. Then Hornchurch lost 1-0 at Eastleigh. No win points, net zero. Then Sheffield United drew 2-2 with Millwall. Plus 1 for the draw, net plus 1. Then Southend United beat Boston United 3-2 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Nest is on 418.\n\nDave\'s Sutton United drew 2-2 with Boreham Wood. Plus 1 for the draw, net plus 1. Then Marine lost 2-1 at Macclesfield. No win points, net zero. Then Walton & Hersham drew 1-1 with Folkestone Invicta. Plus 1 for the draw, net plus 1. Then Charlton Athletic lost 2-0 at Wrexham. No win points, net zero. Dave is on 384.\n\nTable: Jon 530, Scott 521, Chris 492, Ben 475, Ash 454, Nest 418, Dave 384.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -15137,6 +15137,42 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayGoals: 2,
     homeRedCards: 0,
     awayRedCards: 0,
+  },
+  {
+    /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
+    id: '2026-12-08-hed-mer',
+    utcDate: '2026-12-08T19:45:00Z',
+    homeTeam: { name: 'Hednesford Town', tla: 'HED' },
+    awayTeam: { name: 'Merthyr Town', tla: 'MER' },
+    homeGoals: 1,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
+  },
+  {
+    /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
+    id: '2026-12-08-mdh-tru',
+    utcDate: '2026-12-08T19:45:00Z',
+    homeTeam: { name: 'Maidenhead United', tla: 'MDH' },
+    awayTeam: { name: 'Truro City', tla: 'TRU' },
+    homeGoals: 1,
+    awayGoals: 6,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
+  },
+  {
+    /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
+    id: '2026-12-08-ton-brt',
+    utcDate: '2026-12-08T19:45:00Z',
+    homeTeam: { name: 'Tonbridge Angels', tla: 'TON' },
+    awayTeam: { name: 'Braintree Town', tla: 'BRT' },
+    homeGoals: 3,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
   },
 ];
 
