@@ -7,6 +7,8 @@ export interface Recipe {
   cookTime: string;
   yield: string;
   image: string;
+  /** CSS object-position for the cover crop, when the photo is taller than the frame. */
+  imageObjectPosition?: string;
   ingredients: string[];
   instructions: string[];
   tips: string[];
@@ -57,7 +59,8 @@ export const recipes: Record<string, Recipe> = {
     prepTime: '30 minutes',
     cookTime: '15-20 minutes',
     yield: '12-15 pies',
-    image: '/images/recipes/20251208_205320.jpg',
+    image: '/images/recipes/orange-juice-pastry-mince-pies.jpg',
+    imageObjectPosition: 'center 78%',
     ingredients: [
       '400g plain flour',
       '200g salted butter',
@@ -82,12 +85,7 @@ export const recipes: Record<string, Recipe> = {
       'Bake for 14 minutes until golden brown.',
       'Cool in tin for 5 minutes, then transfer to wire rack.'
     ],
-    tips: [
-      'The orange juice gives the pastry a lovely citrus note - perfect with the spiced mincemeat.',
-      'Don\'t overfill the pies or the filling will bubble over.',
-      'These freeze beautifully - bake from frozen, adding 5 minutes to cooking time.',
-      'Perfect for gifting - wrap in cellophane bags tied with ribbon!'
-    ]
+    tips: []
   },
   'chocolate-puddings': {
     id: 'chocolate-puddings',

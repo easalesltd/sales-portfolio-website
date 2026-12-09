@@ -162,6 +162,7 @@ export default function RecipesIndexClient() {
                   alt={recipe.title}
                   fill
                   className="object-cover"
+                  style={{ objectPosition: recipe.imageObjectPosition ?? 'center' }}
                   sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   priority={recipe.slug === 'sourdough-bread'}
                   quality={85}
