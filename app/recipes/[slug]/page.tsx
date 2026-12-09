@@ -130,6 +130,7 @@ export default async function RecipePage({ params }: { params: Promise<{ slug: s
                   alt={recipe.title}
                   fill
                   className="object-cover"
+                  style={{ objectPosition: recipe.imageObjectPosition ?? 'center' }}
                   sizes="(max-width: 768px) 100vw, 768px"
                   priority
                   quality={85}
@@ -188,21 +189,22 @@ export default async function RecipePage({ params }: { params: Promise<{ slug: s
               </div>
             </div>
 
-            {/* Tips */}
-            <div className="mt-8 p-6 bg-neutral-100 dark:bg-neutral-900 rounded-lg border border-neutral-200 dark:border-neutral-700">
-              <h3 className="text-xl font-semibold text-gray-900 mb-4 flex items-center">
-                <span className="mr-2">💡</span>
-                Pro Tips
-              </h3>
-              <ul className="space-y-2">
-                {recipe.tips.map((tip, index) => (
-                  <li key={index} className="flex items-start text-gray-700">
-                    <span className="text-neutral-950 dark:text-white mr-2">✨</span>
-                    {tip}
-                  </li>
-                ))}
-              </ul>
-            </div>
+            {recipe.tips.length > 0 && (
+              <div className="mt-8 p-6 bg-neutral-100 dark:bg-neutral-900 rounded-lg border border-neutral-200 dark:border-neutral-700">
+                <h3 className="text-xl font-semibold text-gray-900 mb-4 flex items-center">
+                  <span className="mr-2">💡</span>
+                  Pro Tips
+                </h3>
+                <ul className="space-y-2">
+                  {recipe.tips.map((tip, index) => (
+                    <li key={index} className="flex items-start text-gray-700">
+                      <span className="text-neutral-950 dark:text-white mr-2">✨</span>
+                      {tip}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
 
             <div className="flex flex-col sm:flex-row gap-4 justify-between items-center mt-6 no-print">
               <Link
