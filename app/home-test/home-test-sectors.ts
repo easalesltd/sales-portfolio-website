@@ -244,6 +244,23 @@ export const HOME_TEST_SECTORS: HomeTestSector[] = [
       },
     ],
   },
+  {
+    id: 'wildflowers',
+    title: 'Wildflowers',
+    headline: 'Seedball.',
+    slides: [
+      {
+        id: 'seedball-tins',
+        statement: 'Seedball.',
+        ink: 'dark',
+        href: '/companies/seedball',
+        hero: {
+          src: '/images/companies/seedball/official/set-of-tins.jpg',
+          alt: 'Seedball wildflower seed tins in a picnic basket',
+        },
+      },
+    ],
+  },
 ];
 
 export const HOME_TEST_SLIDES = HOME_TEST_SECTORS.flatMap((sector) =>

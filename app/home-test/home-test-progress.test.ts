@@ -66,7 +66,11 @@ describe('home-test scroll mapping', () => {
     expect(sectorIndexForSlide(15)).toBe(3);
     expect(sectorIndexForSlide(16)).toBe(4);
     expect(sectorIndexForSlide(18)).toBe(5);
-    expect(HOME_TEST_SLIDES).toHaveLength(19);
+    expect(sectorIndexForSlide(19)).toBe(6);
+    expect(HOME_TEST_SLIDES).toHaveLength(20);
+    const wildflowers = HOME_TEST_SECTORS.find((sector) => sector.id === 'wildflowers');
+    expect(wildflowers?.slides.map((slide) => slide.id)).toEqual(['seedball-tins']);
+    expect(wildflowers?.slides[0]?.href).toBe('/companies/seedball');
     const confectionery = HOME_TEST_SECTORS.find((sector) => sector.id === 'confectionery');
     expect(confectionery?.slides.map((slide) => slide.id)).toEqual(['buttons']);
     expect(confectionery?.slides[0]?.hero.src).toContain('buttons.png');

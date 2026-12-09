@@ -158,6 +158,16 @@ export const companies: Company[] = [
     logoUrlDark: "/images/logos/cambridge-confectionery-company.png",
     catalogueUrl: "https://drive.google.com/drive/folders/1oTm-lvfd8tpfux5Vxqmd3M1PTNTX8YDl?usp=drive_link",
     websiteUrl: ""
+  },
+  {
+    id: "seedball",
+    name: "Seedball",
+    slug: "seedball",
+    description: "UK native wildflower seed balls, made in London. Each ball wraps the seeds in clay, peat-free compost and chilli so birds, ants and slugs leave them alone until they germinate. Recyclable tins, tubes, grab bags and branded seed boxes for garden centres, gift shops and wildlife retailers.",
+    logoUrl: "/images/logos/seedball.png",
+    catalogueUrl: "",
+    websiteUrl: "https://seedball.co.uk/",
+    alternateNames: ["Seed Ball"]
   }
 ].sort((a, b) => {
   // Alphabetical order, ignoring a leading "The" (e.g. "The Cambridge..." under "C").

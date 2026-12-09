@@ -120,6 +120,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       description:
         'Funky Monkey Gifts (FMG Signs & Gifts) wholesale — UK-made signature foil, street and LED signs, garden decor, chalkboards, mugs and personalised gifts from their family-run Hinckley factory.',
     },
+    'seedball': {
+      title: 'Seedball | UK Native Wildflower Seed Balls',
+      description:
+        'Seedball wholesale wildflower seed balls, made in London. Recyclable tins, tubes, grab bags and branded seed boxes for garden centres, gift shops and wildlife retailers.',
+    },
   };
 
   const metadata = companyMetadata[resolvedParams.slug as keyof typeof companyMetadata];
@@ -366,6 +371,17 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
     '/images/companies/rudi-and-bear/official/characters.jpg',
   ] : [];
 
+  const seedballBaseImages = resolvedParams.slug === 'seedball' ? [
+    '/images/companies/seedball/official/set-of-tins.jpg',
+    '/images/companies/seedball/official/bee-mix-grab-bag.jpg',
+    '/images/companies/seedball/official/tubes-display.jpg',
+    '/images/companies/seedball/official/love-seedbox.jpg',
+    '/images/companies/seedball/official/bee-mix-tin.jpg',
+    '/images/companies/seedball/official/urban-meadow-tin.jpg',
+    '/images/companies/seedball/official/wildflowers-for-bees.jpg',
+    '/images/companies/seedball/official/product-range.jpg',
+  ] : [];
+
   const funkyMonkeyGiftsBaseImages = resolvedParams.slug === 'funky-monkey-gifts' ? [
     '/images/companies/funky-monkey-gifts/official/led-bar-sign.jpg',
     '/images/companies/funky-monkey-gifts/official/signature-foil-cocktail-bar.jpg',
@@ -395,6 +411,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
   const cambridgeConfectioneryCompanyImages = shuffleArray(cambridgeConfectioneryCompanyBaseImages);
   const rudiAndBearImages = shuffleArray(rudiAndBearBaseImages);
   const funkyMonkeyGiftsImages = shuffleArray(funkyMonkeyGiftsBaseImages);
+  const seedballImages = shuffleArray(seedballBaseImages);
 
   const companyPageLogoSrc = company.logoUrlDark ?? company.logoUrl;
   const useLightMarkOnDark = Boolean(company.logoUrlDark);
@@ -646,6 +663,18 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
                       </p>
                     </div>
                   )}
+                  {resolvedParams.slug === 'seedball' && (
+                    <div className="mb-8">
+                      <ImageGallery images={seedballImages} interval={5500} />
+                      <p className="mt-2 text-xs text-gray-500">
+                        Product photography from{' '}
+                        <a href="https://seedball.co.uk/" className="underline underline-offset-2" target="_blank" rel="noopener noreferrer">
+                          Seedball
+                        </a>
+                        .
+                      </p>
+                    </div>
+                  )}
                 </div>
 
                 <div className="flex flex-wrap gap-4 mt-8">
@@ -734,6 +763,7 @@ function productSchemaImages(company: Company): string[] {
     'peppermint-grove': `${SITE_ORIGIN}/images/companies/peppermint-grove/PGA_Uk_Diffuser_Category_d8e301ee-42b8-4ef0-9d68-5221f68c83b3.jpeg`,
     'rudi-and-bear': `${SITE_ORIGIN}/images/companies/rudi-and-bear/official/display.jpg`,
     'funky-monkey-gifts': `${SITE_ORIGIN}/images/companies/funky-monkey-gifts/official/led-bar-sign.jpg`,
+    'seedball': `${SITE_ORIGIN}/images/companies/seedball/official/set-of-tins.jpg`,
   };
   const hero = heroBySlug[company.slug];
   return hero && hero !== logo ? [hero, logo] : [logo];
@@ -1139,6 +1169,25 @@ function generateStructuredData(company: Company) {
         'Suffolk Retail',
         'Norfolk Retail',
         'Essex Retail'
+      ]
+    },
+    'seedball': {
+      name: 'Seedball Sales Agent - UK Native Wildflower Seed Balls in East Anglia, Hertfordshire & Cambridgeshire',
+      description: 'UK native wildflower seed balls made in London. Recyclable tins, tubes, grab bags and branded seed boxes for garden centres, gift shops and wildlife retailers.',
+      categories: [
+        'Seedball',
+        'Seed Ball',
+        'Wildflower Seeds',
+        'Seed Balls',
+        'Garden Centre Gifts',
+        'Wildlife Gifts',
+        'Bee Friendly Gifts',
+        'Branded Seed Boxes',
+        'Eco Gifts',
+        'Wholesale Garden Gifts',
+        'East Anglia Retail',
+        'Hertfordshire Retail',
+        'Cambridgeshire Retail'
       ]
     }
   };
