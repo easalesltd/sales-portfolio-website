@@ -15238,7 +15238,7 @@ export type EnglishPyramidFixture = {
   postponed?: boolean;
 };
 
-/** Sweepstake fixtures for all 98 clubs (PL → NL South; title + survival drafts). ESPN covers PL→NL; NL North/South from Football Web Pages. League matches only — cup ties excluded. Fetched 2026-12-08 via npm run english-pyramid:fetch-fixtures. */
+/** Sweepstake fixtures for all 98 clubs (PL → NL South; title + survival drafts). ESPN covers PL→NL; NL North/South from Football Web Pages. League matches only — cup ties excluded. Fetched 2026-12-09 via npm run english-pyramid:fetch-fixtures. */
 export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
   {
     id: '2026-08-08-bil-dov',
@@ -18599,14 +18599,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2026-09-26T14:00Z',
     homeTeam: { name: 'Kidderminster Harriers', tla: 'KID' },
     awayTeam: { name: 'Yeovil Town', tla: 'YEO' },
-  },
-  {
-    id: '2026-09-26-mnf-ley',
-    utcDate: '2026-09-26T14:00Z',
-    homeTeam: { name: 'Mansfield Town', tla: 'MNF' },
-    awayTeam: { name: 'Leyton Orient', tla: 'LEY' },
-    /** League match postponed — no ledger result until it is rearranged. */
-    postponed: true,
   },
   {
     id: '2026-09-26-nwp-gri',
@@ -22415,14 +22407,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Bedford Town', tla: 'BED' },
   },
   {
-    id: '2026-12-01-spt-mac',
-    utcDate: '2026-12-01T19:45:00Z',
-    homeTeam: { name: 'Southport', tla: 'SPT' },
-    awayTeam: { name: 'Macclesfield', tla: 'MAC' },
-    /** League match postponed — no ledger result until it is rearranged. */
-    postponed: true,
-  },
-  {
     id: '2026-12-01-acc-cax',
     utcDate: '2026-12-01T19:45Z',
     homeTeam: { name: 'Accrington Stanley', tla: 'ACC' },
@@ -23797,6 +23781,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Aston Villa', tla: 'AVL' },
   },
   {
+    id: '2026-12-22-mnf-ley',
+    utcDate: '2026-12-22T19:45Z',
+    homeTeam: { name: 'Mansfield Town', tla: 'MNF' },
+    awayTeam: { name: 'Leyton Orient', tla: 'LEY' },
+  },
+  {
     id: '2026-12-26-heb-ssh',
     utcDate: '2026-12-26T12:30:00Z',
     homeTeam: { name: 'Hebburn Town', tla: 'HEB' },
@@ -23827,6 +23817,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Middlesbrough', tla: 'MID' },
   },
   {
+    id: '2026-12-26-brk-oxc',
+    utcDate: '2026-12-26T13:00:00Z',
+    homeTeam: { name: 'Brackley Town', tla: 'BRK' },
+    awayTeam: { name: 'Oxford City', tla: 'OXC' },
+  },
+  {
     id: '2026-12-26-ebb-dag',
     utcDate: '2026-12-26T13:00:00Z',
     homeTeam: { name: 'Ebbsfleet United', tla: 'EBB' },
@@ -23849,12 +23845,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2026-12-26T14:00:00Z',
     homeTeam: { name: 'Hemel Hempstead Town', tla: 'HEM' },
     awayTeam: { name: 'Chesham United', tla: 'CHU' },
-  },
-  {
-    id: '2026-12-26-brk-oxc',
-    utcDate: '2026-12-26T15:00:00Z',
-    homeTeam: { name: 'Brackley Town', tla: 'BRK' },
-    awayTeam: { name: 'Oxford City', tla: 'OXC' },
   },
   {
     id: '2026-12-26-chf-tel',
@@ -25441,6 +25431,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-01-12T19:45:00Z',
     homeTeam: { name: 'Folkestone Invicta', tla: 'FOL' },
     awayTeam: { name: 'Truro City', tla: 'TRU' },
+  },
+  {
+    id: '2027-01-12-spt-mac',
+    utcDate: '2027-01-12T19:45:00Z',
+    homeTeam: { name: 'Southport', tla: 'SPT' },
+    awayTeam: { name: 'Macclesfield', tla: 'MAC' },
   },
   {
     id: '2027-01-12-wah-dov',
