@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Tuesday\'s National League leftovers finally crawled into the ledger and Jon nearly pissed the whole lead away without touching the ball. Bedford Town gifted Oxford City a 1-2 after leading on an own goal, so Jon banks a majestic zero and sits on 530 while Scott\'s breath fogs the back of his neck.\n\nScott\'s Oxford City nicked that late away win for plus 4, Horsham then shipped three at home for minus 1 like a charity shop defence, and Darlington battered Worksop Town 3-1 on the road for plus 5. Net plus 8. Scott is on 529 and one shitty night from stealing the shirt.\n\nChris did fuck all in this scrap of fixtures and somehow still looks tidy on 492. Living off Hednesford Town and Tonbridge Angels from earlier. Fine. Boring. Effective.\n\nBen\'s Dagenham & Redbridge got rinsed 0-3 at home, minus 1 for the three-goal shower, then Morecambe pinched a filthy 0-1 at Spennymoor Town for plus 5. Net plus 4. Ben is on 479 and still somehow less tragic than the bottom two.\n\nAsh clocked off for the night. No new dirt. Ash is on 454, polishing the mid-table furniture.\n\nNest also ghosted these games. Nest is on 418, which is less a total and more a missing persons report.\n\nDave\'s Torquay United came from behind to spank Horsham 1-3 away for plus 5, then Worksop Town leaked three at home for minus 1. Net plus 4. Dave is on 388, still the league\'s emotional support punchbag.\n\nTable: Jon 530, Scott 529, Chris 492, Ben 479, Ash 454, Nest 418, Dave 388.';
+  'Jon\'s Portsmouth won 1-0 at Preston North End. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Jon is on 535.\n\nChris\'s Lincoln City beat Stoke City 2-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Chris is on 496.\n\nBen\'s Barrow and Tamworth played each other and finished 3-0. Plus 3 for the home win, plus 1 for the clean sheet, plus 1 for three or more for one, no win points, minus 1 for leaking three for the other. Ben is on 483.\n\nAsh\'s Preston North End lost 1-0 at home to Portsmouth. No win points, plus 1 for the red, net plus 1. Then Wealdstone drew 1-1 with Yeovil Town. Plus 1 for the draw, net plus 1. Then Southampton drew 1-1 with Burnley. Plus 1 for the draw, net plus 1. Ash is on 457.\n\nDave\'s Scunthorpe United lost 5-4 at home to AFC Fylde. No win points, plus 1 for three or more, minus 1 for leaking three, plus 1 for the red, net plus 1. Then Burnley drew 1-1 with Southampton. Plus 1 for the draw, net plus 1. Dave is on 390.\n\nTable: Jon 535, Scott 529, Chris 496, Ben 483, Ash 457, Nest 418, Dave 390.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -15223,6 +15223,72 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayTeam: { name: 'Darlington', tla: 'DAR' },
     homeGoals: 1,
     awayGoals: 3,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). FotMob cross-check unavailable: FotMob request failed (401) for https://www.fotmob.com/api/data/matches?date=20261209 */
+    id: '2026-12-09-brw-tam',
+    utcDate: '2026-12-09T19:45Z',
+    homeTeam: { name: 'Barrow', tla: 'BRW' },
+    awayTeam: { name: 'Tamworth', tla: 'TAM' },
+    homeGoals: 3,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-09-lin-stk',
+    utcDate: '2026-12-09T19:45Z',
+    homeTeam: { name: 'Lincoln City', tla: 'LIN' },
+    awayTeam: { name: 'Stoke City', tla: 'STK' },
+    homeGoals: 2,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-09-pne-por',
+    utcDate: '2026-12-09T19:45Z',
+    homeTeam: { name: 'Preston North End', tla: 'PNE' },
+    awayTeam: { name: 'Portsmouth', tla: 'POR' },
+    homeGoals: 0,
+    awayGoals: 1,
+    homeRedCards: 1,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). FotMob cross-check unavailable: FotMob request failed (401) for https://www.fotmob.com/api/data/matches?date=20261209 */
+    id: '2026-12-09-scu-fyl',
+    utcDate: '2026-12-09T19:45Z',
+    homeTeam: { name: 'Scunthorpe United', tla: 'SCU' },
+    awayTeam: { name: 'AFC Fylde', tla: 'FYL' },
+    homeGoals: 4,
+    awayGoals: 5,
+    homeRedCards: 1,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). FotMob cross-check unavailable: FotMob request failed (401) for https://www.fotmob.com/api/data/matches?date=20261209 */
+    id: '2026-12-09-yeo-wea',
+    utcDate: '2026-12-09T19:45Z',
+    homeTeam: { name: 'Yeovil Town', tla: 'YEO' },
+    awayTeam: { name: 'Wealdstone', tla: 'WEA' },
+    homeGoals: 1,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-09-sou-bur',
+    utcDate: '2026-12-09T20:00Z',
+    homeTeam: { name: 'Southampton', tla: 'SOU' },
+    awayTeam: { name: 'Burnley', tla: 'BUR' },
+    homeGoals: 1,
+    awayGoals: 1,
     homeRedCards: 0,
     awayRedCards: 0,
   },
