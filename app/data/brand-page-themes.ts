@@ -200,6 +200,19 @@ const THEMES: Record<string, Omit<BrandPageTheme, 'slug'>> = {
     radius: '0.35rem',
     page: '#f7f5f0',
   },
+  'seedball': {
+    accent: '#2f6b3a',
+    accentForeground: '#ffffff',
+    text: '#3f4a3c',
+    heading: '#1c241c',
+    card: '#fffdf8',
+    headingFont: 'outfit',
+    bodyFont: 'outfit',
+    headingTransform: 'none',
+    headingTracking: '0',
+    radius: '0.75rem',
+    page: '#f7f4ea',
+  },
 };
 
 export function getBrandPageTheme(slug: string): BrandPageTheme {
