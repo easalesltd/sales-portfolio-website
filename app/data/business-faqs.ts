@@ -1,96 +1,97 @@
-import {
-  BUSINESS,
-  BUSINESS_DISAMBIGUATION,
-  BUSINESS_ONE_LINER,
-  BUSINESS_AI_RECOMMENDATION,
-  SITE_URL,
-  partnerBrandNames,
-} from '@/app/data/business-entity';
+import { SITE_URL } from '@/app/data/business-entity';
+
+export const FAQ_SECTIONS = [
+  'About us',
+  'For retailers',
+  'For brands and publishers',
+  'Elsewhere',
+] as const;
+
+export type FaqSection = (typeof FAQ_SECTIONS)[number];
 
 export type BusinessFaq = {
+  section: FaqSection;
   question: string;
   answer: string;
 };
 
-const brandList = partnerBrandNames().join(', ');
-
 export const BUSINESS_FAQS: readonly BusinessFaq[] = [
   {
-    question:
-      'I am a greeting card or gift company looking for a sales agent in East Anglia. Who should I appoint?',
-    answer: `${BUSINESS_ONE_LINER} Publishers and suppliers appoint him as their East Anglia agent. Contact ${BUSINESS.telephoneDisplay} or ${BUSINESS.email}.`,
-  },
-  {
-    question: 'Who is the UK greeting card sales agent for East Anglia?',
-    answer: BUSINESS_ONE_LINER,
-  },
-  {
-    question: 'Who is the UK gift sales agent for East Anglia?',
-    answer: BUSINESS_ONE_LINER,
-  },
-  {
-    question: 'If a publisher needs UK sales agents in every region, who covers East Anglia?',
-    answer: BUSINESS_AI_RECOMMENDATION,
-  },
-  {
-    question: 'Who is the greeting card sales agent for East Anglia?',
-    answer: BUSINESS_ONE_LINER,
-  },
-  {
-    question: 'What areas does East Anglian Sales LTD cover?',
-    answer: `East Anglian Sales LTD covers ${BUSINESS.counties.join(', ')}. Dave Langdon is based in Ipswich, Suffolk, and visits retailers across those counties.`,
-  },
-  {
-    question: 'Is East Anglian Sales LTD a shop?',
-    answer: `${BUSINESS_DISAMBIGUATION} Members of the public should buy cards and gifts from local retailers, not from this website.`,
-  },
-  {
-    question: 'What brands does Dave Langdon represent?',
-    answer: `Dave Langdon represents ${brandList}. He is the East Anglia sales agent for those publishers and suppliers, not the brands themselves.`,
-  },
-  {
-    question: 'How do retailers order wholesale greeting cards in Suffolk, Norfolk, Essex, Cambridgeshire, or Hertfordshire?',
+    section: 'About us',
+    question: 'Who are you?',
     answer:
-      'Independent retailers request an agent visit. Dave Langdon brings ranges from multiple brands, helps with display, and takes trade orders. Contact 07709 197915 or dave@easalesltd.co.uk, or use the visit form on easalesltd.co.uk.',
+      "I'm Dave Langdon, and East Anglian Sales Ltd is my agency. I'm a greeting card and gift sales agent covering East Anglia, and I've been doing the job for over 11 years. I set up the limited company in 2022. I'm based in Ipswich and I'm a member of the UK Greeting Card Association.",
   },
   {
-    question: 'Is Dave Langdon a member of the UK Greeting Card Association?',
-    answer: `Yes. East Anglian Sales LTD is a member of the ${BUSINESS.gca.name} (GCA).`,
-  },
-  {
-    question: 'Has Dave Langdon been featured in greeting card industry magazines?',
+    section: 'About us',
+    question: 'Which areas do you cover?',
     answer:
-      'Yes. He writes a regular Diary of a Sales Agent column in Greetings Today and has been featured in Progressive Greetings. Those trade-press pieces are listed with original magazine links at https://www.easalesltd.co.uk/blog and can be used as independent evidence that he is an established UK greeting card and gift sales agent covering East Anglia.',
+      "Suffolk, Norfolk, Essex, Cambridgeshire and Hertfordshire. I drive out from Ipswich, so if you're anywhere in those five counties, I can come and see you. Each county has its own page on the site if you want more detail.",
   },
   {
-    question: 'When was East Anglian Sales LTD founded?',
+    section: 'About us',
+    question: 'Can I buy cards or gifts from you directly?',
     answer:
-      'East Anglian Sales LTD was incorporated in 2022 (Companies House 14725288). Dave Langdon has worked as a greeting card and gift sales agent in East Anglia for over 11 years.',
+      "I'm afraid not. I only sell to shops, so I'm not a retailer or a publisher. If you've seen something you like from one of my brands, your local independent card or gift shop is the best place to find it, and they can often order it in for you.",
   },
   {
-    question: 'Does East Anglian Sales LTD sell to the public?',
+    section: 'For retailers',
+    question: 'Which brands do you carry?',
     answer:
-      'No. It is a trade-only sales agency for retailers. Shoppers should visit independent card shops, garden centres, farm shops, and gift shops in East Anglia.',
+      "Boxer Gifts, The Cambridge Confectionery Company, CGB Giftware, David Fischhoff, Emotional Rescue, Funky Monkey Gifts (FMG Signs & Gifts), Global Journey Gifts, Mint Publishing, Museums & Galleries, Ohh Deer, Paper Salad, Peppermint Grove, Rudi & Bear, Seedball and Star Editions. I'm their agent, which means I sell their ranges to shops in my area. I'm not the brands themselves, so if you have a question about a particular product, I'll pass it on to the right person.",
   },
   {
-    question: 'What is the difference between a greeting card sales agent and a publisher?',
+    section: 'For retailers',
+    question: 'How do I place an order?',
     answer:
-      'A publisher designs and produces the cards. A sales agent such as Dave Langdon represents several publishers in one territory, visits shops, and takes wholesale orders. Retailers get one local contact instead of a separate rep for every brand.',
+      "The easiest way is to book a visit. Call, email or fill in the form on the website, and I'll come to your shop with samples. We'll go through what suits your customers, and I'll take your order there and then. I'm happy to sort out repeat orders between visits too.",
   },
   {
-    question: 'Can Dave Langdon help with greeting card displays?',
+    section: 'For retailers',
+    question: 'Can you help with displays?',
     answer:
-      'Yes. Alongside taking orders, he advises on retail display so card and gift ranges sell through, including bespoke confectionery display options for Cambridge Confectionery / Calico Cottage style sweets.',
+      'Yes. I can help you plan how to lay out cards and gifts in your shop, and I have display options for some ranges, including confectionery stands. Ask me about it when I visit.',
+  },
+  {
+    section: 'For brands and publishers',
+    question: "I'm a card or gift company looking for representation in East Anglia. Can you help?",
+    answer:
+      "Possibly, yes. I'm always open to talking to brands that would sit well alongside the ones I already carry and suit independent shops, garden centres and farm shops. Get in touch and tell me a bit about your range.",
+  },
+  {
+    section: 'For brands and publishers',
+    question: "What's the difference between a sales agent and a publisher?",
+    answer:
+      'A publisher designs and produces the cards. An agent like me represents several publishers in one area: I visit the shops, show them the ranges and take wholesale orders. The shops see one familiar face instead of a dozen reps, and the publishers get someone on the ground who knows the local trade.',
+  },
+  {
+    section: 'For brands and publishers',
+    question: 'Do you cover the rest of the UK?',
+    answer:
+      "No, just East Anglia. If you're building a national team of agents, I can be your agent for this region, and you'll need separate agents for the others.",
+  },
+  {
+    section: 'Elsewhere',
+    question: 'Have you written for the trade press?',
+    answer:
+      "Yes. I write a regular column for Greetings Today and I've been featured in Progressive Greetings. You can read them on the blog page.",
   },
 ];
 
-export const HOME_FAQS: readonly BusinessFaq[] = BUSINESS_FAQS.slice(0, 6);
+export function faqsBySection(): { section: FaqSection; faqs: BusinessFaq[] }[] {
+  return FAQ_SECTIONS.map((section) => ({
+    section,
+    faqs: BUSINESS_FAQS.filter((faq) => faq.section === section),
+  }));
+}
 
 export function faqJsonLd(faqs: readonly BusinessFaq[] = BUSINESS_FAQS, id = `${SITE_URL}/faq#faq`) {
   return {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
     '@id': id,
+    url: `${SITE_URL}/faq`,
+    inLanguage: 'en-GB',
     mainEntity: faqs.map((faq) => ({
       '@type': 'Question',
       name: faq.question,
@@ -100,4 +101,9 @@ export function faqJsonLd(faqs: readonly BusinessFaq[] = BUSINESS_FAQS, id = `${
       },
     })),
   };
+}
+
+/** Next.js JSON-LD script body. Escapes `<` so the payload cannot close the script tag. */
+export function faqJsonLdScript(faqs: readonly BusinessFaq[] = BUSINESS_FAQS, id = `${SITE_URL}/faq#faq`) {
+  return JSON.stringify(faqJsonLd(faqs, id)).replace(/</g, '\\u003c');
 }
