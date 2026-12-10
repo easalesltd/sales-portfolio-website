@@ -126,9 +126,6 @@ export const metadata: Metadata = {
         }
       : {}),
   },
-  other: {
-    'business-profile-verification': 'YI4HYAMZs0h--m7ZkOO16ey6N24yIxlHdIcNxdQGrAc',
-  },
   openGraph: {
     title: "Dave Langdon - UK Greeting Card Sales Agent | East Anglia",
     description: HOME_PAGE_META_DESCRIPTION,
@@ -203,6 +200,11 @@ export default async function RootLayout({
   return (
     <html lang="en-GB">
       <head>
+        {/* Literal tag: Next streams metadata.other after </head> on this dynamic layout, and ChatGPT only reads <head>. */}
+        <meta
+          name="business-profile-verification"
+          content="YI4HYAMZs0h--m7ZkOO16ey6N24yIxlHdIcNxdQGrAc"
+        />
         {/* Preload critical assets */}
         <link
           rel="preload"
