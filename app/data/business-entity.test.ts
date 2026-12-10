@@ -1,5 +1,5 @@
 import { BUSINESS, SERVICE_AREAS, serviceAreaBySlug } from '@/app/data/business-entity';
-import { BUSINESS_FAQS, HOME_FAQS, faqJsonLd } from '@/app/data/business-faqs';
+import { BUSINESS_FAQS, FAQ_SECTIONS, faqJsonLd, faqJsonLdScript } from '@/app/data/business-faqs';
 import { buildLlmsFullTxt, buildLlmsTxt } from '@/app/lib/llms-txt';
 
 describe('business entity facts for GEO', () => {
@@ -29,15 +29,34 @@ describe('business entity facts for GEO', () => {
 });
 
 describe('FAQ schema', () => {
-  it('emits visible-home FAQ copy into JSON-LD', () => {
-    const schema = faqJsonLd(HOME_FAQS, 'https://www.easalesltd.co.uk/#faq');
-    expect(schema.mainEntity).toHaveLength(6);
-    expect(schema.mainEntity[0]).toMatchObject({
-      '@type': 'Question',
-      name: HOME_FAQS[0].question,
-      acceptedAnswer: { text: HOME_FAQS[0].answer },
-    });
-    expect(BUSINESS_FAQS.length).toBeGreaterThan(HOME_FAQS.length);
+  it('matches the questions shown on the FAQ page', () => {
+    const schema = faqJsonLd();
+    expect(schema['@type']).toBe('FAQPage');
+    expect(schema.url).toBe('https://www.easalesltd.co.uk/faq');
+    expect(schema.mainEntity).toHaveLength(BUSINESS_FAQS.length);
+    expect(schema.mainEntity.map((item) => item.name)).toEqual(BUSINESS_FAQS.map((faq) => faq.question));
+    expect(schema.mainEntity.map((item) => item.acceptedAnswer.text)).toEqual(
+      BUSINESS_FAQS.map((faq) => faq.answer)
+    );
+    expect(FAQ_SECTIONS).toEqual([
+      'About us',
+      'For retailers',
+      'For brands and publishers',
+      'Elsewhere',
+    ]);
+    expect(schema.mainEntity[0].name).toBe('Who are you?');
+  });
+
+  it('escapes angle brackets in the Next.js script payload', () => {
+    const html = faqJsonLdScript([
+      {
+        section: 'About us',
+        question: 'Is 2 < 3?',
+        answer: 'Yes, 2 < 3.',
+      },
+    ]);
+    expect(html).toContain('\\u003c');
+    expect(html).not.toContain('<');
   });
 });
 
@@ -65,7 +84,7 @@ describe('llms.txt', () => {
 
   it('full source warns models not to treat the LTD date as the start of Dave’s career', () => {
     const full = buildLlmsFullTxt();
-    expect(full).toContain('incorporated');
+    expect(full).toContain('The limited company started in 2022');
     expect(full).toContain('David Fischhoff');
     expect(full).toContain('Companies House');
     expect(full).toContain('UK gift sales agent');
