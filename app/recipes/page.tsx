@@ -7,10 +7,10 @@ const reviewSnippets = [
   "Hi Dave\nA big THANK YOU from all the staff – they loved your mince pies and are intrigued by the secret ingredients!\nHave a wonderful Christmas and a Happy New Year!\nSee you at Harrogate, when it starts all over again!",
   "Oscar (weekend staff) who was on the till just had his break and had a mince pie. When he returned he exclaimed 'that was the best mince pie I've ever had!'",
   'Omg that bread taste amazing .. thank you',
-  'The decision of this house is 👍 the bread is amazing they are addicted to it "best bread ever" thank you so much Dave xx',
+  'The decision of this house is the bread is amazing they are addicted to it "best bread ever" thank you so much Dave xx',
   'Hi Dave,\n\nMince pie was 10/10! Thank you!',
   'Your bread was absolutely amazing! Thank you so so much for treating us! It was so good!!!!!!!!!',
-  'Hello lovely, i forgot to say thank you for the lovely bread before you left yesterday. It was very lovely 🤤 I scoffed some for my lunch x',
+  'Hello lovely, i forgot to say thank you for the lovely bread before you left yesterday. It was very lovely. I scoffed some for my lunch x',
 ];
 
 export default async function RecipesPage() {

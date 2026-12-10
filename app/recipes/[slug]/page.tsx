@@ -156,8 +156,7 @@ export default async function RecipePage({ params }: { params: Promise<{ slug: s
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {/* Ingredients */}
               <div>
-                <h2 className="text-2xl font-semibold text-gray-900 mb-4 flex items-center">
-                  <span className="mr-2">📝</span>
+                <h2 className="text-2xl font-semibold text-gray-900 mb-4">
                   Ingredients
                 </h2>
                 <ul className="space-y-2">
@@ -172,8 +171,7 @@ export default async function RecipePage({ params }: { params: Promise<{ slug: s
 
               {/* Instructions */}
               <div>
-                <h2 className="text-2xl font-semibold text-gray-900 mb-4 flex items-center">
-                  <span className="mr-2">👨‍🍳</span>
+                <h2 className="text-2xl font-semibold text-gray-900 mb-4">
                   Instructions
                 </h2>
                 <ol className="space-y-3">
@@ -191,14 +189,13 @@ export default async function RecipePage({ params }: { params: Promise<{ slug: s
 
             {recipe.tips.length > 0 && (
               <div className="mt-8 p-6 bg-neutral-100 dark:bg-neutral-900 rounded-lg border border-neutral-200 dark:border-neutral-700">
-                <h3 className="text-xl font-semibold text-gray-900 mb-4 flex items-center">
-                  <span className="mr-2">💡</span>
+                <h3 className="text-xl font-semibold text-gray-900 mb-4">
                   Pro Tips
                 </h3>
                 <ul className="space-y-2">
                   {recipe.tips.map((tip, index) => (
                     <li key={index} className="flex items-start text-gray-700">
-                      <span className="text-neutral-950 dark:text-white mr-2">✨</span>
+                      <span className="text-neutral-950 dark:text-white mr-2">•</span>
                       {tip}
                     </li>
                   ))}
