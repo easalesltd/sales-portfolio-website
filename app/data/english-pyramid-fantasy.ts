@@ -15315,7 +15315,7 @@ export type EnglishPyramidFixture = {
   postponed?: boolean;
 };
 
-/** Sweepstake fixtures for all 98 clubs (PL → NL South; title + survival drafts). ESPN covers PL→NL; NL North/South from Football Web Pages. League matches only — cup ties excluded. Fetched 2026-12-09 via npm run english-pyramid:fetch-fixtures. */
+/** Sweepstake fixtures for all 98 clubs (PL → NL South; title + survival drafts). ESPN covers PL→NL; NL North/South from Football Web Pages. League matches only — cup ties excluded. Fetched 2026-12-11 via npm run english-pyramid:fetch-fixtures. */
 export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
   {
     id: '2026-08-08-bil-dov',
@@ -24692,8 +24692,8 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Chelsea', tla: 'CHE' },
   },
   {
-    id: '2027-01-01-mil-wol',
-    utcDate: '2027-01-01T12:30Z',
+    id: '2026-12-12-mil-wol',
+    utcDate: '2026-12-12T15:00:00Z',
     homeTeam: { name: 'Millwall', tla: 'MIL' },
     awayTeam: { name: 'Wolverhampton Wanderers', tla: 'WOL' },
   },
@@ -24704,14 +24704,14 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Shrewsbury Town', tla: 'SHR' },
   },
   {
-    id: '2027-01-01-bir-por',
-    utcDate: '2027-01-01T15:00Z',
+    id: '2026-12-12-bir-por',
+    utcDate: '2026-12-12T15:00:00Z',
     homeTeam: { name: 'Birmingham City', tla: 'BIR' },
     awayTeam: { name: 'Portsmouth', tla: 'POR' },
   },
   {
-    id: '2027-01-01-brc-whu',
-    utcDate: '2027-01-01T15:00Z',
+    id: '2026-12-12-brc-whu',
+    utcDate: '2026-12-12T15:00:00Z',
     homeTeam: { name: 'Bristol City', tla: 'BRC' },
     awayTeam: { name: 'West Ham United', tla: 'WHU' },
   },
@@ -24728,8 +24728,8 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Notts County', tla: 'NCO' },
   },
   {
-    id: '2027-01-01-der-blk',
-    utcDate: '2027-01-01T15:00Z',
+    id: '2026-12-12-der-blk',
+    utcDate: '2026-12-12T15:00:00Z',
     homeTeam: { name: 'Derby County', tla: 'DER' },
     awayTeam: { name: 'Blackburn Rovers', tla: 'BLK' },
   },
@@ -24746,8 +24746,8 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Oxford United', tla: 'OXF' },
   },
   {
-    id: '2027-01-01-mid-pne',
-    utcDate: '2027-01-01T15:00Z',
+    id: '2026-12-12-mid-pne',
+    utcDate: '2026-12-12T12:30:00Z',
     homeTeam: { name: 'Middlesbrough', tla: 'MID' },
     awayTeam: { name: 'Preston North End', tla: 'PNE' },
   },
@@ -24788,14 +24788,14 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Huddersfield Town', tla: 'HUD' },
   },
   {
-    id: '2027-01-01-sou-cdf',
-    utcDate: '2027-01-01T15:00Z',
+    id: '2026-12-12-sou-cdf',
+    utcDate: '2026-12-12T15:00:00Z',
     homeTeam: { name: 'Southampton', tla: 'SOU' },
     awayTeam: { name: 'Cardiff City', tla: 'CDF' },
   },
   {
-    id: '2027-01-01-swa-cha',
-    utcDate: '2027-01-01T15:00Z',
+    id: '2026-12-12-swa-cha',
+    utcDate: '2026-12-12T15:00:00Z',
     homeTeam: { name: 'Swansea City', tla: 'SWA' },
     awayTeam: { name: 'Charlton Athletic', tla: 'CHA' },
   },
@@ -24818,8 +24818,8 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Peterborough United', tla: 'PET' },
   },
   {
-    id: '2027-01-01-wxm-bol',
-    utcDate: '2027-01-01T15:00Z',
+    id: '2026-12-11-wxm-bol',
+    utcDate: '2026-12-11T20:00:00Z',
     homeTeam: { name: 'Wrexham', tla: 'WXM' },
     awayTeam: { name: 'Bolton Wanderers', tla: 'BOL' },
   },
@@ -24836,8 +24836,8 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Salford City', tla: 'SAL' },
   },
   {
-    id: '2027-01-01-bur-shu',
-    utcDate: '2027-01-01T17:30Z',
+    id: '2026-12-12-bur-shu',
+    utcDate: '2026-12-12T15:00:00Z',
     homeTeam: { name: 'Burnley', tla: 'BUR' },
     awayTeam: { name: 'Sheffield United', tla: 'SHU' },
   },
@@ -25416,6 +25416,8 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-01-09T15:00Z',
     homeTeam: { name: 'Leicester City', tla: 'LEI' },
     awayTeam: { name: 'Reading', tla: 'REA' },
+    /** League match postponed — no ledger result until it is rearranged. */
+    postponed: true,
   },
   {
     id: '2027-01-09-lut-shw',
