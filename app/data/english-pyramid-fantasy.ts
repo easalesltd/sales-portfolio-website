@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Jon sat at Deepdale sipping champagne while Portsmouth nicked a filthy 1-0 away win and a clean sheet. Five points of pure away-day thievery. Jon is on 535 and looking smug as hell.\n\nChris\'s Lincoln City battered Stoke City 2-0 at home with a shutout, because apparently midweek football still loves him. Chris is on 496 and climbing like he has somewhere to be.\n\nBen owned both ends of Barrow 3-0 Tamworth, which is the football equivalent of punching yourself in the face and still asking for a medal. One side bags the win, clean sheet and three-goal bonus; the other gets mugged for three. Ben is on 483 and somehow still upright.\n\nAsh\'s Preston North End lost 0-1 at home, went down to ten men, and still scraped a pity red-card point. Wealdstone then ground out a 1-1 at Yeovil Town, and Southampton did the same boring 1-1 with Burnley. Three scraps from the scrapheap. Ash is on 457.\n\nDave\'s Scunthorpe United lost 4-5 at home to AFC Fylde in a nine-goal shitshow, then Burnley clung on for a 1-1 at Southampton. Two points from chaos and a shrug. Dave is on 390, still propping the door open.\n\nScott did fuck all and remains second on 529. Nest also ghosted the night and sits on 418, which is at least consistent.\n\nTable: Jon 535, Scott 529, Chris 496, Ben 483, Ash 457, Nest 418, Dave 390.';
+  'Chris\'s Wednesday lost 2-0 at Leicester. No win points, net zero. Chris is on 496.\n\nNest\'s Leicester beat Wednesday 2-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Nest is on 422.\n\nJon still leads on 535 without a club kicking a ball. Dave is still last on 390.\n\nTable: Jon 535, Scott 529, Chris 496, Ben 483, Ash 457, Nest 422, Dave 390.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -15289,6 +15289,17 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayTeam: { name: 'Burnley', tla: 'BUR' },
     homeGoals: 1,
     awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-10-lei-shw',
+    utcDate: '2026-12-10T20:00Z',
+    homeTeam: { name: 'Leicester City', tla: 'LEI' },
+    awayTeam: { name: 'Sheffield Wednesday', tla: 'SHW' },
+    homeGoals: 2,
+    awayGoals: 0,
     homeRedCards: 0,
     awayRedCards: 0,
   },
