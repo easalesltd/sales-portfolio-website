@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Jon\'s Stockport County drew 1-1 with Stevenage. Plus 1 for the draw, net plus 1. Then Macclesfield served up a boring 0-0 against Worksop Town. Minus 1 for the 0-0, net minus 1. Then Newport County drew 2-2 with Crawley Town. Plus 1 for the draw, net plus 1. Then Fulham lost 2-0 at home to Brentford. No win points, net zero. Then Oxford United beat Blackpool 3-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Portsmouth lost 1-0 at home to Birmingham City. No win points, net zero. Then Birmingham City won 1-0 at Portsmouth. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Salford City beat Colchester United 1-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Then Chelsea drew 3-3 with City. Plus 1 for the draw, plus 1 for three or more, minus 1 for leaking three, net plus 1. Jon is on 550.\n\nScott\'s Burton Albion lost 5-2 at home to Reading. No win points, minus 1 for leaking three, net minus 1. Then Chesterfield beat Grimsby Town 1-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Then Crawley Town drew 2-2 with Newport County. Plus 1 for the draw, net plus 1. Then Luton Town lost 3-1 at home to Wigan Athletic. No win points, minus 1 for leaking three, net minus 1. Then Wolves drew 1-1 with Millwall. Plus 1 for the draw, net plus 1. Scott is on 537.\n\nChris\'s Maidstone United drew 2-2 with Farnborough. Plus 1 for the draw, net plus 1. Then Barnet beat Northampton Town 1-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Then AFC Wimbledon lost 2-1 at Bradford City. No win points, net zero. Then Cheltenham Town beat Crewe Alexandra 4-2 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Newcastle won 3-0 at Ipswich. Plus 4 for the away win, plus 1 for the clean sheet, plus 1 for three or more, net plus 6. Then West Ham beat Bristol City 2-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Chris is on 515.\n\nBen\'s Grimsby Town lost 1-0 at Chesterfield. No win points, net zero. Then Middlesbrough won 3-1 at Preston North End. Plus 4 for the away win, plus 1 for three or more, net plus 5. Then Cardiff City beat Southampton 4-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Fleetwood Town beat Swindon Town 2-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Then Huddersfield Town beat Leyton Orient 1-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Then Liverpool served up a boring 0-0 against Leeds United. Minus 1 for the 0-0, net minus 1. Then Notts County beat Plymouth Argyle 1-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Ben is on 503.\n\nAsh\'s Preston North End lost 3-1 at home to Middlesbrough. No win points, minus 1 for leaking three, net minus 1. Then York City lost 3-1 at Tranmere Rovers. No win points, minus 1 for leaking three, net minus 1. Then Southampton lost 4-1 at Cardiff City. No win points, minus 1 for leaking three, plus 1 for the red, net zero. Then Leyton Orient lost 1-0 at Huddersfield Town. No win points, net zero. Then MK Dons beat Cambridge United 4-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Shrewsbury Town lost 3-2 at home to Port Vale. No win points, minus 1 for leaking three, net minus 1. Ash is on 458.\n\nNest\'s Blackburn Rovers lost 1-0 at home to Derby County. No win points, net zero. Then Bristol Rovers lost 2-0 at home to Accrington Stanley. No win points, net zero. Then Accrington Stanley won 2-0 at Bristol Rovers. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Bromley drew 1-1 with Doncaster Rovers. Plus 1 for the draw, net plus 1. Then Leeds United served up a boring 0-0 against Liverpool. Minus 1 for the 0-0, net minus 1. Then Sheffield United beat Burnley 3-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, plus 1 for three or more, net plus 5. Nest is on 432.\n\nDave\'s Tranmere Rovers beat York City 3-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Worksop Town served up a boring 0-0 against Macclesfield. Minus 1 for the 0-0, net minus 1. Then Charlton Athletic drew 1-1 with Swansea City. Plus 1 for the draw, net plus 1. Then Ipswich lost 3-0 at home to Newcastle. No win points, minus 1 for leaking three, net minus 1. Then Cambridge United lost 4-1 at MK Dons. No win points, minus 1 for leaking three, net minus 1. Then Plymouth Argyle lost 1-0 at Notts County. No win points, net zero. Then Port Vale won 3-2 at Shrewsbury Town. Plus 4 for the away win, plus 1 for three or more, net plus 5. Then Burnley lost 3-0 at Sheffield United. No win points, minus 1 for leaking three, net minus 1. Then City drew 3-3 with Chelsea. Plus 1 for the draw, plus 1 for three or more, minus 1 for leaking three, net plus 1. Dave is on 397.\n\nTable: Jon 550, Scott 537, Chris 515, Ben 503, Ash 458, Nest 432, Dave 397.';
+  'Saturday turned into a twelve hour hostage situation and somehow Jon still walks out smelling of money. Stockport County and Newport County both drew, Macclesfield served a 0-0 that should be illegal, and Fulham got rolled at home by Brentford like a wet carpet. Then Oxford United leathered Blackpool 3-1, Birmingham City nicked a clean sheet at Portsmouth, Salford City did the boring grown-up 1-0, and Chelsea escaped City 3-3 after both defences rang the fire brigade. Jon is on 550 and the rest of you are arguing over who gets to polish his boots.\n\nScott watched Burton Albion concede five at home to Reading. Five. At home. That is not defending, that is a guided tour. Chesterfield patched some dignity with a 1-0, Crawley Town shared the mess with Newport, Luton Town got done 3-1 by Wigan Athletic, and Wolves and Millwall played the football equivalent of a shrug. Scott is on 537, still second, still one Burton meltdown from a coroner\'s report.\n\nChris keeps stacking boring competence like a man who has never known shame. Maidstone United drew at Farnborough, Barnet won 1-0, Cheltenham Town smashed Crewe Alexandra 4-2, Newcastle United blanked Ipswich 3-0 on the road, West Ham blanked Bristol City, and Chester FC clung onto a 2-2 with Chorley after nearly bottled it late. AFC Wimbledon lost at Bradford City because somebody has to keep the emotional support goat warm. Chris is on 516.\n\nBen had Middlesbrough batter Preston North End, Cardiff City carve Southampton open 4-1, Fleetwood Town and Huddersfield Town bank clean sheets, and Notts County shove Plymouth Argyle aside. Then Liverpool and Leeds United produced a 0-0 so barren it should be taxed as undeveloped land, and Grimsby Town lost again because of course they did. Ben is on 503 and somehow still looks smug about it.\n\nAsh spent the afternoon collecting bruises. Preston North End, York City, Southampton (red card consolation prize, you absolute romantic), Leyton Orient, and Shrewsbury Town all lost. MK Dons finally did something useful and spanked Cambridge United 4-1, then AFC Totton somehow won 3-2 at home against Farnham Town like a pub side that found a set piece. Ash is on 462. That is not a revival. That is CPR with a half-empty defibrillator.\n\nNest got Accrington Stanley nicking a clean sheet at Bristol Rovers and Sheffield United bullying Burnley 3-0, which is lovely, then Farnham Town shipped three at Totton and Harborough Town lost 1-0 at Hereford like a club that treats clean sheets as folklore. Blackburn Rovers lost at home, Bromley drew, Leeds United joined the Anfield boredom cult. Nest is on 431 and sliding toward the furniture.\n\nDave remains the league\'s emotional support bin fire. Tranmere Rovers battered York City, Port Vale pinched a 3-2 at Shrewsbury Town, City threw a six goal party with Chelsea, and then Ipswich, Cambridge United, Plymouth Argyle, and Burnley all faceplanted in formation while Worksop Town gifted everyone a 0-0 migraine. Dave is on 397. If dignity was a clean sheet he would still be searching for one under the sofa.\n\nTable: Jon 550, Scott 537, Chris 516, Ben 503, Ash 462, Nest 431, Dave 397.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -15370,6 +15370,28 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayRedCards: 0,
   },
   {
+    /** Verified final score (BBC Sport / Farnham Herald). Red cards: none reported. */
+    id: '2026-12-12-aft-fnh',
+    utcDate: '2026-12-12T15:00:00Z',
+    homeTeam: { name: 'AFC Totton', tla: 'AFT' },
+    awayTeam: { name: 'Farnham Town', tla: 'FNH' },
+    homeGoals: 3,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final score (BBC Sport / Chester FC). Red cards: none reported. */
+    id: '2026-12-12-chf-cho',
+    utcDate: '2026-12-12T15:00:00Z',
+    homeTeam: { name: 'Chester FC', tla: 'CHF' },
+    awayTeam: { name: 'Chorley', tla: 'CHO' },
+    homeGoals: 2,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
     /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
     id: '2026-12-12-far-mai',
     utcDate: '2026-12-12T15:00:00Z',
@@ -15380,6 +15402,17 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     homeRedCards: 0,
     awayRedCards: 0,
     redsUnchecked: true,
+  },
+  {
+    /** Verified final score (BBC Sport / Hereford FC). Red cards: none reported. */
+    id: '2026-12-12-her-hbo',
+    utcDate: '2026-12-12T15:00:00Z',
+    homeTeam: { name: 'Hereford', tla: 'HER' },
+    awayTeam: { name: 'Harborough Town', tla: 'HBO' },
+    homeGoals: 1,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
   },
   {
     /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
