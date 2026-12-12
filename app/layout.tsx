@@ -5,7 +5,7 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import Link from "next/link";
 import Image from "next/image";
-import { FaEnvelope, FaFacebook, FaInstagram, FaPhone } from 'react-icons/fa';
+import { FaAmazon, FaEnvelope, FaFacebook, FaInstagram, FaPhone } from 'react-icons/fa';
 import Script from 'next/script';
 import dynamic from 'next/dynamic';
 import { companies, type Company } from './data/companies';
@@ -24,6 +24,7 @@ import {
   UK_GREETING_CARD_ASSOCIATION_URL,
 } from './lib/home-page-meta-description';
 import { BUSINESS, FACEBOOK_PAGE_URL } from './data/business-entity';
+import { AMAZON_STORE_PATH } from './lib/amazon-appstore';
 
 // Optimize font loading with display swap and preload
 const inter = Inter({ 
@@ -611,6 +612,14 @@ export default async function RootLayout({
                   >
                     <FaInstagram className="h-5 w-5 shrink-0" aria-hidden />
                     @eastangliansalesltd
+                  </a>
+                  <a
+                    href={AMAZON_STORE_PATH}
+                    className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-md text-sm font-semibold border border-neutral-900 dark:border-neutral-200 text-neutral-900 dark:text-neutral-100 bg-white dark:bg-neutral-950 hover:bg-neutral-100 dark:hover:bg-neutral-900 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-neutral-800 dark:focus-visible:ring-neutral-300 dark:focus-visible:ring-offset-neutral-950"
+                    aria-label="TBIPTV Xstream on the Amazon Appstore"
+                  >
+                    <FaAmazon className="h-5 w-5 shrink-0" aria-hidden />
+                    Amazon
                   </a>
                 </div>
               </div>
