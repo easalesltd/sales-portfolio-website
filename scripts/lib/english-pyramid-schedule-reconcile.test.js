@@ -434,4 +434,39 @@ describe('ESPN postponement detection', () => {
       expect.objectContaining({ type: 'postpone', id: '2026-09-26-cra-bar' }),
     ]);
   });
+
+  it('moves a fixture when ESPN lists the same home and away on another day', () => {
+    const patches = patchesFromEspnEvents([crawley], [
+      {
+        homeTla: 'CRA',
+        awayTla: 'BAR',
+        postponed: false,
+        utcDate: '2026-09-25T19:45:00Z',
+      },
+    ]);
+    expect(patches[0]).toMatchObject({
+      type: 'move',
+      fromId: '2026-09-26-cra-bar',
+      toId: '2026-09-25-cra-bar',
+      utcDate: '2026-09-25T19:45:00Z',
+    });
+  });
+
+  it('does not drag a return fixture onto the opposite meeting', () => {
+    const returnLeg = {
+      id: '2027-01-01-mil-wol',
+      utcDate: '2027-01-01T12:30Z',
+      homeTeam: { name: 'Millwall', tla: 'MIL' },
+      awayTeam: { name: 'Wolverhampton Wanderers', tla: 'WOL' },
+    };
+    const patches = patchesFromEspnEvents([returnLeg], [
+      {
+        homeTla: 'WOL',
+        awayTla: 'MIL',
+        postponed: false,
+        utcDate: '2026-12-12T15:00:00Z',
+      },
+    ]);
+    expect(patches).toEqual([]);
+  });
 });

@@ -140,7 +140,12 @@ function patchesFromFotMobDay(fixtures, date, payload) {
 function patchesFromEspnEvents(fixtures, events) {
   const patches = [];
   for (const fixture of fixtures) {
-    const event = findEspnEventForFixture(events, fixture.homeTeam.tla, fixture.awayTeam.tla);
+    // Same home and away only. A swapped scoreboard row is the other meeting
+    // (New Year return legs sit ~3 weeks after this weekend). Treating that as
+    // a moved kick-off copies both fixtures onto the same day.
+    const event = findEspnEventForFixture(events, fixture.homeTeam.tla, fixture.awayTeam.tla, {
+      allowSwapped: false,
+    });
     if (!event) continue;
     if (event.postponed && !fixture.postponed) {
       patches.push({

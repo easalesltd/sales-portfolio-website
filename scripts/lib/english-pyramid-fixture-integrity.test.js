@@ -2,6 +2,7 @@
 
 const {
   collectDuplicateDirectedPairs,
+  collectSameDayClubClashes,
   collectFixtureCountMismatches,
   collectPastUnrecordedFixtures,
   describeIntegrityErrors,
@@ -21,6 +22,23 @@ function fixture(id, utcDate, home, away, extra = {}) {
 }
 
 describe('english-pyramid fixture integrity', () => {
+  it('flags both orientations of the same clubs on one day', () => {
+    const clashes = collectSameDayClubClashes([
+      fixture('2026-12-12-wol-mil', '2026-12-12T15:00Z', 'WOL', 'MIL'),
+      fixture('2026-12-12-mil-wol', '2026-12-12T15:00:00Z', 'MIL', 'WOL'),
+      fixture('2027-01-16-wol-mil', '2027-01-16T15:00Z', 'WOL', 'MIL'),
+    ]);
+    expect(clashes).toHaveLength(1);
+    expect(clashes[0].map((row) => row.id)).toEqual(['2026-12-12-wol-mil', '2026-12-12-mil-wol']);
+    const errors = describeIntegrityErrors({
+      duplicates: [],
+      sameDayClashes: clashes,
+      countMismatches: [],
+      pastUnrecorded: [],
+    });
+    expect(errors[0]).toContain('WOL and MIL are both listed on 2026-12-12');
+  });
+
   it('flags the same home+away pair listed on two dates', () => {
     const duplicates = collectDuplicateDirectedPairs([
       fixture('2026-09-16-wol-por', '2026-09-16T18:45Z', 'WOL', 'POR'),
@@ -143,6 +161,7 @@ describe('english-pyramid fixture integrity', () => {
     const fixtures = parseFixturesFromSource(source);
 
     expect(collectDuplicateDirectedPairs(fixtures)).toEqual([]);
+    expect(collectSameDayClubClashes(fixtures)).toEqual([]);
     expect(collectFixtureCountMismatches(fixtures)).toEqual([]);
     expect(fixtures.some((row) => row.id === '2026-09-16-wol-por')).toBe(false);
     expect(fixtures.some((row) => row.id === '2026-10-20-wol-por')).toBe(true);

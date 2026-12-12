@@ -38,6 +38,26 @@ function collectDuplicateDirectedPairs(fixtures) {
   return [...byPair.values()].filter((group) => group.length > 1);
 }
 
+function undirectedPairKey(fixture) {
+  const home = fixture.homeTeam?.tla || fixture.homeTla;
+  const away = fixture.awayTeam?.tla || fixture.awayTla;
+  return [home, away].sort().join('|');
+}
+
+/** Same two clubs, either way round, on one London day. League football does not do that. */
+function collectSameDayClubClashes(fixtures) {
+  const byDayPair = new Map();
+  for (const fixture of fixtures) {
+    const day = londonCalendarDate(fixture.utcDate);
+    if (!day) continue;
+    const key = `${day}|${undirectedPairKey(fixture)}`;
+    if (!byDayPair.has(key)) byDayPair.set(key, []);
+    byDayPair.get(key).push(fixture);
+  }
+
+  return [...byDayPair.values()].filter((group) => group.length > 1);
+}
+
 function collectFixtureCountMismatches(fixtures) {
   const counts = summarizePerTeam(fixtures);
   const mismatches = [];
@@ -114,8 +134,24 @@ function summarizePlayedGames(players, fixtures, recordedIds, now = new Date()) 
   };
 }
 
-function describeIntegrityErrors({ duplicates, countMismatches, pastUnrecorded }) {
+function describeIntegrityErrors({
+  duplicates,
+  sameDayClashes = [],
+  countMismatches,
+  pastUnrecorded,
+}) {
   const errors = [];
+
+  for (const group of sameDayClashes) {
+    const ids = group.map((fixture) => fixture.id).join(', ');
+    const sample = group[0];
+    const day = londonCalendarDate(sample.utcDate);
+    const home = sample.homeTeam?.tla ?? sample.homeTla;
+    const away = sample.awayTeam?.tla ?? sample.awayTla;
+    errors.push(
+      `${home} and ${away} are both listed on ${day} (${ids}). One London day cannot hold both orientations of the same league match.`,
+    );
+  }
 
   for (const group of duplicates) {
     const ids = group.map((fixture) => fixture.id).join(', ');
@@ -171,6 +207,7 @@ function formatPlayedGameAudit(summary) {
 
 module.exports = {
   collectDuplicateDirectedPairs,
+  collectSameDayClubClashes,
   collectFixtureCountMismatches,
   collectPastUnrecordedFixtures,
   describeIntegrityErrors,

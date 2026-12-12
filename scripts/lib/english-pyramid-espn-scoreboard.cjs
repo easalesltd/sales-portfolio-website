@@ -193,8 +193,13 @@ function normalizeEspnEventToFixtureOrientation(event, homeTla, awayTla) {
   return null;
 }
 
-function findEspnEventForFixture(events, homeTla, awayTla) {
+function findEspnEventForFixture(events, homeTla, awayTla, options = {}) {
+  const allowSwapped = options.allowSwapped !== false;
   for (const event of events) {
+    if (!allowSwapped) {
+      if (event.homeTla === homeTla && event.awayTla === awayTla) return event;
+      continue;
+    }
     const normalized = normalizeEspnEventToFixtureOrientation(event, homeTla, awayTla);
     if (normalized) return normalized;
   }

@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Scott\'s Bolton Wanderers beat Wrexham 1-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Then Bolton Wanderers won 1-0 at Wrexham. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Scott is on 538.\n\nDave is still last on 390.\n\nTable: Scott 538, Jon 535, Chris 496, Ben 483, Ash 457, Nest 422, Dave 390.';
+  'Scott\'s Bolton Wanderers beat Wrexham 1-0 at home. Home win, clean sheet, 4 points, and that is the only Bolton game. Jon stays top on 535. Scott is on 533, close enough to smell it and not close enough to have it.\n\nDave is still last on 390.\n\nTable: Jon 535, Scott 533, Chris 496, Ben 483, Ash 457, Nest 422, Dave 390.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -15314,17 +15314,6 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     homeRedCards: 0,
     awayRedCards: 0,
   },
-  {
-    /** Verified final result (ESPN sync). */
-    id: '2026-12-11-wxm-bol',
-    utcDate: '2026-12-11T20:00:00Z',
-    homeTeam: { name: 'Wrexham', tla: 'WXM' },
-    awayTeam: { name: 'Bolton Wanderers', tla: 'BOL' },
-    homeGoals: 0,
-    awayGoals: 1,
-    homeRedCards: 0,
-    awayRedCards: 0,
-  },
 ];
 
 export type EnglishPyramidFixture = {
@@ -24714,8 +24703,8 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Chelsea', tla: 'CHE' },
   },
   {
-    id: '2026-12-12-mil-wol',
-    utcDate: '2026-12-12T15:00:00Z',
+    id: '2027-01-01-mil-wol',
+    utcDate: '2027-01-01T12:30Z',
     homeTeam: { name: 'Millwall', tla: 'MIL' },
     awayTeam: { name: 'Wolverhampton Wanderers', tla: 'WOL' },
   },
@@ -24726,14 +24715,14 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Shrewsbury Town', tla: 'SHR' },
   },
   {
-    id: '2026-12-12-bir-por',
-    utcDate: '2026-12-12T15:00:00Z',
+    id: '2027-01-01-bir-por',
+    utcDate: '2027-01-01T15:00Z',
     homeTeam: { name: 'Birmingham City', tla: 'BIR' },
     awayTeam: { name: 'Portsmouth', tla: 'POR' },
   },
   {
-    id: '2026-12-12-brc-whu',
-    utcDate: '2026-12-12T15:00:00Z',
+    id: '2027-01-01-brc-whu',
+    utcDate: '2027-01-01T15:00Z',
     homeTeam: { name: 'Bristol City', tla: 'BRC' },
     awayTeam: { name: 'West Ham United', tla: 'WHU' },
   },
@@ -24750,8 +24739,8 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Notts County', tla: 'NCO' },
   },
   {
-    id: '2026-12-12-der-blk',
-    utcDate: '2026-12-12T15:00:00Z',
+    id: '2027-01-01-der-blk',
+    utcDate: '2027-01-01T15:00Z',
     homeTeam: { name: 'Derby County', tla: 'DER' },
     awayTeam: { name: 'Blackburn Rovers', tla: 'BLK' },
   },
@@ -24768,14 +24757,14 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Oxford United', tla: 'OXF' },
   },
   {
-    id: '2026-12-12-mid-pne',
-    utcDate: '2026-12-12T12:30:00Z',
+    id: '2027-01-01-mid-pne',
+    utcDate: '2027-01-01T15:00Z',
     homeTeam: { name: 'Middlesbrough', tla: 'MID' },
     awayTeam: { name: 'Preston North End', tla: 'PNE' },
   },
   {
-    id: '2026-12-13-nor-lin',
-    utcDate: '2026-12-13T14:00:00Z',
+    id: '2027-01-01-nor-lin',
+    utcDate: '2027-01-01T15:00Z',
     homeTeam: { name: 'Norwich City', tla: 'NOR' },
     awayTeam: { name: 'Lincoln City', tla: 'LIN' },
   },
@@ -24810,14 +24799,14 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Huddersfield Town', tla: 'HUD' },
   },
   {
-    id: '2026-12-12-sou-cdf',
-    utcDate: '2026-12-12T15:00:00Z',
+    id: '2027-01-01-sou-cdf',
+    utcDate: '2027-01-01T15:00Z',
     homeTeam: { name: 'Southampton', tla: 'SOU' },
     awayTeam: { name: 'Cardiff City', tla: 'CDF' },
   },
   {
-    id: '2026-12-12-swa-cha',
-    utcDate: '2026-12-12T15:00:00Z',
+    id: '2027-01-01-swa-cha',
+    utcDate: '2027-01-01T15:00Z',
     homeTeam: { name: 'Swansea City', tla: 'SWA' },
     awayTeam: { name: 'Charlton Athletic', tla: 'CHA' },
   },
@@ -24840,8 +24829,8 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Peterborough United', tla: 'PET' },
   },
   {
-    id: '2026-12-11-wxm-bol',
-    utcDate: '2026-12-11T20:00:00Z',
+    id: '2027-01-01-wxm-bol',
+    utcDate: '2027-01-01T15:00Z',
     homeTeam: { name: 'Wrexham', tla: 'WXM' },
     awayTeam: { name: 'Bolton Wanderers', tla: 'BOL' },
   },
@@ -24858,8 +24847,8 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Salford City', tla: 'SAL' },
   },
   {
-    id: '2026-12-12-bur-shu',
-    utcDate: '2026-12-12T15:00:00Z',
+    id: '2027-01-01-bur-shu',
+    utcDate: '2027-01-01T17:30Z',
     homeTeam: { name: 'Burnley', tla: 'BUR' },
     awayTeam: { name: 'Sheffield United', tla: 'SHU' },
   },

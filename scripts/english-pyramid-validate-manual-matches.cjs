@@ -20,6 +20,7 @@ const {
 } = require('./lib/english-pyramid-overdue-classification.cjs');
 const {
   collectDuplicateDirectedPairs,
+  collectSameDayClubClashes,
   collectFixtureCountMismatches,
   collectPastUnrecordedFixtures,
   describeIntegrityErrors,
@@ -205,6 +206,7 @@ const recordedIds = seenIds;
 errors.push(
   ...describeIntegrityErrors({
     duplicates: collectDuplicateDirectedPairs(parsedFixtures),
+    sameDayClashes: collectSameDayClubClashes(parsedFixtures),
     countMismatches: collectFixtureCountMismatches(parsedFixtures),
     pastUnrecorded: collectPastUnrecordedFixtures(parsedFixtures, recordedIds, now),
   }),
