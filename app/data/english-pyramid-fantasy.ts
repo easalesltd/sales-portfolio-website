@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Saturday turned into a twelve hour hostage situation and somehow Jon still walks out smelling of money. Stockport County and Newport County both drew, Macclesfield served a 0-0 that should be illegal, and Fulham got rolled at home by Brentford like a wet carpet. Then Oxford United leathered Blackpool 3-1, Birmingham City nicked a clean sheet at Portsmouth, Salford City did the boring grown-up 1-0, and Chelsea escaped City 3-3 after both defences rang the fire brigade. Jon is on 550 and the rest of you are arguing over who gets to polish his boots.\n\nScott watched Burton Albion concede five at home to Reading. Five. At home. That is not defending, that is a guided tour. Chesterfield patched some dignity with a 1-0, Crawley Town shared the mess with Newport, Luton Town got done 3-1 by Wigan Athletic, and Wolves and Millwall played the football equivalent of a shrug. Scott is on 537, still second, still one Burton meltdown from a coroner\'s report.\n\nChris keeps stacking boring competence like a man who has never known shame. Maidstone United drew at Farnborough, Barnet won 1-0, Cheltenham Town smashed Crewe Alexandra 4-2, Newcastle United blanked Ipswich 3-0 on the road, West Ham blanked Bristol City, and Chester FC clung onto a 2-2 with Chorley after nearly bottled it late. AFC Wimbledon lost at Bradford City because somebody has to keep the emotional support goat warm. Chris is on 516.\n\nBen had Middlesbrough batter Preston North End, Cardiff City carve Southampton open 4-1, Fleetwood Town and Huddersfield Town bank clean sheets, and Notts County shove Plymouth Argyle aside. Then Liverpool and Leeds United produced a 0-0 so barren it should be taxed as undeveloped land, and Grimsby Town lost again because of course they did. Ben is on 503 and somehow still looks smug about it.\n\nAsh spent the afternoon collecting bruises. Preston North End, York City, Southampton (red card consolation prize, you absolute romantic), Leyton Orient, and Shrewsbury Town all lost. MK Dons finally did something useful and spanked Cambridge United 4-1, then AFC Totton somehow won 3-2 at home against Farnham Town like a pub side that found a set piece. Ash is on 462. That is not a revival. That is CPR with a half-empty defibrillator.\n\nNest got Accrington Stanley nicking a clean sheet at Bristol Rovers and Sheffield United bullying Burnley 3-0, which is lovely, then Farnham Town shipped three at Totton and Harborough Town lost 1-0 at Hereford like a club that treats clean sheets as folklore. Blackburn Rovers lost at home, Bromley drew, Leeds United joined the Anfield boredom cult. Nest is on 431 and sliding toward the furniture.\n\nDave remains the league\'s emotional support bin fire. Tranmere Rovers battered York City, Port Vale pinched a 3-2 at Shrewsbury Town, City threw a six goal party with Chelsea, and then Ipswich, Cambridge United, Plymouth Argyle, and Burnley all faceplanted in formation while Worksop Town gifted everyone a 0-0 migraine. Dave is on 397. If dignity was a clean sheet he would still be searching for one under the sofa.\n\nTable: Jon 550, Scott 537, Chris 516, Ben 503, Ash 462, Nest 431, Dave 397.';
+  'Scott\'s Arsenal beat Bournemouth 4-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Scott is on 541.\n\nChris\'s Lincoln City drew 2-2 with Norwich City. Plus 1 for the draw, net plus 1. Then Palace beat United 2-1 at home. Plus 3 for the home win, net plus 3. Chris is on 520.\n\nBen\'s Coventry City lost 6-0 at home to Villa. No win points, minus 1 for leaking three, net minus 1. Ben is on 502.\n\nAsh\'s Sunderland drew 2-2 with Forest. Plus 1 for the draw, net plus 1. Then United lost 2-1 at Palace. No win points, net zero. Ash is on 463.\n\nNest\'s Villa won 6-0 at Coventry City. Plus 4 for the away win, plus 1 for the clean sheet, plus 1 for three or more, net plus 6. Nest is on 437.\n\nJon still leads on 550 without a club kicking a ball. Dave is still last on 397.\n\nTable: Jon 550, Scott 541, Chris 520, Ben 502, Ash 463, Nest 437, Dave 397.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -15698,6 +15698,61 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayTeam: { name: 'Chelsea', tla: 'CHE' },
     homeGoals: 3,
     awayGoals: 3,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-13-ars-bou',
+    utcDate: '2026-12-13T14:00Z',
+    homeTeam: { name: 'Arsenal', tla: 'ARS' },
+    awayTeam: { name: 'AFC Bournemouth', tla: 'BOU' },
+    homeGoals: 4,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-13-lin-nor',
+    utcDate: '2026-12-13T14:00Z',
+    homeTeam: { name: 'Lincoln City', tla: 'LIN' },
+    awayTeam: { name: 'Norwich City', tla: 'NOR' },
+    homeGoals: 2,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-13-sun-nfo',
+    utcDate: '2026-12-13T14:00Z',
+    homeTeam: { name: 'Sunderland', tla: 'SUN' },
+    awayTeam: { name: 'Nottingham Forest', tla: 'NFO' },
+    homeGoals: 2,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-13-cov-avl',
+    utcDate: '2026-12-13T16:30Z',
+    homeTeam: { name: 'Coventry City', tla: 'COV' },
+    awayTeam: { name: 'Aston Villa', tla: 'AVL' },
+    homeGoals: 0,
+    awayGoals: 6,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-13-cry-mun',
+    utcDate: '2026-12-13T19:00Z',
+    homeTeam: { name: 'Crystal Palace', tla: 'CRY' },
+    awayTeam: { name: 'Manchester United', tla: 'MUN' },
+    homeGoals: 2,
+    awayGoals: 1,
     homeRedCards: 0,
     awayRedCards: 0,
   },
