@@ -25,6 +25,33 @@ export default function MobileMenu() {
     setMounted(true);
   }, []);
 
+  useEffect(() => {
+    if (!isOpen) return;
+    const scrollY = window.scrollY;
+    const { style } = document.body;
+    const previous = {
+      overflow: style.overflow,
+      position: style.position,
+      top: style.top,
+      width: style.width,
+    };
+    style.overflow = 'hidden';
+    style.position = 'fixed';
+    style.top = `-${scrollY}px`;
+    style.width = '100%';
+    return () => {
+      style.overflow = previous.overflow;
+      style.position = previous.position;
+      style.top = previous.top;
+      style.width = previous.width;
+      try {
+        window.scrollTo(0, scrollY);
+      } catch {
+        // jsdom leaves scrollTo unimplemented.
+      }
+    };
+  }, [isOpen]);
+
   if (!mounted) {
     return (
       <div className="md:hidden">
@@ -61,17 +88,23 @@ export default function MobileMenu() {
         />
       )}
 
-      {/* Menu Panel */}
-      <div 
+      {/* Slide shell. Transform stays off once open: iOS will not pan a
+          scroller that lives inside a transformed fixed panel, which is why
+          the partner-brand list stopped at the bottom of the screen. */}
+      <div
+        role="dialog"
+        aria-modal={isOpen}
+        aria-hidden={!isOpen}
+        aria-label="Menu"
         className={`
-          fixed top-0 right-0 w-[280px] bg-white shadow-lg z-40
-          transform transition-transform duration-300 ease-in-out h-full
-          ${isOpen ? 'translate-x-0' : 'translate-x-full'}
-          flex flex-col
+          fixed top-0 right-0 z-40 h-[100dvh] w-[280px] overflow-hidden bg-white shadow-lg
+          transition-transform duration-300 ease-in-out
+          ${isOpen ? '' : 'translate-x-full'}
         `}
       >
+        <div id="mobile-menu-scroll" className="h-full min-h-0 touch-pan-y overflow-y-auto overscroll-contain">
         {/* Header */}
-        <div className="h-16 border-b border-gray-200 flex items-center justify-between px-6 flex-shrink-0">
+        <div className="sticky top-0 z-10 flex h-16 items-center justify-between border-b border-gray-200 bg-white px-6">
           <span className="font-semibold text-gray-900">Menu</span>
           <button 
             onClick={() => setIsOpen(false)}
@@ -84,9 +117,7 @@ export default function MobileMenu() {
           </button>
         </div>
 
-        {/* Scrollable Content */}
-        <div className="flex-1 overflow-y-auto">
-          <nav className="px-6 py-8">
+        <nav className="px-6 pb-[max(2rem,env(safe-area-inset-bottom))] pt-8">
             {/* Request Agent Visit Button */}
             <div className="mb-8">
               <button
@@ -181,21 +212,25 @@ export default function MobileMenu() {
                 </div>
                 <div
                   id="mobile-menu-brands-subnav"
-                  className={`mt-2 space-y-3 overflow-hidden transition-all duration-300 ${
-                    isBrandsExpanded ? 'max-h-[2000px] opacity-100' : 'max-h-0 opacity-0'
+                  className={`grid transition-[grid-template-rows,opacity] duration-300 ${
+                    isBrandsExpanded ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'
                   }`}
                 >
-                  {companies.map((company) => (
-                    <Link
-                      key={company.id}
-                      href={`/companies/${company.slug}`}
-                      prefetch={false}
-                      className="block text-gray-600 hover:text-neutral-800 dark:hover:text-neutral-200 transition-colors pl-4"
-                      onClick={() => setIsOpen(false)}
-                    >
-                      {company.name}
-                    </Link>
-                  ))}
+                  <div className="min-h-0 overflow-hidden">
+                    <div className="mt-2 space-y-3">
+                      {companies.map((company) => (
+                        <Link
+                          key={company.id}
+                          href={`/companies/${company.slug}`}
+                          prefetch={false}
+                          className="block text-gray-600 hover:text-neutral-800 dark:hover:text-neutral-200 transition-colors pl-4"
+                          onClick={() => setIsOpen(false)}
+                        >
+                          {company.name}
+                        </Link>
+                      ))}
+                    </div>
+                  </div>
                 </div>
               </div>
 
@@ -261,7 +296,7 @@ export default function MobileMenu() {
                 Contact
               </Link>
             </div>
-          </nav>
+        </nav>
         </div>
       </div>
 

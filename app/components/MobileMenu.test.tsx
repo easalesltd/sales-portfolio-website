@@ -1,0 +1,36 @@
+/** @jest-environment jsdom */
+
+import { fireEvent, render, screen } from '@testing-library/react';
+import MobileMenu from './MobileMenu';
+import { companies } from '../data/companies';
+
+jest.mock('./RequestVisitForm', () => ({
+  __esModule: true,
+  default: () => null,
+}));
+
+describe('MobileMenu partner brands', () => {
+  it('scrolls the open drawer instead of clipping the brand list', () => {
+    render(<MobileMenu />);
+
+    fireEvent.click(screen.getByRole('button', { name: 'Open menu' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Show partner brand list' }));
+
+    const drawer = screen.getByRole('dialog', { name: 'Menu' });
+    expect(drawer.className).not.toMatch(/translate-x/);
+
+    const scroller = document.getElementById('mobile-menu-scroll');
+    expect(scroller).toBeTruthy();
+    expect(scroller?.className).toContain('overflow-y-auto');
+    expect(scroller?.className).toContain('h-full');
+
+    const brands = document.getElementById('mobile-menu-brands-subnav');
+    expect(brands?.className).toContain('grid-rows-[1fr]');
+    expect(brands?.className).not.toContain('max-h-');
+    expect(brands?.className).not.toContain('overflow-hidden');
+
+    for (const company of companies) {
+      expect(screen.getByRole('link', { name: company.name })).toBeInTheDocument();
+    }
+  });
+});
