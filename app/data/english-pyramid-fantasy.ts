@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Scott\'s Arsenal beat Bournemouth 4-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Scott is on 541.\n\nChris\'s Lincoln City drew 2-2 with Norwich City. Plus 1 for the draw, net plus 1. Then Palace beat United 2-1 at home. Plus 3 for the home win, net plus 3. Chris is on 520.\n\nBen\'s Coventry City lost 6-0 at home to Villa. No win points, minus 1 for leaking three, net minus 1. Ben is on 502.\n\nAsh\'s Sunderland drew 2-2 with Forest. Plus 1 for the draw, net plus 1. Then United lost 2-1 at Palace. No win points, net zero. Ash is on 463.\n\nNest\'s Villa won 6-0 at Coventry City. Plus 4 for the away win, plus 1 for the clean sheet, plus 1 for three or more, net plus 6. Nest is on 437.\n\nJon still leads on 550 without a club kicking a ball. Dave is still last on 397.\n\nTable: Jon 550, Scott 541, Chris 520, Ben 502, Ash 463, Nest 437, Dave 397.';
+  'Scott\'s Hull City beat Spurs 2-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Scott is on 545.\n\nJon still leads on 550 without a club kicking a ball. Dave is still last on 397.\n\nTable: Jon 550, Scott 545, Chris 520, Ben 502, Ash 463, Nest 437, Dave 397.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -15753,6 +15753,17 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayTeam: { name: 'Manchester United', tla: 'MUN' },
     homeGoals: 2,
     awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-14-hul-tot',
+    utcDate: '2026-12-14T20:00Z',
+    homeTeam: { name: 'Hull City', tla: 'HUL' },
+    awayTeam: { name: 'Tottenham Hotspur', tla: 'TOT' },
+    homeGoals: 2,
+    awayGoals: 0,
     homeRedCards: 0,
     awayRedCards: 0,
   },
