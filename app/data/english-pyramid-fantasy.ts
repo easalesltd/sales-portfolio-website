@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Scott\'s Hull City beat Spurs 2-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Scott is on 545.\n\nJon still leads on 550 without a club kicking a ball. Dave is still last on 397.\n\nTable: Jon 550, Scott 545, Chris 520, Ben 502, Ash 463, Nest 437, Dave 397.';
+  'Jon\'s Oxford United lost 1-0 at Doncaster Rovers. No win points, net zero. Jon is on 550.\n\nScott\'s Weston-super-Mare served up a boring 0-0 against Billericay Town. Minus 1 for the 0-0, net minus 1. Scott is on 544.\n\nBen\'s Notts County won 4-1 at Peterborough United. Plus 4 for the away win, plus 1 for three or more, net plus 5. Ben is on 507.\n\nAsh\'s MK Dons drew 1-1 with Barnsley. Plus 1 for the draw, net plus 1. Ash is on 464.\n\nDave\'s Port Vale lost 2-1 at Colchester United. No win points, net zero. Dave is on 397.\n\nTable: Jon 550, Scott 544, Chris 520, Ben 507, Ash 464, Nest 437, Dave 397.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -15764,6 +15764,62 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayTeam: { name: 'Tottenham Hotspur', tla: 'TOT' },
     homeGoals: 2,
     awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
+    id: '2026-12-15-wsm-bil',
+    utcDate: '2026-12-15T19:45:00Z',
+    homeTeam: { name: 'Weston-super-Mare', tla: 'WSM' },
+    awayTeam: { name: 'Billericay Town', tla: 'BIL' },
+    homeGoals: 0,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-15-bsl-mkd',
+    utcDate: '2026-12-15T19:45Z',
+    homeTeam: { name: 'Barnsley', tla: 'BSL' },
+    awayTeam: { name: 'Milton Keynes Dons', tla: 'MKD' },
+    homeGoals: 1,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-15-col-pvl',
+    utcDate: '2026-12-15T19:45Z',
+    homeTeam: { name: 'Colchester United', tla: 'COL' },
+    awayTeam: { name: 'Port Vale', tla: 'PVL' },
+    homeGoals: 2,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-15-don-oxf',
+    utcDate: '2026-12-15T19:45Z',
+    homeTeam: { name: 'Doncaster Rovers', tla: 'DON' },
+    awayTeam: { name: 'Oxford United', tla: 'OXF' },
+    homeGoals: 1,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-15-pet-nco',
+    utcDate: '2026-12-15T19:45Z',
+    homeTeam: { name: 'Peterborough United', tla: 'PET' },
+    awayTeam: { name: 'Notts County', tla: 'NCO' },
+    homeGoals: 1,
+    awayGoals: 4,
     homeRedCards: 0,
     awayRedCards: 0,
   },
