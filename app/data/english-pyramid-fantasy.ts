@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Jon\'s Oxford United lost 1-0 at Doncaster Rovers. No win points, net zero. Jon is on 550.\n\nScott\'s Weston-super-Mare served up a boring 0-0 against Billericay Town. Minus 1 for the 0-0, net minus 1. Scott is on 544.\n\nBen\'s Notts County won 4-1 at Peterborough United. Plus 4 for the away win, plus 1 for three or more, net plus 5. Ben is on 507.\n\nAsh\'s MK Dons drew 1-1 with Barnsley. Plus 1 for the draw, net plus 1. Ash is on 464.\n\nDave\'s Port Vale lost 2-1 at Colchester United. No win points, net zero. Dave is on 397.\n\nTable: Jon 550, Scott 544, Chris 520, Ben 507, Ash 464, Nest 437, Dave 397.';
+  'Dave, your Torquay United bottled a 1-0 lead at Plainmoor and lost 2-3 to Dover Athletic. Three conceded is a slap: minus 1. You are on 396, still polishing the wooden spoon like it owes you rent.\n\nBen, Dover Athletic nicked a filthy 3-2 away win. Plus 4 for the away win, plus 1 for three or more, plus 5 on the night. You jump to 512 and look suspiciously alive.\n\nJon\'s Salisbury never kicked a ball: heating died at the Ray Mac, game postponed, zero from that fixture. His Oxford United already took the Doncaster L earlier. Jon stays on 550.\n\nScott is still 544 after Weston-super-Mare\'s earlier 0-0 tax. Chris 520, untouched and smug. Ash 464. Nest 437, still waiting for a plot.\n\nTable: Jon 550, Scott 544, Chris 520, Ben 512, Ash 464, Nest 437, Dave 396.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -15823,6 +15823,17 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     homeRedCards: 0,
     awayRedCards: 0,
   },
+  {
+    /** Verified final score (BBC Sport / Torquay United club report). Yellows only — no reds. */
+    id: '2026-12-15-tor-dov',
+    utcDate: '2026-12-15T19:45:00Z',
+    homeTeam: { name: 'Torquay United', tla: 'TOR' },
+    awayTeam: { name: 'Dover Athletic', tla: 'DOV' },
+    homeGoals: 2,
+    awayGoals: 3,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
 ];
 
 export type EnglishPyramidFixture = {
@@ -23920,6 +23931,8 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2026-12-15T19:45:00Z',
     homeTeam: { name: 'Salisbury', tla: 'SBY' },
     awayTeam: { name: 'Dorking Wanderers', tla: 'DOR' },
+    /** Postponed — heating/hot-water failure at the Ray Mac (Salisbury FC / National League). */
+    postponed: true,
   },
   {
     id: '2026-12-15-tor-dov',
