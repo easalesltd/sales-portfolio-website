@@ -15846,7 +15846,7 @@ export type EnglishPyramidFixture = {
   postponed?: boolean;
 };
 
-/** Sweepstake fixtures for all 98 clubs (PL → NL South; title + survival drafts). ESPN covers PL→NL; NL North/South from Football Web Pages. League matches only — cup ties excluded. Fetched 2026-12-16 via npm run english-pyramid:fetch-fixtures. */
+/** Sweepstake fixtures for all 98 clubs (PL → NL South; title + survival drafts). ESPN covers PL→NL; NL North/South from Football Web Pages. League matches only — cup ties excluded. Fetched 2026-12-17 via npm run english-pyramid:fetch-fixtures. */
 export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
   {
     id: '2026-08-08-bil-dov',
@@ -23931,7 +23931,7 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2026-12-15T19:45:00Z',
     homeTeam: { name: 'Salisbury', tla: 'SBY' },
     awayTeam: { name: 'Dorking Wanderers', tla: 'DOR' },
-    /** Postponed — heating/hot-water failure at the Ray Mac (Salisbury FC / National League). */
+    /** League match postponed — no ledger result until it is rearranged. */
     postponed: true,
   },
   {
@@ -25951,14 +25951,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Altrincham', tla: 'ALT' },
   },
   {
-    id: '2027-01-09-lei-rea',
-    utcDate: '2027-01-09T15:00Z',
-    homeTeam: { name: 'Leicester City', tla: 'LEI' },
-    awayTeam: { name: 'Reading', tla: 'REA' },
-    /** League match postponed — no ledger result until it is rearranged. */
-    postponed: true,
-  },
-  {
     id: '2027-01-09-lut-shw',
     utcDate: '2027-01-09T15:00Z',
     homeTeam: { name: 'Luton Town', tla: 'LUT' },
@@ -25987,14 +25979,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-01-09T15:00Z',
     homeTeam: { name: 'Notts County', tla: 'NCO' },
     awayTeam: { name: 'Leyton Orient', tla: 'LEY' },
-    /** League match postponed — no ledger result until it is rearranged. */
-    postponed: true,
-  },
-  {
-    id: '2027-01-09-old-nwp',
-    utcDate: '2027-01-09T15:00Z',
-    homeTeam: { name: 'Oldham Athletic', tla: 'OLD' },
-    awayTeam: { name: 'Newport County', tla: 'NWP' },
     /** League match postponed — no ledger result until it is rearranged. */
     postponed: true,
   },
@@ -28803,6 +28787,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Stoke City', tla: 'STK' },
   },
   {
+    id: '2027-02-16-old-nwp',
+    utcDate: '2027-02-16T19:45Z',
+    homeTeam: { name: 'Oldham Athletic', tla: 'OLD' },
+    awayTeam: { name: 'Newport County', tla: 'NWP' },
+  },
+  {
     id: '2027-02-16-pne-bir',
     utcDate: '2027-02-16T19:45Z',
     homeTeam: { name: 'Preston North End', tla: 'PNE' },
@@ -29935,6 +29925,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-03-02T19:45Z',
     homeTeam: { name: 'Charlton Athletic', tla: 'CHA' },
     awayTeam: { name: 'West Ham United', tla: 'WHU' },
+  },
+  {
+    id: '2027-03-02-lei-rea',
+    utcDate: '2027-03-02T19:45Z',
+    homeTeam: { name: 'Leicester City', tla: 'LEI' },
+    awayTeam: { name: 'Reading', tla: 'REA' },
   },
   {
     id: '2027-03-02-mid-blk',
