@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Jon, your Salford City went to Gresty Road on a freezing Thursday night with Class of 92 money and came home with a 1-1 against Crewe Alexandra. One poxy point. Neville probably called it "a good platform" on a podcast before the bus left the car park.\n\nStill, plus 1 is plus 1, and Jon crawls to 551 at the top like a man leading a pub quiz because everyone else went for a fag.\n\nScott sits on 544, seven behind and quietly sharpening something. Chris 520 and Ben 512 are close enough to smell Jon\'s fear.\n\nAsh 464 and Nest 437 had the night off, which is basically their whole season so far.\n\nDave, 396. Nobody even played for you tonight and somehow it still felt like you lost.\n\nTable: Jon 551, Scott 544, Chris 520, Ben 512, Ash 464, Nest 437, Dave 396.';
+  'Nest\'s Southend United lost 2-1 at AFC Fylde. No win points, plus 1 for the red, net plus 1. Then Sheffield United lost 2-0 at West Brom. No win points, net zero. Nest is on 438.\n\nDave\'s Cambridge United beat Stevenage 1-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Dave is on 400.\n\nJon still leads on 551 without a club kicking a ball.\n\nTable: Jon 551, Scott 544, Chris 520, Ben 512, Ash 464, Nest 438, Dave 400.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -15842,6 +15842,39 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayTeam: { name: 'Salford City', tla: 'SAL' },
     homeGoals: 1,
     awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-18-cam-ste',
+    utcDate: '2026-12-18T19:45Z',
+    homeTeam: { name: 'Cambridge United', tla: 'CAM' },
+    awayTeam: { name: 'Stevenage', tla: 'STE' },
+    homeGoals: 1,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). FotMob cross-check unavailable: FotMob request failed (403) for https://www.fotmob.com/api/data/matches?date=20261218 */
+    id: '2026-12-18-fyl-std',
+    utcDate: '2026-12-18T19:45Z',
+    homeTeam: { name: 'AFC Fylde', tla: 'FYL' },
+    awayTeam: { name: 'Southend United', tla: 'STD' },
+    homeGoals: 2,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 1,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-18-wba-shu',
+    utcDate: '2026-12-18T20:00Z',
+    homeTeam: { name: 'West Bromwich Albion', tla: 'WBA' },
+    awayTeam: { name: 'Sheffield United', tla: 'SHU' },
+    homeGoals: 2,
+    awayGoals: 0,
     homeRedCards: 0,
     awayRedCards: 0,
   },
