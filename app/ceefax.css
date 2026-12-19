@@ -252,11 +252,16 @@ html.ceefax:not([data-ceefax-paused]) .ceefax-toggle {
 
 html.ceefax:not([data-ceefax-paused]) .site-desktop-nav button,
 html.ceefax:not([data-ceefax-paused]) .ceefax-dash-link,
-html.ceefax:not([data-ceefax-paused]) #mobile-menu-scroll button {
+html.ceefax:not([data-ceefax-paused]) #mobile-menu-scroll button:not(.ceefax-toggle) {
   background: transparent !important;
   color: #00ffff !important;
   border: 0 !important;
   text-align: left;
+}
+
+#mobile-menu-scroll .ceefax-toggle {
+  width: 100%;
+  justify-content: center;
 }
 
 html.ceefax:not([data-ceefax-paused]) #mobile-menu-scroll .mobile-visit-button {

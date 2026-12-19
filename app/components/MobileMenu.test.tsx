@@ -9,7 +9,16 @@ jest.mock('./RequestVisitForm', () => ({
   default: () => null,
 }));
 
+jest.mock('next/navigation', () => ({
+  usePathname: () => '/',
+}));
+
 describe('MobileMenu partner brands', () => {
+  beforeEach(() => {
+    window.localStorage.clear();
+    document.documentElement.classList.remove('ceefax');
+  });
+
   it('scrolls the open drawer instead of clipping the brand list', () => {
     render(<MobileMenu />);
 
@@ -34,11 +43,19 @@ describe('MobileMenu partner brands', () => {
     }
   });
 
+  it('keeps the EN/P100 toggle inside the opened menu', () => {
+    render(<MobileMenu />);
+    expect(screen.queryByRole('button', { name: 'Turn on EN/P100 view' })).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: 'Open menu' }));
+    expect(screen.getByRole('button', { name: 'Turn on EN/P100 view' })).toBeInTheDocument();
+  });
+
   it('shows Sales Agent Dash in the Ceefax mobile menu', () => {
+    window.localStorage.setItem('eas-ceefax', '1');
     document.documentElement.classList.add('ceefax');
     render(<MobileMenu />);
     fireEvent.click(screen.getByRole('button', { name: 'Open menu' }));
     expect(screen.getByRole('button', { name: 'Sales Agent Dash' })).toBeInTheDocument();
-    document.documentElement.classList.remove('ceefax');
+    expect(screen.getByRole('button', { name: 'Turn off EN/P100 view' })).toBeInTheDocument();
   });
 });

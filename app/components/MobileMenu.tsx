@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { companies } from '../data/companies';
 import RequestVisitForm from './RequestVisitForm';
 import CeefaxDashLink from './CeefaxDashLink';
+import { CeefaxToggle } from './CeefaxMode';
 
 export default function MobileMenu() {
   const [isOpen, setIsOpen] = useState(false);
@@ -130,6 +131,10 @@ export default function MobileMenu() {
               >
                 Request an Agent Visit
               </button>
+            </div>
+
+            <div className="mb-8">
+              <CeefaxToggle />
             </div>
 
             {/* Main Navigation Links */}

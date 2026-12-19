@@ -561,7 +561,6 @@ export default async function RootLayout({
               <div className="flex shrink-0 items-center gap-2 md:hidden">
                 <MobileRequestButton />
                 <MobileMenu />
-                <CeefaxToggle />
               </div>
             </div>
           </nav>
