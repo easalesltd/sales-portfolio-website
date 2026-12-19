@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Scott\'s Luton Town drew 1-1 with Wednesday. Plus 1 for the draw, net plus 1. Then Kidderminster Harriers won 2-1 at Sutton United. Plus 4 for the away win, net plus 4. Then Bolton Wanderers lost 3-2 at Watford. No win points, minus 1 for leaking three, plus 1 for the red, net zero. Then Darlington drew 3-3 with Bedford Town. Plus 1 for the draw, plus 1 for three or more, minus 1 for leaking three, net plus 1. Then Oxford City beat Spalding United 2-1 at home. Plus 3 for the home win, net plus 3. Then Horsham won 3-2 at Salisbury. Plus 4 for the away win, plus 1 for three or more, net plus 5. Then Burton Albion won 1-0 at Blackpool. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Crawley Town lost 4-1 at York City. No win points, minus 1 for leaking three, net minus 1. Scott is on 562.\n\nJon\'s Birmingham City lost 2-0 at home to West Ham. No win points, net zero. Then Bedford Town drew 3-3 with Darlington. Plus 1 for the draw, plus 1 for three or more, minus 1 for leaking three, net plus 1. Then Salisbury lost 3-2 at home to Horsham. No win points, minus 1 for leaking three, net minus 1. Then Portsmouth lost 1-0 at Middlesbrough. No win points, net zero. Then Newport County served up a boring 0-0 against Oldham Athletic. Minus 1 for the 0-0, net minus 1. Then Stockport County beat MK Dons 2-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Then Oxford United won 1-0 at AFC Wimbledon. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Jon is on 559.\n\nChris\'s West Ham won 2-0 at Birmingham City. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Wednesday drew 1-1 with Luton Town. Plus 1 for the draw, net plus 1. Then Newcastle won 4-1 at Brentford. Plus 4 for the away win, plus 1 for three or more, net plus 5. Then Chester FC won 3-1 at King\'s Lynn Town. Plus 4 for the away win, plus 1 for three or more, net plus 5. Then Tonbridge Angels lost 2-0 at Torquay United. No win points, net zero. Then Lincoln City drew 1-1 with Derby County. Plus 1 for the draw, net plus 1. Then Cheltenham Town lost 1-0 at Gillingham. No win points, net zero. Then Barnet drew 1-1 with Grimsby Town. Plus 1 for the draw, net plus 1. Then AFC Wimbledon lost 1-0 at home to Oxford United. No win points, net zero. Chris is on 538.\n\nBen\'s Cardiff City won 4-1 at Bristol City. Plus 4 for the away win, plus 1 for three or more, net plus 5. Then Huddersfield Town won 4-3 at Barnsley. Plus 4 for the away win, plus 1 for three or more, minus 1 for leaking three, net plus 4. Then Hebburn Town lost 2-1 at home to Brackley Town. No win points, net zero. Then Dover Athletic lost 2-0 at Slough Town. No win points, net zero. Then Coventry City drew 1-1 with Bournemouth. Plus 1 for the draw, net plus 1. Then Grimsby Town drew 1-1 with Barnet. Plus 1 for the draw, plus 1 for the red, net plus 2. Then Notts County won 1-0 at Leyton Orient. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Middlesbrough beat Portsmouth 1-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Ben is on 533.\n\nAsh\'s Preston North End drew 1-1 with Swansea City. Plus 1 for the draw, net plus 1. Then South Shields won 3-2 at Chorley. Plus 4 for the away win, plus 1 for three or more, net plus 5. Then Spalding United lost 2-1 at Oxford City. No win points, net zero. Then Leyton Orient lost 1-0 at home to Notts County. No win points, net zero. Then Southampton beat Blackburn Rovers 3-2 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then MK Dons lost 2-0 at Stockport County. No win points, net zero. Then York City beat Crawley Town 4-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Ash is on 478.\n\nNest\'s Hornchurch drew 2-2 with Harrogate Town. Plus 1 for the draw, net plus 1. Then Bristol Rovers lost 1-0 at Rochdale. No win points, net zero. Then Leicester lost 2-1 at Reading. No win points, net zero. Then Blackburn Rovers lost 3-2 at Southampton. No win points, minus 1 for leaking three, plus 1 for the red, net zero. Nest is on 439.\n\nDave\'s Charlton Athletic drew 1-1 with Millwall. Plus 1 for the draw, plus 1 for the red, net plus 2. Then Sutton United lost 2-1 at home to Kidderminster Harriers. No win points, plus 1 for the red, net plus 1. Then Marine beat Hereford 2-1 at home. Plus 3 for the home win, net plus 3. Then Torquay United beat Tonbridge Angels 2-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Then Burnley drew 3-3 with Stoke City. Plus 1 for the draw, plus 1 for three or more, minus 1 for leaking three, net plus 1. Then Plymouth Argyle drew 2-2 with Mansfield Town. Plus 1 for the draw, net plus 1. Then Port Vale beat Rotherham United 3-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Tranmere Rovers drew 1-1 with Swindon Town. Plus 1 for the draw, net plus 1. Dave is on 417.\n\nTable: Scott 562, Jon 559, Chris 538, Ben 533, Ash 478, Nest 439, Dave 417.';
+  'Scott clings on top with 565 like a drunk uncle hugging the karaoke mic. Weston-super-Mare nicked it 1-0 at Hampton & Richmond, Burton won at Blackpool, Horsham won a five-goal pub fight at Salisbury. Then his Wolves got turned over 3-1 by a Norwich side who had two men sent off. Two. Wolves could not beat nine blokes and a stiff breeze. Hull lost at Man City and Chesterfield got done 3-1 at Accrington, so the lead is held together with gaffer tape and spite.\n\nJon is two points back on 563, sat in Scott\'s mirror like a BMW with no indicators. Truro beat Chelmsford 3-2, Oxford United won at Wimbledon and Stockport did MK Dons. Then Newport and Oldham served up a 0-0 so bloody tedious the NHS wants it on prescription. Macclesfield lost 2-0 at Radcliffe, which is exactly as glamorous as it sounds, and Fulham shipped three at Elland Road with ten men. Fulham fans have seen less action in a Waitrose car park.\n\nChris is on 544. West Ham, Newcastle, Chester and Hednesford all won away from home, proper road warriors. Shame Wimbledon and Cheltenham both forgot where the goal was. Maidstone drew 1-1 with Walton & Hersham, a fixture that sounds like a conveyancing firm and played like one.\n\nBen is on 533 and sneaking up the table like a fox through the bins. Huddersfield won 4-3 at a Barnsley side that finished with nine men and still nearly nicked a point, which says plenty about Huddersfield\'s back four. Cardiff stuck four on Bristol City, and Boro plus Notts County kept clean sheets. Dover lost again. Dover always lose. Dover is a ferry port with a football problem.\n\nAsh is on 481, stranded in fifth like a shopping trolley in a canal. Southampton and York both scored for fun and Shrewsbury nicked a late 2-1 at Walsall. Then Chelmsford leaked three at Truro and Leyton Orient lost at home to Notts County. Mid-table mush in fantasy form.\n\nNest is on 456 and at least turned up today. Leeds battered ten-man Fulham 3-0, Chesham beat Braintree, Accrington beat Chesterfield, Buxton beat Southport. Then Bromley lost at home to Bradford, so the revival lasts about as long as a Tesla on Ludicrous mode with a dead battery. Still 109 off the top.\n\nDave is bottom on 427. Worksop smashed Telford 3-0 away, Man City beat Hull, Burnley drew 3-3 with Stoke and Plymouth drew 2-2 with Mansfield. Loads of goals, loads of points, still bottom. That is not bad luck, Dave, that is a personality.\n\nTable: Scott 565, Jon 563, Chris 544, Ben 533, Ash 481, Nest 456, Dave 427.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -16294,6 +16294,168 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     homeRedCards: 0,
     awayRedCards: 0,
   },
+  {
+    /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
+    id: '2026-12-19-chu-brt',
+    utcDate: '2026-12-19T15:00:00Z',
+    homeTeam: { name: 'Chesham United', tla: 'CHU' },
+    awayTeam: { name: 'Braintree Town', tla: 'BRT' },
+    homeGoals: 1,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
+  },
+  {
+    /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
+    id: '2026-12-19-hrb-wsm',
+    utcDate: '2026-12-19T15:00:00Z',
+    homeTeam: { name: 'Hampton & Richmond Borough', tla: 'HRB' },
+    awayTeam: { name: 'Weston-super-Mare', tla: 'WSM' },
+    homeGoals: 0,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
+  },
+  {
+    /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
+    id: '2026-12-19-sca-hed',
+    utcDate: '2026-12-19T15:00:00Z',
+    homeTeam: { name: 'Scarborough Athletic', tla: 'SCA' },
+    awayTeam: { name: 'Hednesford Town', tla: 'HED' },
+    homeGoals: 0,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
+  },
+  {
+    /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
+    id: '2026-12-19-tru-clm',
+    utcDate: '2026-12-19T15:00:00Z',
+    homeTeam: { name: 'Truro City', tla: 'TRU' },
+    awayTeam: { name: 'Chelmsford City', tla: 'CLM' },
+    homeGoals: 3,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-19-acc-chs',
+    utcDate: '2026-12-19T15:00Z',
+    homeTeam: { name: 'Accrington Stanley', tla: 'ACC' },
+    awayTeam: { name: 'Chesterfield', tla: 'CHS' },
+    homeGoals: 3,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
+    id: '2026-12-19-rad-mac',
+    utcDate: '2026-12-19T15:00:00Z',
+    homeTeam: { name: 'Radcliffe', tla: 'RAD' },
+    awayTeam: { name: 'Macclesfield', tla: 'MAC' },
+    homeGoals: 2,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-19-bro-bra',
+    utcDate: '2026-12-19T15:00Z',
+    homeTeam: { name: 'Bromley', tla: 'BRO' },
+    awayTeam: { name: 'Bradford City', tla: 'BRA' },
+    homeGoals: 0,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-19-mci-hul',
+    utcDate: '2026-12-19T15:00Z',
+    homeTeam: { name: 'Manchester City', tla: 'MCI' },
+    awayTeam: { name: 'Hull City', tla: 'HUL' },
+    homeGoals: 2,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-19-nor-wol',
+    utcDate: '2026-12-19T15:00Z',
+    homeTeam: { name: 'Norwich City', tla: 'NOR' },
+    awayTeam: { name: 'Wolverhampton Wanderers', tla: 'WOL' },
+    homeGoals: 3,
+    awayGoals: 1,
+    homeRedCards: 2,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-19-wal-shr',
+    utcDate: '2026-12-19T15:00Z',
+    homeTeam: { name: 'Walsall', tla: 'WAL' },
+    awayTeam: { name: 'Shrewsbury Town', tla: 'SHR' },
+    homeGoals: 1,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final score (BBC Sport; FWP 403; FotMob 403). Reds not confirmed — redsUnchecked. */
+    id: '2026-12-19-tel-wrk',
+    utcDate: '2026-12-19T15:00:00Z',
+    homeTeam: { name: 'AFC Telford United', tla: 'TEL' },
+    awayTeam: { name: 'Worksop Town', tla: 'WRK' },
+    homeGoals: 0,
+    awayGoals: 3,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
+  },
+  {
+    /** Verified final score (BBC Sport; FWP 403; FotMob 403). Reds not confirmed — redsUnchecked. */
+    id: '2026-12-19-bux-spt',
+    utcDate: '2026-12-19T15:00:00Z',
+    homeTeam: { name: 'Buxton', tla: 'BUX' },
+    awayTeam: { name: 'Southport', tla: 'SPT' },
+    homeGoals: 1,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
+  },
+  {
+    /** Verified final score (BBC Sport; FWP 403; FotMob 403). Reds not confirmed — redsUnchecked. */
+    id: '2026-12-19-mai-wah',
+    utcDate: '2026-12-19T15:00:00Z',
+    homeTeam: { name: 'Maidstone United', tla: 'MAI' },
+    awayTeam: { name: 'Walton & Hersham', tla: 'WAH' },
+    homeGoals: 1,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-19-lee-ful',
+    utcDate: '2026-12-19T15:00Z',
+    homeTeam: { name: 'Leeds United', tla: 'LEE' },
+    awayTeam: { name: 'Fulham', tla: 'FUL' },
+    homeGoals: 3,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 1,
+  },
 ];
 
 export type EnglishPyramidFixture = {
@@ -24549,6 +24711,8 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2026-12-19T15:00:00Z',
     homeTeam: { name: 'Farnham Town', tla: 'FNH' },
     awayTeam: { name: 'Dagenham & Redbridge', tla: 'DAG' },
+    /** League match postponed — no ledger result until it is rearranged. */
+    postponed: true,
   },
   {
     id: '2026-12-19-heb-brk',
