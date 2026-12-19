@@ -161,11 +161,59 @@ html.ceefax:not([data-ceefax-paused]) [class*='bg-gray-'],
 html.ceefax:not([data-ceefax-paused]) [class*='bg-neutral-'],
 html.ceefax:not([data-ceefax-paused]) [class*='bg-slate-'],
 html.ceefax:not([data-ceefax-paused]) [class*='bg-zinc-'],
+html.ceefax:not([data-ceefax-paused]) [class*='bg-blue-'],
+html.ceefax:not([data-ceefax-paused]) [class*='bg-sky-'],
+html.ceefax:not([data-ceefax-paused]) [class*='bg-cyan-'],
+html.ceefax:not([data-ceefax-paused]) [class*='bg-indigo-'],
+html.ceefax:not([data-ceefax-paused]) [class*='bg-teal-'],
+html.ceefax:not([data-ceefax-paused]) [class*='bg-emerald-'],
+html.ceefax:not([data-ceefax-paused]) [class*='bg-green-'],
+html.ceefax:not([data-ceefax-paused]) [class*='bg-amber-'],
+html.ceefax:not([data-ceefax-paused]) [class*='bg-yellow-'],
+html.ceefax:not([data-ceefax-paused]) [class*='bg-orange-'],
+html.ceefax:not([data-ceefax-paused]) [class*='bg-red-'],
+html.ceefax:not([data-ceefax-paused]) [class*='bg-pink-'],
+html.ceefax:not([data-ceefax-paused]) [class*='bg-purple-'],
+html.ceefax:not([data-ceefax-paused]) [class*='bg-violet-'],
+html.ceefax:not([data-ceefax-paused]) [class*='bg-rose-'],
 html.ceefax:not([data-ceefax-paused]) [class*='from-'],
 html.ceefax:not([data-ceefax-paused]) [class*='via-'],
 html.ceefax:not([data-ceefax-paused]) [class*='to-'] {
   background-color: #000 !important;
   background-image: none !important;
+}
+
+html.ceefax:not([data-ceefax-paused]) [class*='text-gray-'],
+html.ceefax:not([data-ceefax-paused]) [class*='text-neutral-'],
+html.ceefax:not([data-ceefax-paused]) [class*='text-slate-'],
+html.ceefax:not([data-ceefax-paused]) [class*='text-zinc-'],
+html.ceefax:not([data-ceefax-paused]) [class*='text-blue-'],
+html.ceefax:not([data-ceefax-paused]) [class*='text-emerald-'],
+html.ceefax:not([data-ceefax-paused]) [class*='text-green-'],
+html.ceefax:not([data-ceefax-paused]) [class*='text-red-'],
+html.ceefax:not([data-ceefax-paused]) [class*='text-amber-'],
+html.ceefax:not([data-ceefax-paused]) [class*='text-teal-'],
+html.ceefax:not([data-ceefax-paused]) [class*='text-transparent'] {
+  color: #fff !important;
+  -webkit-text-fill-color: #fff;
+}
+
+html.ceefax:not([data-ceefax-paused]) h1,
+html.ceefax:not([data-ceefax-paused]) h2,
+html.ceefax:not([data-ceefax-paused]) h3,
+html.ceefax:not([data-ceefax-paused]) h4 {
+  color: #ffff00 !important;
+  -webkit-text-fill-color: #ffff00;
+}
+
+html.ceefax:not([data-ceefax-paused]) a {
+  color: #00ffff !important;
+  -webkit-text-fill-color: #00ffff;
+}
+
+html.ceefax:not([data-ceefax-paused]) a:hover {
+  color: #ffff00 !important;
+  -webkit-text-fill-color: #ffff00;
 }
 
 html.ceefax:not([data-ceefax-paused]) [class*='border-'] {
