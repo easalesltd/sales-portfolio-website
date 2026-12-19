@@ -57,7 +57,7 @@ export const recipes: Record<string, Recipe> = {
     title: 'Orange Juice Pastry Mince Pies',
     description: 'My secret weapon during Christmas visits! Originally inspired by Josceline Dimbleby and upgraded by my Mum, the orange juice pastry with orange zest is incredibly flaky with a lovely citrus note, plus there\'s a cream cheese surprise that makes them absolute slappers.',
     prepTime: '30 minutes',
-    cookTime: '15-20 minutes',
+    cookTime: '12 minutes',
     yield: '12-15 pies',
     image: '/images/recipes/orange-juice-pastry-mince-pies.jpg',
     imageObjectPosition: 'center 78%',
@@ -82,7 +82,7 @@ export const recipes: Record<string, Recipe> = {
       'Grease the muffin tin with butter. I use greaseproof paper to apply the butter.',
       'Line muffin tin with larger circles, fill with mincemeat and a dollop of cream cheese whipped with icing sugar.',
       'I cheat here, and dip the whole top in milk, as it\'s way quicker than brushing and helps seal the top and bottom. Give them a shake so they\'re not too wet. Sprinkle with a little golden caster sugar and stab the lid to allow steam to escape.',
-      'Bake for 14 minutes until golden brown.',
+      'Bake for 12 minutes until golden brown.',
       'Cool in tin for 5 minutes, then transfer to wire rack.'
     ],
     tips: []
