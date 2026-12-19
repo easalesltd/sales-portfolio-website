@@ -34,6 +34,9 @@ yarn-error.log*
 /data/gbbo-league.json
 /data/gbbo-videos/
 
+# Local Sales Agent Dash leaderboard when Redis is not configured
+/data/game-leaderboard.json
+
 # vercel
 .vercel
 

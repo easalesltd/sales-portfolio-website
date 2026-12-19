@@ -4277,6 +4277,15 @@ export default function SalesAgentDash({ onClose }: { onClose: () => void }) {
     };
   }, [playing]);
 
+  useEffect(() => {
+    if (screen !== 'game') {
+      document.documentElement.removeAttribute('data-ceefax-paused');
+      return;
+    }
+    document.documentElement.setAttribute('data-ceefax-paused', '');
+    return () => document.documentElement.removeAttribute('data-ceefax-paused');
+  }, [screen]);
+
   return (
     <div
       ref={shellRef}

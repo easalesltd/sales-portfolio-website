@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { companies } from '../data/companies';
 import RequestVisitForm from './RequestVisitForm';
+import CeefaxDashLink from './CeefaxDashLink';
 
 export default function MobileMenu() {
   const [isOpen, setIsOpen] = useState(false);
@@ -125,7 +126,7 @@ export default function MobileMenu() {
                   setIsOpen(false);
                   setIsRequestFormOpen(true);
                 }}
-                className="w-full px-4 py-2 rounded-md font-medium text-center border border-neutral-950 bg-neutral-950 text-white hover:bg-neutral-800 dark:border-white dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-200 transition-colors"
+                className="mobile-visit-button w-full px-4 py-2 rounded-md font-medium text-center border border-neutral-950 bg-neutral-950 text-white hover:bg-neutral-800 dark:border-white dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-200 transition-colors"
               >
                 Request an Agent Visit
               </button>
@@ -295,6 +296,10 @@ export default function MobileMenu() {
               >
                 Contact
               </Link>
+              <CeefaxDashLink
+                className="block text-left text-lg font-medium text-gray-900"
+                onOpen={() => setIsOpen(false)}
+              />
             </div>
         </nav>
         </div>

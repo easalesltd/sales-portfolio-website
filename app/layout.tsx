@@ -3,6 +3,9 @@ import type { Metadata } from "next";
 import { getCspNonce } from './lib/csp-nonce';
 import { Inter } from "next/font/google";
 import "./globals.css";
+import "./ceefax.css";
+import { CeefaxChrome, CeefaxToggle } from "./components/CeefaxMode";
+import CeefaxDashLink from "./components/CeefaxDashLink";
 import Link from "next/link";
 import Image from "next/image";
 import { FaEnvelope, FaFacebook, FaInstagram, FaPhone } from 'react-icons/fa';
@@ -60,7 +63,7 @@ const MobileMenu = dynamic(() => import('./components/MobileMenu'), {
 const BrandsDropdown = dynamic(() => import('./components/BrandsDropdown'), {
   ssr: true,
   loading: () => (
-    <div className="text-gray-700 px-3 py-2 rounded-md hover:bg-gray-50 flex items-center animate-pulse">
+    <div className="text-gray-700 px-1.5 py-2 rounded-md hover:bg-gray-50 flex items-center animate-pulse">
       My Partner Brands
       <svg className="ml-2 h-5 w-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
         <path fillRule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clipRule="evenodd" />
@@ -74,7 +77,7 @@ const DisplaySolutionsDropdown = dynamic(
   {
     ssr: true,
     loading: () => (
-      <div className="text-gray-700 px-3 py-2 rounded-md hover:bg-gray-50 flex items-center animate-pulse">
+      <div className="text-gray-700 px-1.5 py-2 rounded-md hover:bg-gray-50 flex items-center animate-pulse">
         Display Solutions
         <svg className="ml-2 h-5 w-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
           <path fillRule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clipRule="evenodd" />
@@ -200,6 +203,13 @@ export default async function RootLayout({
   return (
     <html lang="en-GB">
       <head>
+        <script
+          nonce={nonce}
+          dangerouslySetInnerHTML={{
+            __html:
+              "try{var p=location.pathname;var skip=p==='/p'||p.indexOf('/p/')===0;if(!skip&&localStorage.getItem('eas-ceefax')==='1')document.documentElement.classList.add('ceefax')}catch(e){}",
+          }}
+        />
         {/* Literal tag: Next streams metadata.other after </head> on this dynamic layout, and ChatGPT only reads <head>. */}
         <meta
           name="business-profile-verification"
@@ -525,7 +535,8 @@ export default async function RootLayout({
         ) : null}
         {gaMeasurementId ? <CookieConsentBanner /> : null}
         <header className="sticky top-0 z-50 w-full bg-white dark:bg-neutral-950 border-b border-gray-100 dark:border-neutral-800 transition-colors duration-300 pt-[max(0.125rem,env(safe-area-inset-top))] pb-1.5 md:pt-4 md:pb-3">
-          <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <CeefaxChrome />
+          <nav className="mx-auto max-w-[90rem] px-4 sm:px-6 lg:px-6">
             {/*
               Sticky (not fixed) so content always starts below the real header height on mobile — avoids
               guessing with pt-* on main when the row wraps. Slimmer py on small screens; md+ keeps roomy bar.
@@ -534,20 +545,23 @@ export default async function RootLayout({
               <div className="flex min-w-0 items-center md:justify-self-start">
                 <HeaderLogo />
               </div>
-              <div className="hidden min-w-0 flex-nowrap items-center justify-center gap-x-2 whitespace-nowrap md:flex">
-                <Link href="/" prefetch className="text-gray-700 dark:text-neutral-200 hover:text-neutral-900 dark:hover:text-neutral-100 transition-colors px-3 py-2 rounded-md hover:bg-gray-50 dark:hover:bg-neutral-900">Home</Link>
+              <div className="site-desktop-nav hidden min-w-0 flex-nowrap items-center justify-center gap-x-0.5 whitespace-nowrap md:flex">
+                <Link href="/" prefetch className="text-gray-700 dark:text-neutral-200 hover:text-neutral-900 dark:hover:text-neutral-100 transition-colors px-1.5 py-2 rounded-md hover:bg-gray-50 dark:hover:bg-neutral-900">Home</Link>
                 <AboutDropdown />
                 <BrandsDropdown />
                 <DisplaySolutionsDropdown />
-                <Link href="/temporary-rep-cover" prefetch className="text-gray-700 dark:text-neutral-200 hover:text-neutral-900 dark:hover:text-neutral-100 transition-colors px-3 py-2 rounded-md hover:bg-gray-50 dark:hover:bg-neutral-900">Temporary Rep Cover</Link>
-                <Link href="/contact" prefetch className="text-gray-700 dark:text-neutral-200 hover:text-neutral-900 dark:hover:text-neutral-100 transition-colors px-3 py-2 rounded-md hover:bg-gray-50 dark:hover:bg-neutral-900">Contact</Link>
+                <Link href="/temporary-rep-cover" prefetch className="text-gray-700 dark:text-neutral-200 hover:text-neutral-900 dark:hover:text-neutral-100 transition-colors px-1.5 py-2 rounded-md hover:bg-gray-50 dark:hover:bg-neutral-900">Temporary Rep Cover</Link>
+                <Link href="/contact" prefetch className="text-gray-700 dark:text-neutral-200 hover:text-neutral-900 dark:hover:text-neutral-100 transition-colors px-1.5 py-2 rounded-md hover:bg-gray-50 dark:hover:bg-neutral-900">Contact</Link>
+                <CeefaxDashLink className="px-1.5 py-2 text-gray-700 hover:text-neutral-900" />
               </div>
-              <div className="hidden items-center md:flex md:justify-self-end">
+              <div className="hidden shrink-0 items-center gap-2 md:flex md:justify-self-end">
                 <ClientButton />
+                <CeefaxToggle />
               </div>
               <div className="flex shrink-0 items-center gap-2 md:hidden">
                 <MobileRequestButton />
                 <MobileMenu />
+                <CeefaxToggle />
               </div>
             </div>
           </nav>

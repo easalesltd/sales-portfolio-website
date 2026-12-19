@@ -33,4 +33,12 @@ describe('MobileMenu partner brands', () => {
       expect(screen.getByRole('link', { name: company.name })).toBeInTheDocument();
     }
   });
+
+  it('shows Sales Agent Dash in the Ceefax mobile menu', () => {
+    document.documentElement.classList.add('ceefax');
+    render(<MobileMenu />);
+    fireEvent.click(screen.getByRole('button', { name: 'Open menu' }));
+    expect(screen.getByRole('button', { name: 'Sales Agent Dash' })).toBeInTheDocument();
+    document.documentElement.classList.remove('ceefax');
+  });
 });

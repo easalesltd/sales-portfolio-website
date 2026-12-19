@@ -37,7 +37,7 @@ export default function BrandsDropdown() {
   if (!mounted) {
     return (
       <div className="relative">
-        <button className="text-gray-700 dark:text-neutral-200 px-3 py-2 rounded-md hover:bg-gray-50 dark:hover:bg-neutral-900 flex items-center">
+        <button className="text-gray-700 dark:text-neutral-200 px-1.5 py-2 rounded-md hover:bg-gray-50 dark:hover:bg-neutral-900 flex items-center">
           My Partner Brands
           <svg
             className="ml-2 h-5 w-5"
@@ -74,7 +74,7 @@ export default function BrandsDropdown() {
     >
       <button
         onClick={handleClick}
-        className="text-gray-700 dark:text-neutral-200 px-3 py-2 rounded-md hover:bg-gray-50 dark:hover:bg-neutral-900 flex items-center"
+        className="text-gray-700 dark:text-neutral-200 px-1.5 py-2 rounded-md hover:bg-gray-50 dark:hover:bg-neutral-900 flex items-center"
       >
         My Partner Brands
         <ChevronDownIcon

@@ -15,7 +15,7 @@ export default function ClientButton() {
     return (
       <button
         type="button"
-        className="whitespace-nowrap rounded-md px-4 py-2 text-sm font-medium leading-tight sm:text-base border border-neutral-950 bg-neutral-950 text-white hover:bg-neutral-800 dark:border-white dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-200 transition-colors"
+        className="whitespace-nowrap rounded-md px-3 py-2 text-sm font-medium leading-tight border border-neutral-950 bg-neutral-950 text-white hover:bg-neutral-800 dark:border-white dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-200 transition-colors"
       >
         Request an Agent Visit
       </button>
@@ -27,7 +27,7 @@ export default function ClientButton() {
       <button
         type="button"
         onClick={() => setIsRequestFormOpen(true)}
-        className="whitespace-nowrap px-4 py-2 text-sm font-medium leading-tight sm:text-base rounded-md border border-neutral-950 bg-neutral-950 text-white hover:bg-neutral-800 dark:border-white dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-200 transition-colors"
+        className="whitespace-nowrap px-3 py-2 text-sm font-medium leading-tight rounded-md border border-neutral-950 bg-neutral-950 text-white hover:bg-neutral-800 dark:border-white dark:bg-white dark:text-neutral-950 dark:hover:bg-neutral-200 transition-colors"
       >
         Request an Agent Visit
       </button>

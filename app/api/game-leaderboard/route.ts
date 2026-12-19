@@ -7,6 +7,11 @@ import {
 } from '@/app/lib/game-leaderboard-redis';
 import { redactLeaderboardDisplayName } from '@/app/lib/game-leaderboard-profanity';
 import { isGameLevelId, type GameLevelId } from '@/app/lib/game-levels';
+import {
+  addLocalLeaderboardScore,
+  localLeaderboardEnabled,
+  readLocalLeaderboard,
+} from '@/app/lib/game-leaderboard-local';
 
 export const runtime = 'nodejs';
 
@@ -84,6 +89,15 @@ export async function GET(req: Request) {
   }
 
   if (!gameLeaderboardRedisConfigured()) {
+    if (localLeaderboardEnabled()) {
+      const entries = await readLocalLeaderboard(level);
+      return NextResponse.json({
+        ok: true as const,
+        configured: true as const,
+        level,
+        entries,
+      });
+    }
     return NextResponse.json({
       ok: true as const,
       configured: false as const,
@@ -147,11 +161,6 @@ export async function GET(req: Request) {
 }
 
 export async function POST(req: Request) {
-  const r = gameLeaderboardRedis();
-  if (!r) {
-    return NextResponse.json({ ok: false, error: 'not_configured' }, { status: 503 });
-  }
-
   let body: unknown;
   try {
     body = await req.json();
@@ -178,6 +187,16 @@ export async function POST(req: Request) {
   const name = redactLeaderboardDisplayName(sanitizeName(String(b.displayName ?? '')), NAME_MAX);
   const id = randomUUID();
   const submittedAt = Date.now();
+
+  const r = gameLeaderboardRedis();
+  if (!r) {
+    if (localLeaderboardEnabled()) {
+      await addLocalLeaderboardScore(level, { id, name, score, submittedAt });
+      return NextResponse.json({ ok: true as const, id, level });
+    }
+    return NextResponse.json({ ok: false, error: 'not_configured' }, { status: 503 });
+  }
+
   const zkey = zKeyForLevel(level);
 
   try {
