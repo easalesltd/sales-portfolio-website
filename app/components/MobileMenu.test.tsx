@@ -47,7 +47,10 @@ describe('MobileMenu partner brands', () => {
     render(<MobileMenu />);
     expect(screen.queryByRole('button', { name: 'Turn on EN/P100 view' })).toBeNull();
     fireEvent.click(screen.getByRole('button', { name: 'Open menu' }));
-    expect(screen.getByRole('button', { name: 'Turn on EN/P100 view' })).toBeInTheDocument();
+    const toggle = screen.getByRole('button', { name: 'Turn on EN/P100 view' });
+    const contact = screen.getByRole('link', { name: 'Contact' });
+    expect(toggle).toBeInTheDocument();
+    expect(contact.compareDocumentPosition(toggle) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
   });
 
   it('shows Sales Agent Dash in the Ceefax mobile menu', () => {

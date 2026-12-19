@@ -133,10 +133,6 @@ export default function MobileMenu() {
               </button>
             </div>
 
-            <div className="mb-8">
-              <CeefaxToggle />
-            </div>
-
             {/* Main Navigation Links */}
             <div className="space-y-6">
               <Link 
@@ -305,6 +301,10 @@ export default function MobileMenu() {
                 className="block text-left text-lg font-medium text-gray-900"
                 onOpen={() => setIsOpen(false)}
               />
+            </div>
+
+            <div className="mt-10">
+              <CeefaxToggle />
             </div>
         </nav>
         </div>
