@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Nest, an absolute masterclass in being shit on a Friday night. Southend United drove all the way to AFC Fylde, lost 2-1, and the only thing they earned was a red card. Your best player tonight was the referee. Plus 1, you tragic bastard.\n\nThen Sheffield United rocked up at The Hawthorns and got done 2-0 by West Brom without so much as a shot worth clipping for the socials. Zero. Nest limps to 438, which is less a points total and more a cry for help.\n\nDave, mate, sit down before you hurt yourself celebrating. Cambridge United edged Stevenage 1-0 at the Abbey with a clean sheet, plus 4, and you are on 400. Congratulations on reaching the point where last place is merely embarrassing rather than criminal.\n\nJon sat on his sofa doing sod all and stayed top on 551. Scott 544 is still breathing down his neck like a bloke queuing too close at the bar. Chris 520 and Ben 512 also did nothing, which in this league counts as a solid night. Ash 464 is just there, like a fire extinguisher nobody has ever checked.\n\nTable: Jon 551, Scott 544, Chris 520, Ben 512, Ash 464, Nest 438, Dave 400.';
+  'Jon\'s Birmingham City lost 2-0 at home to West Ham. No win points, net zero. Jon is on 551.\n\nScott\'s Luton Town drew 1-1 with Wednesday. Plus 1 for the draw, net plus 1. Then Kidderminster Harriers won 2-1 at Sutton United. Plus 4 for the away win, net plus 4. Then Bolton Wanderers lost 3-2 at Watford. No win points, minus 1 for leaking three, plus 1 for the red, net zero. Scott is on 549.\n\nChris\'s West Ham won 2-0 at Birmingham City. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Wednesday drew 1-1 with Luton Town. Plus 1 for the draw, net plus 1. Chris is on 526.\n\nBen\'s Cardiff City won 4-1 at Bristol City. Plus 4 for the away win, plus 1 for three or more, net plus 5. Ben is on 517.\n\nAsh\'s Preston North End drew 1-1 with Swansea City. Plus 1 for the draw, net plus 1. Ash is on 465.\n\nNest\'s Hornchurch drew 2-2 with Harrogate Town. Plus 1 for the draw, net plus 1. Nest is on 439.\n\nDave\'s Charlton Athletic drew 1-1 with Millwall. Plus 1 for the draw, plus 1 for the red, net plus 2. Then Sutton United lost 2-1 at home to Kidderminster Harriers. No win points, plus 1 for the red, net plus 1. Dave is on 403.\n\nTable: Jon 551, Scott 549, Chris 526, Ben 517, Ash 465, Nest 439, Dave 403.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -15877,6 +15877,94 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayGoals: 0,
     homeRedCards: 0,
     awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-19-bir-whu',
+    utcDate: '2026-12-19T12:30Z',
+    homeTeam: { name: 'Birmingham City', tla: 'BIR' },
+    awayTeam: { name: 'West Ham United', tla: 'WHU' },
+    homeGoals: 0,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-19-brc-cdf',
+    utcDate: '2026-12-19T12:30Z',
+    homeTeam: { name: 'Bristol City', tla: 'BRC' },
+    awayTeam: { name: 'Cardiff City', tla: 'CDF' },
+    homeGoals: 1,
+    awayGoals: 4,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). FotMob cross-check unavailable: FotMob request failed (403) for https://www.fotmob.com/api/data/matches?date=20261219 */
+    id: '2026-12-19-hrn-har',
+    utcDate: '2026-12-19T12:30Z',
+    homeTeam: { name: 'Hornchurch', tla: 'HRN' },
+    awayTeam: { name: 'Harrogate Town', tla: 'HAR' },
+    homeGoals: 2,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-19-mil-cha',
+    utcDate: '2026-12-19T12:30Z',
+    homeTeam: { name: 'Millwall', tla: 'MIL' },
+    awayTeam: { name: 'Charlton Athletic', tla: 'CHA' },
+    homeGoals: 1,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 1,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-19-shw-lut',
+    utcDate: '2026-12-19T12:30Z',
+    homeTeam: { name: 'Sheffield Wednesday', tla: 'SHW' },
+    awayTeam: { name: 'Luton Town', tla: 'LUT' },
+    homeGoals: 1,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). FotMob cross-check unavailable: FotMob request failed (403) for https://www.fotmob.com/api/data/matches?date=20261219 */
+    id: '2026-12-19-sut-kid',
+    utcDate: '2026-12-19T12:30Z',
+    homeTeam: { name: 'Sutton United', tla: 'SUT' },
+    awayTeam: { name: 'Kidderminster Harriers', tla: 'KID' },
+    homeGoals: 1,
+    awayGoals: 2,
+    homeRedCards: 1,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-19-swa-pne',
+    utcDate: '2026-12-19T12:30Z',
+    homeTeam: { name: 'Swansea City', tla: 'SWA' },
+    awayTeam: { name: 'Preston North End', tla: 'PNE' },
+    homeGoals: 1,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-19-wat-bol',
+    utcDate: '2026-12-19T12:30Z',
+    homeTeam: { name: 'Watford', tla: 'WAT' },
+    awayTeam: { name: 'Bolton Wanderers', tla: 'BOL' },
+    homeGoals: 3,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 1,
   },
 ];
 
