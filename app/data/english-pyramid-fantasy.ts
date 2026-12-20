@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Saturday night, and the top of this thing is now Jon 568, Scott 566. Two points. That is not a title race, that is two blokes scrapping over the last sausage roll at a wake.\n\nJon got done at home by West Ham, Birmingham City losing 2-0 like they had a coach to catch. Newport County and Oldham then served up a 0-0 so grim it should be available on prescription. Oxford United winning at AFC Wimbledon and Stockport binning MK Dons kept him top, and Altrincham chipped in with a 1-0.\n\nThe late one was Tamworth 1-1 Hartlepool on a freezing Saturday night. Ben owns Tamworth, Jon owns Hartlepool, and both of them got one miserable point for standing in the cold. Nobody deserved more.\n\nScott is breathing down Jon\'s neck thanks to Horsham nicking a 3-2 win at Salisbury, which is Jon\'s club, so that one stings twice. Burton won at Blackpool and Weston-super-Mare ground out a 1-0 at Hampton. Crawley got shipped four at York and Wolves leaked three at Norwich, because of course Wolves did.\n\nChris on 545 had West Ham do the dirty work at St Andrew\'s, Newcastle stick four past Brentford and Chester win 3-1 at King\'s Lynn. Then Cheltenham and AFC Wimbledon both lost 1-0, the most Chris way imaginable to waste a Saturday.\n\nBen on 541 banked Cardiff winning 4-1 at Bristol City and a 4-3 Huddersfield win at Barnsley that took ten years off everyone watching. Liverpool beat Spurs, Morecambe beat Harborough 4-2. Hebburn and Dover both lost, because Ben cannot have nice things.\n\nAsh on 483. York put four past Crawley, South Shields won 3-2 at Chorley and Southampton edged Blackburn. Leyton Orient lost at home to Notts County and Chelmsford leaked three at Truro. Mid-table purgatory with a fresh coat of shit paint.\n\nNest on 455 got Leeds battering Fulham 3-0, plus 1-0 wins for Buxton and Chesham. Then Harborough shipped four at Morecambe and Bromley lost at home to Bradford. A rollercoaster that only goes down, mate.\n\nDave on 428 is still rock bottom despite Worksop winning 3-0 at Telford for six points, the best single result on the whole card. Port Vale, Torquay and Marine all won too and he is still 27 behind Nest. Fucking hell, Dave.\n\nTable: Jon 568, Scott 566, Chris 545, Ben 541, Ash 483, Nest 455, Dave 428.';
+  'Ben\'s Fleetwood Town won 1-0 at Colchester United. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Barrow drew 1-1 with Wealdstone. Plus 1 for the draw, net plus 1. Ben is on 547.\n\nChris\'s Palace drew 2-2 with Sunderland. Plus 1 for the draw, net plus 1. Chris is on 546.\n\nAsh\'s Sunderland drew 2-2 with Palace. Plus 1 for the draw, net plus 1. Then Wealdstone drew 1-1 with Barrow. Plus 1 for the draw, net plus 1. Ash is on 485.\n\nDave\'s Ipswich lost 4-0 at Brighton. No win points, minus 1 for leaking three, net minus 1. Dave is on 427.\n\nJon still leads on 568 without a club kicking a ball.\n\nTable: Jon 568, Scott 566, Ben 547, Chris 546, Ash 485, Nest 455, Dave 427.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -16519,6 +16519,50 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     utcDate: '2026-12-19T19:45Z',
     homeTeam: { name: 'Tamworth', tla: 'TAM' },
     awayTeam: { name: 'Hartlepool United', tla: 'HPL' },
+    homeGoals: 1,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-20-col-fle',
+    utcDate: '2026-12-20T13:00Z',
+    homeTeam: { name: 'Colchester United', tla: 'COL' },
+    awayTeam: { name: 'Fleetwood Town', tla: 'FLE' },
+    homeGoals: 0,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-20-bha-ips',
+    utcDate: '2026-12-20T14:00Z',
+    homeTeam: { name: 'Brighton & Hove Albion', tla: 'BHA' },
+    awayTeam: { name: 'Ipswich Town', tla: 'IPS' },
+    homeGoals: 4,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-20-sun-cry',
+    utcDate: '2026-12-20T14:00Z',
+    homeTeam: { name: 'Sunderland', tla: 'SUN' },
+    awayTeam: { name: 'Crystal Palace', tla: 'CRY' },
+    homeGoals: 2,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). FotMob cross-check unavailable: FotMob request failed (403) for https://www.fotmob.com/api/data/matches?date=20261220 */
+    id: '2026-12-20-wea-brw',
+    utcDate: '2026-12-20T14:00Z',
+    homeTeam: { name: 'Wealdstone', tla: 'WEA' },
+    awayTeam: { name: 'Barrow', tla: 'BRW' },
     homeGoals: 1,
     awayGoals: 1,
     homeRedCards: 0,
