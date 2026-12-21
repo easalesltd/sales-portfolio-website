@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Scott\'s Arsenal beat United 3-2 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Scott is on 570.\n\nBen\'s Fleetwood Town won 1-0 at Colchester United. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Barrow drew 1-1 with Wealdstone. Plus 1 for the draw, net plus 1. Ben is on 547.\n\nChris\'s Palace drew 2-2 with Sunderland. Plus 1 for the draw, net plus 1. Then Aldershot Town lost 3-2 at Carlisle United. No win points, minus 1 for leaking three, net minus 1. Chris is on 545.\n\nAsh\'s Sunderland drew 2-2 with Palace. Plus 1 for the draw, net plus 1. Then Wealdstone drew 1-1 with Barrow. Plus 1 for the draw, net plus 1. Then Carlisle United beat Aldershot Town 3-2 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then United lost 3-2 at Arsenal. No win points, minus 1 for leaking three, net minus 1. Ash is on 488.\n\nDave\'s Ipswich lost 4-0 at Brighton. No win points, minus 1 for leaking three, net minus 1. Dave is on 427.\n\nTable: Scott 570, Jon 568, Ben 547, Chris 545, Ash 488, Nest 455, Dave 427.';
+  'Monday night at Stamford Bridge, and Nest nearly got paid twice for one stupid lunge.\n\nAston Villa won 0-2 at Chelsea. Joao Gomes saw a second yellow and that red stays. Alysson was shown a straight red, the referee watched it again, and it came back as a yellow. That one is not a red. Villa still take the away win and a clean sheet. Nest also loses the Kalvin Phillips and Japhet Tanganga reds, both later thrown out, and finishes on 459.\n\nScott leads on 569. Arsenal beat United 3-2, then Josh Sheehan\'s Bolton red from the Millwall hiding was rescinded, so one of those points came straight back off.\n\nJon is second on 568. Chelsea lost and added nothing. Hartlepool drew 1-1 at Tamworth.\n\nBen is on 547 after Fleetwood won 1-0 at Colchester and Barrow drew with Wealdstone. Chris is on 545. Palace drew 2-2 with Sunderland, then Aldershot lost 3-2 at Carlisle.\n\nAsh is on 486. Leny Yoro\'s red in the 4-0 at Liverpool was rescinded, and so was Kian McMahon-Brown\'s for Shrewsbury in the 3-3 at Rotherham.\n\nDave is last on 427. Ipswich lost 4-0 at Brighton and the table has no sympathy.\n\nTable: Scott 569, Jon 568, Ben 547, Chris 545, Ash 486, Nest 459, Dave 427.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -4620,15 +4620,15 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayRedCards: 0,
   },
   {
-    /** Verified final result (ESPN sync). */
+    /** Verified final result (ESPN sync). Metcalfe and Sheehan reds rescinded by the FA on 8 Sep 2026. */
     id: '2026-09-05-mil-bol',
     utcDate: '2026-09-05T14:00Z',
     homeTeam: { name: 'Millwall', tla: 'MIL' },
     awayTeam: { name: 'Bolton Wanderers', tla: 'BOL' },
     homeGoals: 4,
     awayGoals: 0,
-    homeRedCards: 1,
-    awayRedCards: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
   },
   {
     /** Verified final result (ESPN sync). */
@@ -7774,7 +7774,7 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayRedCards: 0,
   },
   {
-    /** Verified final result (ESPN sync). */
+    /** Verified final result (ESPN sync). Honeyman's Blackpool red was rescinded by the FA on 15 Oct 2026. */
     id: '2026-10-10-cam-blp',
     utcDate: '2026-10-10T14:00Z',
     homeTeam: { name: 'Cambridge United', tla: 'CAM' },
@@ -7782,7 +7782,7 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     homeGoals: 1,
     awayGoals: 0,
     homeRedCards: 0,
-    awayRedCards: 1,
+    awayRedCards: 0,
   },
   {
     /** Verified final result (ESPN sync). */
@@ -7994,7 +7994,7 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayRedCards: 0,
   },
   {
-    /** Verified final result (ESPN sync). */
+    /** Verified final result (ESPN sync). Struijk's Brighton red was rescinded by the FA on 14 Oct 2026. */
     id: '2026-10-10-sun-bha',
     utcDate: '2026-10-10T14:00Z',
     homeTeam: { name: 'Sunderland', tla: 'SUN' },
@@ -8002,7 +8002,7 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     homeGoals: 0,
     awayGoals: 2,
     homeRedCards: 0,
-    awayRedCards: 1,
+    awayRedCards: 0,
   },
   {
     /** Verified final result and red cards (ESPN + FotMob). */
@@ -9628,7 +9628,7 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayRedCards: 0,
   },
   {
-    /** Verified final result (ESPN sync). */
+    /** Verified final result (ESPN sync). McMahon-Brown's Shrewsbury red was rescinded by the FA on 28 Oct 2026. Rotherham's red stands. */
     id: '2026-10-24-rot-shr',
     utcDate: '2026-10-24T14:00Z',
     homeTeam: { name: 'Rotherham United', tla: 'ROT' },
@@ -9636,7 +9636,7 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     homeGoals: 3,
     awayGoals: 3,
     homeRedCards: 1,
-    awayRedCards: 1,
+    awayRedCards: 0,
   },
   {
     /** Verified final result and red cards (ESPN + FotMob). */
@@ -12664,7 +12664,7 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayRedCards: 1,
   },
   {
-    /** Verified final result (ESPN sync). */
+    /** Verified final result (ESPN sync). Yoro's Manchester United red was rescinded by the FA on 24 Nov 2026. */
     id: '2026-11-22-liv-mun',
     utcDate: '2026-11-22T16:30Z',
     homeTeam: { name: 'Liverpool', tla: 'LIV' },
@@ -12672,7 +12672,7 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     homeGoals: 4,
     awayGoals: 0,
     homeRedCards: 0,
-    awayRedCards: 1,
+    awayRedCards: 0,
   },
   {
     /** Verified final score (FotMob; FWP unavailable: FWP request failed (403): https://www.footballwebpages.co.uk/chelmsford-city/fixtures-results). Red cards from FotMob — redsUnchecked. */
@@ -13714,7 +13714,7 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayRedCards: 0,
   },
   {
-    /** Verified final result (ESPN sync). */
+    /** Verified final result (ESPN sync). Phillips' Sheffield United red was rescinded by the FA on 1 Dec 2026. */
     id: '2026-11-28-qpr-shu',
     utcDate: '2026-11-28T15:00Z',
     homeTeam: { name: 'Queens Park Rangers', tla: 'QPR' },
@@ -13722,7 +13722,7 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     homeGoals: 1,
     awayGoals: 1,
     homeRedCards: 0,
-    awayRedCards: 1,
+    awayRedCards: 0,
   },
   {
     /** Verified final result (ESPN sync). */
@@ -14287,14 +14287,14 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayRedCards: 0,
   },
   {
-    /** Verified final result (ESPN sync). */
+    /** Verified final result (ESPN sync). Tanganga's Sheffield United red was rescinded by the FA on 7 Dec 2026. */
     id: '2026-12-04-shu-whu',
     utcDate: '2026-12-04T20:00Z',
     homeTeam: { name: 'Sheffield United', tla: 'SHU' },
     awayTeam: { name: 'West Ham United', tla: 'WHU' },
     homeGoals: 1,
     awayGoals: 1,
-    homeRedCards: 1,
+    homeRedCards: 0,
     awayRedCards: 0,
   },
   {
@@ -16589,6 +16589,17 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayGoals: 2,
     homeRedCards: 0,
     awayRedCards: 0,
+  },
+  {
+    /** ESPN full time. João Gomes second yellow stands. Alysson's straight red was overturned by VAR in the match. */
+    id: '2026-12-21-che-avl',
+    utcDate: '2026-12-21T20:00:00Z',
+    homeTeam: { name: 'Chelsea', tla: 'CHE' },
+    awayTeam: { name: 'Aston Villa', tla: 'AVL' },
+    homeGoals: 0,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 1,
   },
 ];
 

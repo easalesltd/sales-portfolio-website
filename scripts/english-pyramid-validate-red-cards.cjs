@@ -19,6 +19,20 @@ const repoRoot = path.resolve(__dirname, '..');
 const dataPath = path.join(repoRoot, 'app/data/english-pyramid-fantasy.ts');
 const source = fs.readFileSync(dataPath, 'utf8');
 
+/**
+ * Cards shown on the day and later removed. ESPN still counts them.
+ * home/away are the number of those rescinded cards on each side.
+ */
+const RESCINDED_RED_CARDS = {
+  '2026-09-05-mil-bol': { home: 1, away: 1 },
+  '2026-10-10-cam-blp': { away: 1 },
+  '2026-10-10-sun-bha': { away: 1 },
+  '2026-10-24-rot-shr': { away: 1 },
+  '2026-11-22-liv-mun': { away: 1 },
+  '2026-11-28-qpr-shu': { away: 1 },
+  '2026-12-04-shu-whu': { home: 1 },
+};
+
 const IGNORED_ESPN_STATUSES = new Set([
   'scheduled',
   'postponed',
@@ -147,12 +161,15 @@ async function main() {
       } else {
         espnChecked.push(match.id);
 
-        if (match.homeRedCards < espnMatch.homeRedCards) {
+        const rescinded = RESCINDED_RED_CARDS[match.id] ?? {};
+        const homeComparable = match.homeRedCards + (rescinded.home ?? 0);
+        const awayComparable = match.awayRedCards + (rescinded.away ?? 0);
+        if (homeComparable < espnMatch.homeRedCards) {
           errors.push(
             `${match.id}: ledger homeRedCards=${match.homeRedCards} but ESPN reports ${espnMatch.homeRedCards}`,
           );
         }
-        if (match.awayRedCards < espnMatch.awayRedCards) {
+        if (awayComparable < espnMatch.awayRedCards) {
           errors.push(
             `${match.id}: ledger awayRedCards=${match.awayRedCards} but ESPN reports ${espnMatch.awayRedCards}`,
           );

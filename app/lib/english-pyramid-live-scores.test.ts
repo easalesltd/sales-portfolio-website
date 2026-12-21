@@ -457,4 +457,48 @@ describe('english-pyramid-live-scores', () => {
       awayRedCards: 0,
     });
   });
+
+  it('accepts a full-time red count that is lower than the live peak', () => {
+    const schedule: MatchdaySchedule = {
+      defaultDate: '2026-12-21',
+      fixtureDates: ['2026-12-21'],
+      schedulesByDate: {
+        '2026-12-21': [
+          {
+            id: '2026-12-21-che-avl',
+            utcDate: '2026-12-21T20:00:00Z',
+            status: 'in-play',
+            homeTeam: { name: 'Chelsea', tla: 'CHE', flag: 'PL' },
+            awayTeam: { name: 'Aston Villa', tla: 'AVL', flag: 'PL' },
+            homeManagers: [],
+            awayManagers: [],
+          },
+        ],
+      },
+    };
+
+    const { schedule: enriched } = applyLiveScoresToSchedule(
+      schedule,
+      [
+        {
+          homeTla: 'CHE',
+          awayTla: 'AVL',
+          homeGoals: 0,
+          awayGoals: 2,
+          period: 'FT',
+          homeRedCards: 0,
+          awayRedCards: 1,
+        },
+      ],
+      {
+        redCardFloors: new Map([['2026-12-21-che-avl', { homeRedCards: 0, awayRedCards: 2 }]]),
+      }
+    );
+
+    expect(enriched.schedulesByDate['2026-12-21'][0]).toMatchObject({
+      status: 'finished',
+      homeRedCards: 0,
+      awayRedCards: 1,
+    });
+  });
 });

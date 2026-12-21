@@ -396,6 +396,24 @@ export function mergeRedCardCounts(
   };
 }
 
+/**
+ * A full-time feed that still reports a red is the final tally for that side.
+ * That lets a VAR review cut 2 back to 1. A full-time 0 does not wipe a red
+ * the feed has simply dropped.
+ */
+export function reconcileFullTimeRedCards(
+  stacked: EspnRedCardCounts,
+  live: { homeRedCards: number; awayRedCards: number; period: string } | null | undefined
+): EspnRedCardCounts {
+  if (!live) return stacked;
+  const fullTime = isEspnFullTimePeriod(live.period) || isFwpFullTimePeriod(live.period);
+  if (!fullTime) return stacked;
+  return {
+    homeRedCards: live.homeRedCards > 0 ? live.homeRedCards : stacked.homeRedCards,
+    awayRedCards: live.awayRedCards > 0 ? live.awayRedCards : stacked.awayRedCards,
+  };
+}
+
 export function isRecentLiveScoreCandidate(
   entry: Pick<MatchdayEntry, 'status' | 'utcDate'>,
   nowMs = Date.now()
@@ -477,9 +495,8 @@ async function saveRedCardFloors(floors: ReadonlyMap<string, EspnRedCardCounts>)
   const persisted = new Map<string, EspnRedCardCounts>();
   for (const [id, reds] of floors) {
     if (reds.homeRedCards <= 0 && reds.awayRedCards <= 0) continue;
-    const next = mergeRedCardCounts(memoryRedCardFloors.get(id), reds);
-    memoryRedCardFloors.set(id, { ...next, savedAtMs: nowMs });
-    persisted.set(id, next);
+    memoryRedCardFloors.set(id, { ...reds, savedAtMs: nowMs });
+    persisted.set(id, reds);
   }
 
   const redis = gameLeaderboardRedis();
@@ -575,9 +592,9 @@ export function applyLiveScoresToSchedule(
   for (const [date, entries] of Object.entries(schedule.schedulesByDate)) {
     schedulesByDate[date] = entries.map((entry) => {
       const live = matchLiveScoreForFixture(entry, events);
-      const reds = mergeRedCardCounts(
-        mergeRedCardCounts(entry, live),
-        options.redCardFloors?.get(entry.id)
+      const reds = reconcileFullTimeRedCards(
+        mergeRedCardCounts(mergeRedCardCounts(entry, live), options.redCardFloors?.get(entry.id)),
+        live
       );
 
       if (entry.status === 'finished') {
@@ -679,9 +696,12 @@ export async function enrichMatchdayScheduleWithLiveScores(
   }
 
   const enrichment = applyLiveScoresToSchedule(schedule, events, { redCardFloors });
-  const nextFloors = new Map(redCardFloors);
+  const nextFloors = new Map<string, EspnRedCardCounts>();
   for (const entry of Object.values(enrichment.schedule.schedulesByDate).flat()) {
-    const reds = mergeRedCardCounts(nextFloors.get(entry.id), entry);
+    const reds = {
+      homeRedCards: entry.homeRedCards ?? 0,
+      awayRedCards: entry.awayRedCards ?? 0,
+    };
     if (reds.homeRedCards > 0 || reds.awayRedCards > 0) {
       nextFloors.set(entry.id, reds);
     }
