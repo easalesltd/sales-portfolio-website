@@ -152,8 +152,10 @@ html.ceefax:not([data-ceefax-paused]) a {
   text-decoration-color: #00ffff;
 }
 
-html.ceefax:not([data-ceefax-paused]) a:hover {
-  color: #ffff00 !important;
+@media (hover: hover) {
+  html.ceefax:not([data-ceefax-paused]) a:hover {
+    color: #ffff00 !important;
+  }
 }
 
 html.ceefax:not([data-ceefax-paused]) [class*='bg-white'],
@@ -211,7 +213,14 @@ html.ceefax:not([data-ceefax-paused]) a {
   -webkit-text-fill-color: #00ffff;
 }
 
-html.ceefax:not([data-ceefax-paused]) a:hover {
+@media (hover: hover) {
+  html.ceefax:not([data-ceefax-paused]) a:hover {
+    color: #ffff00 !important;
+    -webkit-text-fill-color: #ffff00;
+  }
+}
+
+html.ceefax:not([data-ceefax-paused]) a:focus-visible {
   color: #ffff00 !important;
   -webkit-text-fill-color: #ffff00;
 }
@@ -318,6 +327,22 @@ html.ceefax:not([data-ceefax-paused]) a[href^='/companies/'] > div:first-child {
 
 html.ceefax:not([data-ceefax-paused]) .ceefax-logo-word {
   color: #ffff00 !important;
+  -webkit-text-fill-color: #ffff00;
+}
+
+html.ceefax:not([data-ceefax-paused]) .ceefax-bar-title {
+  color: #00ffff !important;
+  -webkit-text-fill-color: #00ffff;
+}
+
+html.ceefax:not([data-ceefax-paused]) .ceefax-bar-name {
+  color: #ffff00 !important;
+  -webkit-text-fill-color: #ffff00;
+}
+
+html.ceefax:not([data-ceefax-paused]) .ceefax-bar-date {
+  color: #00ff00 !important;
+  -webkit-text-fill-color: #00ff00;
 }
 
 html.ceefax:not([data-ceefax-paused]) [role='dialog'][aria-labelledby='sales-agent-dash-title'] {
@@ -382,4 +407,41 @@ html.ceefax:not([data-ceefax-paused]) .home-test-veil {
   html.ceefax:not([data-ceefax-paused]) .ceefax-bar-name {
     display: none;
   }
+}
+
+html.ceefax:not([data-ceefax-paused]) :is(button, [type='submit']):not(:disabled):is(:focus-visible, :active),
+html.ceefax:not([data-ceefax-paused]) :is(button, [type='submit']):not(:disabled):is(:focus-visible, :active) * {
+  color: #ffff00 !important;
+  -webkit-text-fill-color: #ffff00;
+}
+
+html.ceefax:not([data-ceefax-paused]) :is(button, [type='submit']):not(:disabled):is(:focus-visible, :active) {
+  border-color: #ffff00 !important;
+}
+
+@media (hover: hover) {
+  html.ceefax:not([data-ceefax-paused]) :is(button, [type='submit']):not(:disabled):hover,
+  html.ceefax:not([data-ceefax-paused]) :is(button, [type='submit']):not(:disabled):hover * {
+    color: #ffff00 !important;
+    -webkit-text-fill-color: #ffff00;
+  }
+
+  html.ceefax:not([data-ceefax-paused]) :is(button, [type='submit']):not(:disabled):hover {
+    border-color: #ffff00 !important;
+  }
+
+  html.ceefax:not([data-ceefax-paused]) a[class]:hover {
+    color: #ffff00 !important;
+    -webkit-text-fill-color: #ffff00;
+  }
+}
+
+html.ceefax:not([data-ceefax-paused]) a[class]:is(:focus-visible, :active) {
+  color: #ffff00 !important;
+  -webkit-text-fill-color: #ffff00;
+}
+
+html.ceefax:not([data-ceefax-paused]) header a:is(:hover, :focus-visible) .ceefax-logo-word {
+  color: #ffff00 !important;
+  -webkit-text-fill-color: #ffff00;
 }
