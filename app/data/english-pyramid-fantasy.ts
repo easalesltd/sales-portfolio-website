@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Monday night at Stamford Bridge, and Nest nearly got paid twice for one stupid lunge.\n\nAston Villa won 0-2 at Chelsea. Joao Gomes saw a second yellow and that red stays. Alysson was shown a straight red, the referee watched it again, and it came back as a yellow. That one is not a red. Villa still take the away win and a clean sheet. Nest also loses the Kalvin Phillips and Japhet Tanganga reds, both later thrown out, and finishes on 459.\n\nScott leads on 569. Arsenal beat United 3-2, then Josh Sheehan\'s Bolton red from the Millwall hiding was rescinded, so one of those points came straight back off.\n\nJon is second on 568. Chelsea lost and added nothing. Hartlepool drew 1-1 at Tamworth.\n\nBen is on 547 after Fleetwood won 1-0 at Colchester and Barrow drew with Wealdstone. Chris is on 545. Palace drew 2-2 with Sunderland, then Aldershot lost 3-2 at Carlisle.\n\nAsh is on 486. Leny Yoro\'s red in the 4-0 at Liverpool was rescinded, and so was Kian McMahon-Brown\'s for Shrewsbury in the 3-3 at Rotherham.\n\nDave is last on 427. Ipswich lost 4-0 at Brighton and the table has no sympathy.\n\nTable: Scott 569, Jon 568, Ben 547, Chris 545, Ash 486, Nest 459, Dave 427.';
+  'Ash\'s Leyton Orient drew 1-1 with Mansfield Town. Plus 1 for the draw, net plus 1. Ash is on 487.\n\nScott still leads on 569 without a club kicking a ball. Dave is still last on 427.\n\nTable: Scott 569, Jon 568, Ben 547, Chris 545, Ash 487, Nest 459, Dave 427.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -16600,6 +16600,17 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayGoals: 2,
     homeRedCards: 0,
     awayRedCards: 1,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-22-mnf-ley',
+    utcDate: '2026-12-22T19:45Z',
+    homeTeam: { name: 'Mansfield Town', tla: 'MNF' },
+    awayTeam: { name: 'Leyton Orient', tla: 'LEY' },
+    homeGoals: 1,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
   },
 ];
 
