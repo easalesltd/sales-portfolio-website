@@ -29,11 +29,11 @@ const SHOWCASE_SLIDES: ShowcaseSlide[] = [
   { src: '/images/companies/ohh-deer/official/catalogue-banner.jpg', alt: 'Ohh Deer wholesale catalogue range' },
   { src: '/images/companies/mint-publishing/official/banner-1-1-26.jpg', alt: 'Mint Publishing greeting card range' },
   { src: '/images/companies/mint-publishing/official/banner-1-1-27.jpg', alt: 'Mint Publishing humorous birthday cards' },
-  { src: '/images/companies/global-journey/official/cake-candles.jpg', alt: 'Global Journey cake candles gift range' },
-  { src: '/images/companies/museums-and-galleries/official/range-cards.jpg', alt: 'Museums and Galleries licensed art greeting cards' },
+  { src: '/images/companies/global-journey/official/cake-candles.jpg', alt: 'Global Journey cake candles at a birthday party' },
+  { src: '/images/companies/museums-and-galleries/official/china-mugs.jpg', alt: 'Museums and Galleries licensed china mugs' },
   { src: '/images/companies/rudi-and-bear/official/wholesale-hero.jpg', alt: 'Rudi and Bear Ned character gifts' },
   { src: '/images/companies/funky-monkey-gifts/official/led-bar-sign.jpg', alt: 'Funky Monkey Gifts (FMG Signs & Gifts) personalised LED bar sign' },
-  { src: '/images/companies/boxer-gifts/official/deadly-blooms.jpg', alt: 'Boxer Gifts Deadly Blooms catalogue' },
+  { src: '/images/companies/boxer-gifts/official/squidgy-stress-toys.jpg', alt: 'Boxer Gifts squidgy stress toys' },
   { src: '/images/companies/emotional-rescue/emo_web.jpeg', alt: 'Emotional Rescue humorous greeting cards' },
   { src: '/images/showcase/b6943adc-3dc7-47b7-9c10-399cd36d33c1.jpeg', alt: 'Greeting cards laid out on a retailer visit' },
   { src: '/images/showcase/bd66610d-a7c2-4835-9657-9e4248cf7400.jpeg', alt: 'Card and gift shelves in a shop' },
@@ -43,9 +43,9 @@ const SHOWCASE_SLIDES: ShowcaseSlide[] = [
   { src: '/images/showcase/showcase1.jpeg', alt: 'Retail greeting card display' },
   { src: '/images/showcase/showcase2.jpeg', alt: 'Shop card fixture and gift display' },
   { src: '/images/showcase/showcase4.jpeg', alt: 'Greeting cards merchandised for trade customers' },
-  { src: '/images/showcase/paper-salad-mothers-day-amazing-mum.jpg', alt: 'Paper Salad Mother’s Day greeting cards' },
-  { src: '/images/showcase/paper-salad-valentines-range.jpg', alt: 'Paper Salad Valentine’s Day greeting cards' },
-  { src: '/images/showcase/paper-salad-mothers-day-queen-of-mums.jpg', alt: 'Paper Salad Queen of Mums greeting cards' },
+  { src: '/images/companies/paper-salad/official/jamboree.jpg', alt: 'Paper Salad Jamboree greeting cards' },
+  { src: '/images/companies/paper-salad/official/hunky-dory.jpg', alt: 'Paper Salad Hunky Dory greeting cards' },
+  { src: '/images/companies/paper-salad/official/vista.jpg', alt: 'Paper Salad Vista greeting cards' },
 ];
 
 export default function ShowcaseSlideshow() {

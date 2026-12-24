@@ -210,9 +210,18 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
     '/images/companies/paper-salad/official/hunky-dory.jpg',
     '/images/companies/paper-salad/official/cameo.jpg',
     '/images/companies/paper-salad/official/alchemy.jpg',
+    '/images/companies/paper-salad/official/alchazam.jpg',
     '/images/companies/paper-salad/official/jamboree.jpg',
+    '/images/companies/paper-salad/official/jumbo-jamboree.jpg',
     '/images/companies/paper-salad/official/hoopla.jpg',
     '/images/companies/paper-salad/official/fleurescent.jpg',
+    '/images/companies/paper-salad/official/gold-rush.jpg',
+    '/images/companies/paper-salad/official/pot-of-gold.jpg',
+    '/images/companies/paper-salad/official/say-it-bright.jpg',
+    '/images/companies/paper-salad/official/zing.jpg',
+    '/images/companies/paper-salad/official/rosabelle.jpg',
+    '/images/companies/paper-salad/official/dinkies.jpg',
+    '/images/companies/paper-salad/official/vista.jpg',
     '/images/companies/paper-salad/official/birthday.jpg',
   ] : [];
 
@@ -227,17 +236,20 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
   ] : [];
 
   const museumsAndGalleriesBaseImages = resolvedParams.slug === 'museums-and-galleries' ? [
-    '/images/companies/museums-and-galleries/official/range-cards.jpg',
-    '/images/companies/museums-and-galleries/official/range-stationery.jpg',
-    '/images/companies/museums-and-galleries/official/range-gift.jpg',
-    '/images/companies/museums-and-galleries/official/range-square.jpeg',
-    '/images/companies/museums-and-galleries/official/portrait-1.jpg',
-    '/images/companies/museums-and-galleries/official/portrait-2.jpg',
-    '/images/companies/museums-and-galleries/official/portrait-3.jpg',
-    '/images/companies/museums-and-galleries/official/collection-1.jpg',
-    '/images/companies/museums-and-galleries/official/collection-2.jpg',
-    '/images/companies/museums-and-galleries/official/collection-3.jpg',
-    '/images/companies/museums-and-galleries/official/collection-4.jpg',
+    '/images/companies/museums-and-galleries/official/collection-2027.jpg',
+    '/images/companies/museums-and-galleries/official/chris-chun-cards.jpg',
+    '/images/companies/museums-and-galleries/official/china-mugs.jpg',
+    '/images/companies/museums-and-galleries/official/shopper-totes.jpg',
+    '/images/companies/museums-and-galleries/official/hand-fans.jpg',
+    '/images/companies/museums-and-galleries/official/ballpoint-pens.jpg',
+    '/images/companies/museums-and-galleries/official/umbrellas.jpg',
+    '/images/companies/museums-and-galleries/official/coaster-sets.jpg',
+    '/images/companies/museums-and-galleries/official/placemat-sets.jpg',
+    '/images/companies/museums-and-galleries/official/aprons.jpg',
+    '/images/companies/museums-and-galleries/official/tea-towel-sets.jpg',
+    '/images/companies/museums-and-galleries/official/oven-gloves.jpg',
+    '/images/companies/museums-and-galleries/official/paper-napkins.jpg',
+    '/images/companies/museums-and-galleries/official/glasses-cases.jpg',
   ] : [];
 
   const starEditionsBaseImages = resolvedParams.slug === 'star-editions' ? [
@@ -270,6 +282,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
   ] : [];
 
   const boxerGiftsBaseImages = resolvedParams.slug === 'boxer-gifts' ? [
+    '/images/companies/boxer-gifts/official/squidgy-stress-toys.jpg',
     '/images/companies/boxer-gifts/official/liar-liar.jpg',
     '/images/companies/boxer-gifts/official/squeezy-peas.jpg',
     '/images/companies/boxer-gifts/official/dancing-vase.jpg',
@@ -283,14 +296,20 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
   ] : [];
 
   const davidFischhoffBaseImages = resolvedParams.slug === 'david-fischhoff' ? [
-    '/images/companies/david-fischhoff/36.jpeg',
-    '/images/companies/david-fischhoff/695.jpeg',
-    '/images/companies/david-fischhoff/68.jpeg',
-    '/images/companies/david-fischhoff/13.jpeg',
-    '/images/companies/david-fischhoff/67.jpeg'
+    '/images/companies/david-fischhoff/official/highland-cows.jpg',
+    '/images/companies/david-fischhoff/official/memorial.jpg',
+    '/images/companies/david-fischhoff/official/memorial-planters.jpg',
+    '/images/companies/david-fischhoff/official/christmas-memorial.jpg',
+    '/images/companies/david-fischhoff/official/christmas-ornaments.jpg',
+    '/images/companies/david-fischhoff/official/shell-lamps.jpg',
+    '/images/companies/david-fischhoff/official/stained-glass.jpg',
+    '/images/companies/david-fischhoff/official/cheeky-monkey.jpg',
+    '/images/companies/david-fischhoff/official/frogs-life.jpg',
+    '/images/companies/david-fischhoff/official/book-boxes.jpg',
   ] : [];
 
   const ohhDeerBaseImages = resolvedParams.slug === 'ohh-deer' ? [
+    '/images/companies/ohh-deer/official/card-assortment.jpg',
     '/images/companies/ohh-deer/official/back-to-school.jpg',
     '/images/companies/ohh-deer/official/catalogue-banner.jpg',
     '/images/companies/ohh-deer/official/uni-banner.jpg',
@@ -334,6 +353,15 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
   ] : [];
 
   const cgbGiftwareBaseImages = resolvedParams.slug === 'cgb-giftware' ? [
+    '/images/companies/CGB-Giftware/wild-wanderers.jpg',
+    '/images/companies/CGB-Giftware/picked-and-pressed.jpg',
+    '/images/companies/CGB-Giftware/hedgerow.jpg',
+    '/images/companies/CGB-Giftware/just-paws.jpg',
+    '/images/companies/CGB-Giftware/glossary-and-glow.jpg',
+    '/images/companies/CGB-Giftware/little-candle-company.jpg',
+    '/images/companies/CGB-Giftware/send-with-love.jpg',
+    '/images/companies/CGB-Giftware/artisan-glass-banner.jpg',
+    '/images/companies/CGB-Giftware/dapper-sports-division.jpg',
     '/images/companies/CGB-Giftware/ArtisanGlass-01.jpg',
     '/images/companies/CGB-Giftware/Best Teacher Ever_03.jpg',
     '/images/companies/CGB-Giftware/BRAMBLE FARM-02.jpg',

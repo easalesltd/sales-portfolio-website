@@ -27,8 +27,8 @@ export const HOME_TEST_SECTORS: HomeTestSector[] = [
         ink: 'light',
         href: '/companies/paper-salad',
         hero: {
-          src: '/images/showcase/paper-salad-mothers-day-amazing-mum.jpg',
-          alt: 'Paper Salad Mother’s Day greeting cards',
+          src: '/images/companies/paper-salad/official/jamboree.jpg',
+          alt: 'Paper Salad Jamboree greeting cards',
         },
       },
       {
@@ -37,8 +37,8 @@ export const HOME_TEST_SECTORS: HomeTestSector[] = [
         ink: 'dark',
         href: '/companies/museums-and-galleries',
         hero: {
-          src: '/images/companies/museums-and-galleries/official/range-cards.jpg',
-          alt: 'Museums and Galleries licensed art greeting cards',
+          src: '/images/companies/museums-and-galleries/official/chris-chun-cards.jpg',
+          alt: 'Museums and Galleries Chris Chun greeting cards',
         },
       },
       {
@@ -57,7 +57,7 @@ export const HOME_TEST_SECTORS: HomeTestSector[] = [
         ink: 'dark',
         href: '/companies/ohh-deer',
         hero: {
-          src: '/images/companies/ohh-deer/official/social-hero.jpg',
+          src: '/images/companies/ohh-deer/official/card-assortment.jpg',
           alt: 'Ohh Deer illustrated greeting cards',
         },
       },
@@ -73,8 +73,8 @@ export const HOME_TEST_SECTORS: HomeTestSector[] = [
         ink: 'dark',
         href: '/companies/museums-and-galleries',
         hero: {
-          src: '/images/companies/museums-and-galleries/official/range-gift.jpg',
-          alt: 'Museums and Galleries licensed giftware',
+          src: '/images/companies/museums-and-galleries/official/china-mugs.jpg',
+          alt: 'Museums and Galleries licensed china mugs',
         },
       },
       {
@@ -103,8 +103,8 @@ export const HOME_TEST_SECTORS: HomeTestSector[] = [
         ink: 'dark',
         href: '/companies/cgb-giftware',
         hero: {
-          src: '/images/companies/CGB-Giftware/ArtisanGlass-01.jpg',
-          alt: 'CGB Giftware artisan glass',
+          src: '/images/companies/CGB-Giftware/wild-wanderers.jpg',
+          alt: 'CGB Giftware Wild Wanderers plush animals',
         },
       },
       {
@@ -139,8 +139,8 @@ export const HOME_TEST_SECTORS: HomeTestSector[] = [
         ink: 'light',
         href: '/companies/museums-and-galleries',
         hero: {
-          src: '/images/companies/museums-and-galleries/official/gift-packaging.jpg',
-          alt: 'Museums and Galleries gift wrap and wrapped presents',
+          src: '/images/companies/museums-and-galleries/official/shopper-totes.jpg',
+          alt: 'Museums and Galleries licensed shopper tote bags',
         },
       },
       {
@@ -175,8 +175,8 @@ export const HOME_TEST_SECTORS: HomeTestSector[] = [
         ink: 'dark',
         href: '/companies/museums-and-galleries',
         hero: {
-          src: '/images/companies/museums-and-galleries/official/range-stationery.jpg',
-          alt: 'Museums and Galleries licensed notebooks and stationery',
+          src: '/images/companies/museums-and-galleries/official/ballpoint-pens.jpg',
+          alt: 'Museums and Galleries licensed ballpoint pens',
         },
       },
       {
