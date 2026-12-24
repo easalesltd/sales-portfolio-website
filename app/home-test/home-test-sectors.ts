@@ -127,6 +127,16 @@ export const HOME_TEST_SECTORS: HomeTestSector[] = [
           alt: 'Global Journey pet Christmas decorations',
         },
       },
+      {
+        id: 'seedball-tins',
+        statement: 'Seedball.',
+        ink: 'dark',
+        href: '/companies/seedball',
+        hero: {
+          src: '/images/companies/seedball/official/set-of-tins.jpg',
+          alt: 'Seedball wildflower seed tins in a picnic basket',
+        },
+      },
     ],
   },
   {
@@ -240,23 +250,6 @@ export const HOME_TEST_SECTORS: HomeTestSector[] = [
         hero: {
           src: '/images/companies/the-cambridge-confectionery-company/official/buttons.png',
           alt: 'Cambridge Confectionery giant chocolate buttons',
-        },
-      },
-    ],
-  },
-  {
-    id: 'wildflowers',
-    title: 'Wildflowers',
-    headline: 'Seedball.',
-    slides: [
-      {
-        id: 'seedball-tins',
-        statement: 'Seedball.',
-        ink: 'dark',
-        href: '/companies/seedball',
-        hero: {
-          src: '/images/companies/seedball/official/set-of-tins.jpg',
-          alt: 'Seedball wildflower seed tins in a picnic basket',
         },
       },
     ],
