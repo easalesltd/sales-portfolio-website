@@ -16624,7 +16624,7 @@ export type EnglishPyramidFixture = {
   postponed?: boolean;
 };
 
-/** Sweepstake fixtures for all 98 clubs (PL → NL South; title + survival drafts). ESPN covers PL→NL; NL North/South from Football Web Pages. League matches only — cup ties excluded. Fetched 2026-12-23 via npm run english-pyramid:fetch-fixtures. */
+/** Sweepstake fixtures for all 98 clubs (PL → NL South; title + survival drafts). ESPN covers PL→NL; NL North/South from Football Web Pages. League matches only — cup ties excluded. Fetched 2026-12-24 via npm run english-pyramid:fetch-fixtures. */
 export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
   {
     id: '2026-08-08-bil-dov',
@@ -26747,14 +26747,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     postponed: true,
   },
   {
-    id: '2027-01-09-rot-pvl',
-    utcDate: '2027-01-09T15:00Z',
-    homeTeam: { name: 'Rotherham United', tla: 'ROT' },
-    awayTeam: { name: 'Port Vale', tla: 'PVL' },
-    /** League match postponed — no ledger result until it is rearranged. */
-    postponed: true,
-  },
-  {
     id: '2027-01-09-sal-cax',
     utcDate: '2027-01-09T15:00Z',
     homeTeam: { name: 'Salford City', tla: 'SAL' },
@@ -26841,6 +26833,8 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-01-12T19:45Z',
     homeTeam: { name: 'Notts County', tla: 'NCO' },
     awayTeam: { name: 'Blackpool', tla: 'BLP' },
+    /** League match postponed — no ledger result until it is rearranged. */
+    postponed: true,
   },
   {
     id: '2027-01-12-wok-fgr',
@@ -26913,12 +26907,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-01-16T15:00:00Z',
     homeTeam: { name: 'Darlington', tla: 'DAR' },
     awayTeam: { name: 'Marine', tla: 'MAR' },
-  },
-  {
-    id: '2027-01-16-ebb-ton',
-    utcDate: '2027-01-16T15:00:00Z',
-    homeTeam: { name: 'Ebbsfleet United', tla: 'EBB' },
-    awayTeam: { name: 'Tonbridge Angels', tla: 'TON' },
   },
   {
     id: '2027-01-16-far-wah',
@@ -28407,6 +28395,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-02-02T19:45:00Z',
     homeTeam: { name: 'Dover Athletic', tla: 'DOV' },
     awayTeam: { name: 'Hemel Hempstead Town', tla: 'HEM' },
+  },
+  {
+    id: '2027-02-02-ebb-ton',
+    utcDate: '2027-02-02T19:45:00Z',
+    homeTeam: { name: 'Ebbsfleet United', tla: 'EBB' },
+    awayTeam: { name: 'Tonbridge Angels', tla: 'TON' },
   },
   {
     id: '2027-02-02-hed-heb',
@@ -30711,6 +30705,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-03-02T19:45Z',
     homeTeam: { name: 'Milton Keynes Dons', tla: 'MKD' },
     awayTeam: { name: 'Stockport County', tla: 'STP' },
+  },
+  {
+    id: '2027-03-02-rot-pvl',
+    utcDate: '2027-03-02T19:45Z',
+    homeTeam: { name: 'Rotherham United', tla: 'ROT' },
+    awayTeam: { name: 'Port Vale', tla: 'PVL' },
   },
   {
     id: '2027-03-02-brc-bir',
