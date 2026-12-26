@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Ash\'s Leyton Orient drew 1-1 with Mansfield Town. Plus 1 for the draw, net plus 1. Ash is on 487.\n\nScott still leads on 569 without a club kicking a ball. Dave is still last on 427.\n\nTable: Scott 569, Jon 568, Ben 547, Chris 545, Ash 487, Nest 459, Dave 427.';
+  'Ben\'s Middlesbrough lost 1-0 at Sheffield United. No win points, net zero. Ben is on 547.\n\nNest\'s Sheffield United beat Middlesbrough 1-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Nest is on 463.\n\nScott still leads on 569 without a club kicking a ball. Dave is still last on 427.\n\nTable: Scott 569, Jon 568, Ben 547, Chris 545, Ash 487, Nest 463, Dave 427.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -16612,6 +16612,17 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     homeRedCards: 0,
     awayRedCards: 0,
   },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-26-shu-mid',
+    utcDate: '2026-12-26T12:30Z',
+    homeTeam: { name: 'Sheffield United', tla: 'SHU' },
+    awayTeam: { name: 'Middlesbrough', tla: 'MID' },
+    homeGoals: 1,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
 ];
 
 export type EnglishPyramidFixture = {
@@ -25355,6 +25366,8 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2026-12-26T15:00Z',
     homeTeam: { name: 'Barrow', tla: 'BRW' },
     awayTeam: { name: 'AFC Fylde', tla: 'FYL' },
+    /** ESPN marked postponed. */
+    postponed: true,
   },
   {
     id: '2026-12-26-btn-shw',
