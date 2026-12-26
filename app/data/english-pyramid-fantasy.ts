@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Ben\'s Middlesbrough lost 1-0 at Sheffield United. No win points, net zero. Ben is on 547.\n\nNest\'s Sheffield United beat Middlesbrough 1-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Nest is on 463.\n\nScott still leads on 569 without a club kicking a ball. Dave is still last on 427.\n\nTable: Scott 569, Jon 568, Ben 547, Chris 545, Ash 487, Nest 463, Dave 427.';
+  'Nest is a greedy little shit and Boxing Day paid him twice. Sheffield United beat Middlesbrough 1-0 at home, then Aston Villa stuffed Leeds 2-0 while Nest also owns Leeds, so Villa took the home win and the clean sheet and Leeds contributed sweet fuck all. Nest is on 467.\n\nAsh\'s South Shields went to Hebburn and won 2-0. Away win plus a clean sheet, plus 5. Ash is on 492. Ben\'s Hebburn got turned over at home and Ben\'s Middlesbrough already got beat at Bramall Lane, so Ben collected two blanks and sits on 547.\n\nScott\'s Bolton beat Burnley 2-1 at home. Three points, no clean sheet because Burnley nicked one. Scott is on 572 and still top. Dave\'s Burnley lost that one and Dave is last on 427, which is exactly where a Creamy Creamer belongs.\n\nChris\'s Aldershot lost 1-2 at home to Woking. Chris is on 545. Jon did not have a club in this lunchtime mess and is still sitting on 568, one point off the lead, smug as a man who found a tenner in last year\'s coat.\n\nTable: Scott 572, Jon 568, Ben 547, Chris 545, Ash 492, Nest 467, Dave 427.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -16622,6 +16622,51 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayGoals: 0,
     homeRedCards: 0,
     awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-26-avl-lee',
+    utcDate: '2026-12-26T12:30Z',
+    homeTeam: { name: 'Aston Villa', tla: 'AVL' },
+    awayTeam: { name: 'Leeds United', tla: 'LEE' },
+    homeGoals: 2,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). FotMob cross-check unavailable: FotMob request failed (403) for https://www.fotmob.com/api/data/matches?date=20261226 */
+    id: '2026-12-26-ald-wok',
+    utcDate: '2026-12-26T12:30Z',
+    homeTeam: { name: 'Aldershot Town', tla: 'ALD' },
+    awayTeam: { name: 'Woking', tla: 'WOK' },
+    homeGoals: 1,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-26-bol-bur',
+    utcDate: '2026-12-26T12:30Z',
+    homeTeam: { name: 'Bolton Wanderers', tla: 'BOL' },
+    awayTeam: { name: 'Burnley', tla: 'BUR' },
+    homeGoals: 2,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final score (Football Web Pages FT; BBC Sport FT). Red cards not verified on FWP — redsUnchecked. */
+    id: '2026-12-26-heb-ssh',
+    utcDate: '2026-12-26T12:30:00Z',
+    homeTeam: { name: 'Hebburn Town', tla: 'HEB' },
+    awayTeam: { name: 'South Shields', tla: 'SSH' },
+    homeGoals: 0,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
   },
 ];
 
