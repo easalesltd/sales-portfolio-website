@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Jon\'s Chelsea won 3-1 at Coventry City. Plus 4 for the away win, plus 1 for three or more, net plus 5. Jon is on 606.\n\nBen\'s Coventry City lost 3-1 at home to Chelsea. No win points, minus 1 for leaking three, net minus 1. Ben is on 558.\n\nAsh\'s United beat Forest 2-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Ash is on 510.\n\nDave is still last on 446.\n\nTable: Jon 606, Scott 590, Chris 570, Ben 558, Ash 510, Nest 476, Dave 446.';
+  'Jon\'s Chelsea won 3-1 at Coventry City. Plus 4 for the away win, plus 1 for three or more, net plus 5. Jon is on 606.\n\nScott\'s Arsenal drew 1-1 with Palace. Plus 1 for the draw, net plus 1. Scott is on 591.\n\nChris\'s Palace drew 1-1 with Arsenal. Plus 1 for the draw, net plus 1. Chris is on 571.\n\nBen\'s Coventry City lost 3-1 at home to Chelsea. No win points, minus 1 for leaking three, net minus 1. Ben is on 558.\n\nAsh\'s United beat Forest 2-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Ash is on 510.\n\nDave is still last on 446.\n\nTable: Jon 606, Scott 591, Chris 571, Ben 558, Ash 510, Nest 476, Dave 446.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -17345,6 +17345,17 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayTeam: { name: 'Nottingham Forest', tla: 'NFO' },
     homeGoals: 2,
     awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-27-cry-ars',
+    utcDate: '2026-12-27T19:00Z',
+    homeTeam: { name: 'Crystal Palace', tla: 'CRY' },
+    awayTeam: { name: 'Arsenal', tla: 'ARS' },
+    homeGoals: 1,
+    awayGoals: 1,
     homeRedCards: 0,
     awayRedCards: 0,
   },
