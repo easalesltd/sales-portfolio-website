@@ -17338,7 +17338,7 @@ export type EnglishPyramidFixture = {
   postponed?: boolean;
 };
 
-/** Sweepstake fixtures for all 98 clubs (PL → NL South; title + survival drafts). ESPN covers PL→NL; NL North/South from Football Web Pages. League matches only — cup ties excluded. Fetched 2026-12-24 via npm run english-pyramid:fetch-fixtures. */
+/** Sweepstake fixtures for all 98 clubs (PL → NL South; title + survival drafts). ESPN covers PL→NL; NL North/South from Football Web Pages. League matches only — cup ties excluded. Fetched 2026-12-27 via npm run english-pyramid:fetch-fixtures. */
 export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
   {
     id: '2026-08-08-bil-dov',
@@ -26021,7 +26021,7 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2026-12-26T15:00:00Z',
     homeTeam: { name: 'Truro City', tla: 'TRU' },
     awayTeam: { name: 'Torquay United', tla: 'TOR' },
-    /** BBC Sport / FWP / club statements: pitch unplayable after torrential rain. */
+    /** League match postponed — no ledger result until it is rearranged. */
     postponed: true,
   },
   {
@@ -26071,7 +26071,7 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2026-12-26T15:00Z',
     homeTeam: { name: 'Barrow', tla: 'BRW' },
     awayTeam: { name: 'AFC Fylde', tla: 'FYL' },
-    /** ESPN marked postponed. */
+    /** League match postponed — no ledger result until it is rearranged. */
     postponed: true,
   },
   {
@@ -26121,12 +26121,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2026-12-26T15:00Z',
     homeTeam: { name: 'Exeter City', tla: 'EXE' },
     awayTeam: { name: 'Newport County', tla: 'NWP' },
-  },
-  {
-    id: '2026-12-26-fle-cax',
-    utcDate: '2026-12-26T15:00Z',
-    homeTeam: { name: 'Fleetwood Town', tla: 'FLE' },
-    awayTeam: { name: 'Crewe Alexandra', tla: 'CAX' },
   },
   {
     id: '2026-12-26-ful-bha',
@@ -26271,6 +26265,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2026-12-26T15:00Z',
     homeTeam: { name: 'Yeovil Town', tla: 'YEO' },
     awayTeam: { name: 'Sutton United', tla: 'SUT' },
+  },
+  {
+    id: '2026-12-26-fle-cax',
+    utcDate: '2026-12-26T15:30Z',
+    homeTeam: { name: 'Fleetwood Town', tla: 'FLE' },
+    awayTeam: { name: 'Crewe Alexandra', tla: 'CAX' },
   },
   {
     id: '2026-12-26-hul-liv',
