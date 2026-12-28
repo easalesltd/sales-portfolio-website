@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Jon\'s Salisbury drew 2-2 with Torquay United. Plus 1 for the draw, net plus 1. Then Altrincham drew 1-1 with Barrow. Plus 1 for the draw, net plus 1. Then Hartlepool United won 2-1 at Carlisle United. Plus 4 for the away win, net plus 4. Jon is on 612.\n\nScott\'s Oxford City beat Hereford 4-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Boreham Wood won 3-0 at Hornchurch. Plus 4 for the away win, plus 1 for the clean sheet, plus 1 for three or more, net plus 6. Then Kidderminster Harriers won 6-2 at Tamworth. Plus 4 for the away win, plus 1 for three or more, plus 1 for the red, net plus 6. Scott is on 607.\n\nChris\'s Hednesford Town drew 1-1 with Chorley. Plus 1 for the draw, net plus 1. Then Chester FC won 1-0 at Southport. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Aldershot Town lost 3-1 at Worthing. No win points, minus 1 for leaking three, plus 2 for the reds, net plus 1. Chris is on 578.\n\nBen\'s Dover Athletic beat Ebbsfleet United 2-1 at home. Plus 3 for the home win, net plus 3. Then Barrow drew 1-1 with Altrincham. Plus 1 for the draw, net plus 1. Then Tamworth lost 6-2 at home to Kidderminster Harriers. No win points, minus 1 for leaking three, plus 1 for the red, net zero. Ben is on 562.\n\nAsh\'s Chelmsford City lost 3-0 at Billericay Town. No win points, minus 1 for leaking three, net minus 1. Then Spalding United beat Harborough Town 2-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Then Carlisle United lost 2-1 at home to Hartlepool United. No win points, net zero. Ash is on 513.\n\nNest\'s Chesham United lost 1-0 at home to Slough Town. No win points, net zero. Then Harborough Town lost 2-0 at Spalding United. No win points, net zero. Then Hornchurch lost 3-0 at home to Boreham Wood. No win points, minus 1 for leaking three, net minus 1. Then Southend United won 3-0 at Sutton United. Plus 4 for the away win, plus 1 for the clean sheet, plus 1 for three or more, net plus 6. Nest is on 481.\n\nDave\'s Walton & Hersham won 2-0 at Maidenhead United. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Torquay United drew 2-2 with Salisbury. Plus 1 for the draw, net plus 1. Then Scunthorpe United won 2-1 at FC Halifax Town. Plus 4 for the away win, net plus 4. Then Sutton United lost 3-0 at home to Southend United. No win points, minus 1 for leaking three, net minus 1. Dave is on 455.\n\nTable: Jon 612, Scott 607, Chris 578, Ben 562, Ash 513, Nest 481, Dave 455.';
+  'Jon still leads on 618, but the bastard only nicked six today and Scott is now four points off his arse. Macclesfield went to Telford and won 3-0, away win, clean sheet, three goals, plus 6. Truro City then got mugged 2-1 at Weston-super-Mare in stoppage time, and Bedford Town lost 2-1 at home to King\'s Lynn Town, so You Can Leif Your Hat On FC spent the afternoon watching the lead shrink like a cheap jumper in a 60 degree wash.\n\nScott\'s Objection Overruled FC is on 614 and actually looks dangerous, which is disgusting. Horsham beat Tonbridge Angels 2-0, home win and a clean sheet, plus 4. Weston-super-Mare then turned Truro over 2-1 with Hulbert nicking it in the third minute of added time, plus 3. Earlier Oxford City had already pumped Hereford 4-1, Boreham Wood won 3-0 at Hornchurch, and Kidderminster Harriers put six past Tamworth. Scott is hunting Jon like a bailiff who has finally found the right flat.\n\nChris is on 579 after Hednesford Town somehow drew 1-1 with Chorley while down to nine men. Whitehall saw red after 12 minutes, Kinsella followed after the break, Langston equalised on 89, and two reds plus the draw is plus 3 for Saka Potatoes. Chester FC had already won 1-0 at Southport. Maidstone United then joined Dagenham & Redbridge in a 0-0 that should be illegal, minus 1, and Tonbridge Angels lost 2-0 at Horsham. Chris collected points from a nine-man scrap and still looks like he borrowed the tactics off a lost dog.\n\nBen is on 563 and Mulletman FC spent the late kick-offs getting mugged by gravity. Morecambe led Marine 3-2, Hogan had already been sent off, then Dos Santos leathered one in from 30 yards in stoppage time for 3-3. Draw, three scored, three conceded, one red, net plus 2. Hebburn Town lost 1-0 at Spennymoor Town, Dagenham & Redbridge served up that same 0-0, minus 1, and Tamworth had already been filled in 6-2 by Kidderminster. Dover Athletic beating Ebbsfleet 2-1 earlier is the only reason Ben is not currently chewing the carpet.\n\nAsh is on 518 after AFC Totton beat Farnborough 2-0, home win and a clean sheet, plus 4. Spalding United had already beaten Harborough Town 2-0, then Cybulski got himself sent off late, so that win, clean sheet and red is plus 5. Chelmsford City losing 3-0 at Billericay and Carlisle United losing 2-1 at home to Hartlepool were the usual FC Cajuicey tax. Ash climbed, but only because other people\'s clubs remembered how to defend for 80 minutes.\n\nNest dropped to 480, which is what happens when Buxton are 2-0 up at half-time and still lose 3-2 to Radcliffe. Three conceded, minus 1, a second-half collapse so complete it should come with a refund. Farnham Town then lost 2-0 at home to Dorking Wanderers. Southend United winning 3-0 at Sutton was Nest\'s one proper meal, and even that cannot hide Chesham, Harborough and Hornchurch all getting turned over earlier. The Pterotractoryls are flying backwards.\n\nDave is still last on 461, but Worksop Town won 1-0 at Scarborough Athletic, away win and a clean sheet, plus 5, and Marine dragged a 3-3 out of Morecambe after being 3-2 down. That Marine draw is plus 1 after the three-goal chaos cancelled itself out. Creamy Creamers FC is still bottom, still a punchline, and still somehow picking up scraps while everyone else pretends this is a serious competition.\n\nTable: Jon 618, Scott 614, Chris 579, Ben 563, Ash 518, Nest 480, Dave 461.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -17396,16 +17396,15 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     redsUnchecked: true,
   },
   {
-    /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
+    /** Verified final score (BBC Sport FT; FWP FT). Red cards from FWP vidiprinter / Express & Star: Whitehall and Kinsella. */
     id: '2026-12-28-hed-cho',
     utcDate: '2026-12-28T15:00:00Z',
     homeTeam: { name: 'Hednesford Town', tla: 'HED' },
     awayTeam: { name: 'Chorley', tla: 'CHO' },
     homeGoals: 1,
     awayGoals: 1,
-    homeRedCards: 0,
+    homeRedCards: 2,
     awayRedCards: 0,
-    redsUnchecked: true,
   },
   {
     /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
@@ -17432,16 +17431,15 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     redsUnchecked: true,
   },
   {
-    /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
+    /** Verified final score (BBC Sport FT; FWP FT). Red cards from FWP vidiprinter / LincsOnline: Cybulski. */
     id: '2026-12-28-spa-hbo',
     utcDate: '2026-12-28T15:00:00Z',
     homeTeam: { name: 'Spalding United', tla: 'SPA' },
     awayTeam: { name: 'Harborough Town', tla: 'HBO' },
     homeGoals: 2,
     awayGoals: 0,
-    homeRedCards: 0,
+    homeRedCards: 1,
     awayRedCards: 0,
-    redsUnchecked: true,
   },
   {
     /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
@@ -17543,6 +17541,127 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayGoals: 1,
     homeRedCards: 0,
     awayRedCards: 2,
+  },
+  {
+    /** Verified final score (BBC Sport FT; FWP FT). No red cards on FWP vidiprinter / FotMob. */
+    id: '2026-12-28-aft-far',
+    utcDate: '2026-12-28T15:00:00Z',
+    homeTeam: { name: 'AFC Totton', tla: 'AFT' },
+    awayTeam: { name: 'Farnborough', tla: 'FAR' },
+    homeGoals: 2,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final score (BBC Sport FT; FWP FT). No red cards on NileScore / FWP vidiprinter. */
+    id: '2026-12-28-bed-klt',
+    utcDate: '2026-12-28T15:00:00Z',
+    homeTeam: { name: 'Bedford Town', tla: 'BED' },
+    awayTeam: { name: 'King\'s Lynn Town', tla: 'KLT' },
+    homeGoals: 1,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final score (BBC Sport FT; FWP FT; Sky Sports FT). No red cards on Sky commentary. */
+    id: '2026-12-28-bux-rad',
+    utcDate: '2026-12-28T15:00:00Z',
+    homeTeam: { name: 'Buxton', tla: 'BUX' },
+    awayTeam: { name: 'Radcliffe', tla: 'RAD' },
+    homeGoals: 2,
+    awayGoals: 3,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final score (BBC Sport FT; FWP FT). No red cards on FWP vidiprinter / FotMob. */
+    id: '2026-12-28-dag-mai',
+    utcDate: '2026-12-28T15:00:00Z',
+    homeTeam: { name: 'Dagenham & Redbridge', tla: 'DAG' },
+    awayTeam: { name: 'Maidstone United', tla: 'MAI' },
+    homeGoals: 0,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final score (BBC Sport FT; FWP FT). No red cards on Farnham Herald / FWP vidiprinter. */
+    id: '2026-12-28-fnh-dor',
+    utcDate: '2026-12-28T15:00:00Z',
+    homeTeam: { name: 'Farnham Town', tla: 'FNH' },
+    awayTeam: { name: 'Dorking Wanderers', tla: 'DOR' },
+    homeGoals: 0,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final score (BBC Sport FT; FWP FT). No red cards on FWP vidiprinter. */
+    id: '2026-12-28-hor-ton',
+    utcDate: '2026-12-28T15:00:00Z',
+    homeTeam: { name: 'Horsham', tla: 'HOR' },
+    awayTeam: { name: 'Tonbridge Angels', tla: 'TON' },
+    homeGoals: 2,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final score (BBC Sport FT; FWP FT). Red cards from FWP vidiprinter / Lancashire Post: Hogan. */
+    id: '2026-12-28-mor-mar',
+    utcDate: '2026-12-28T15:00:00Z',
+    homeTeam: { name: 'Morecambe', tla: 'MOR' },
+    awayTeam: { name: 'Marine', tla: 'MAR' },
+    homeGoals: 3,
+    awayGoals: 3,
+    homeRedCards: 1,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final score (BBC Sport FT; FWP FT). No red cards on Flashscore match events / FWP vidiprinter. */
+    id: '2026-12-28-sca-wrk',
+    utcDate: '2026-12-28T15:00:00Z',
+    homeTeam: { name: 'Scarborough Athletic', tla: 'SCA' },
+    awayTeam: { name: 'Worksop Town', tla: 'WRK' },
+    homeGoals: 0,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final score (BBC Sport FT; FWP FT). No red cards on NileScore / FWP vidiprinter. */
+    id: '2026-12-28-spe-heb',
+    utcDate: '2026-12-28T15:00:00Z',
+    homeTeam: { name: 'Spennymoor Town', tla: 'SPE' },
+    awayTeam: { name: 'Hebburn Town', tla: 'HEB' },
+    homeGoals: 1,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final score (BBC Sport FT; FWP FT). No red cards on FWP vidiprinter. */
+    id: '2026-12-28-tel-mac',
+    utcDate: '2026-12-28T15:00:00Z',
+    homeTeam: { name: 'AFC Telford United', tla: 'TEL' },
+    awayTeam: { name: 'Macclesfield', tla: 'MAC' },
+    homeGoals: 0,
+    awayGoals: 3,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final score (BBC Sport FT; FWP FT). No red cards on BBC match report / FWP vidiprinter. */
+    id: '2026-12-28-wsm-tru',
+    utcDate: '2026-12-28T15:00:00Z',
+    homeTeam: { name: 'Weston-super-Mare', tla: 'WSM' },
+    awayTeam: { name: 'Truro City', tla: 'TRU' },
+    homeGoals: 2,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
   },
 ];
 
