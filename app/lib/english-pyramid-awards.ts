@@ -62,18 +62,19 @@ export const SWEEPSTAKE_AWARDS_CONFIG: readonly SweepstakeAwardConfig[] = [
   },
   {
     id: 'incredible-passion',
-    title: 'Incredible Passion',
-    shortTitle: 'Incredible Passion',
+    title: 'The Incredible Passion Award',
+    shortTitle: 'The Incredible Passion Award',
     emoji: '🥾',
     statLabel: 'Honorary',
     kind: 'honorary',
     winnerPlayerId: 'chris',
     description:
-      'The stewards have convened, slightly concussed, to honour a piece of defending that left the pitch, the dressing room, and the payroll in the same afternoon.\n\n' +
-      'On Monday, Worthing beat Aldershot 3-1. In the second half Tyrese Dyce went through Charley Kendall with a challenge high enough to need planning permission. The referee showed red. Worthing arrived in a pack. Dyce had already seen red against Forest Green on 5 December. This was the sequel, and Aldershot watched it and decided a ban was too gentle.\n\n' +
-      'They sacked him the next day. Contract gone. Immediate effect. Nineteen appearances, two assists, and a leaving present shaped like a P45. The club statement was polite. The tackle was a public order incident with studs.\n\n' +
-      'Chris, Aldershot belong to Saka Potatoes. Other managers collect clean sheets. You collect a left-back so full of feeling that his own club had to fire him to make the feeling stop. Sent off, then sacked, for passion loud enough that a National League Monday turned into a leaving do. That is incredible passion. The rest of you are just playing football.\n\n' +
-      'This award does not move the table. The ledger already counted the red. What the ledger cannot count is the follow-through. Chris, frame it. Then warn the next left-back that enthusiasm has a notice period of about twelve hours.',
+      "Chris, do sit down. It's about your left-back, or to use the more accurate term, your former left-back.\n\n" +
+      "On Monday, Aldershot were on their way to a 3-1 defeat at Worthing when Tyrese Dyce decided that somebody had to show some feeling. Unfortunately he showed it to Charley Kendall, with his boot, at roughly the height you'd hang a picture. Charley had made no such request. The referee produced a red card at tremendous speed, and several Worthing players jogged over to offer some free and frank advice.\n\n" +
+      "This wasn't Tyrese's first early bath, either. He'd already been sent off against Forest Green on 5 December, so by now he presumably had a favourite shower.\n\n" +
+      "Most clubs would have let him serve his ban and think about what he'd done. Aldershot did the thinking for him, at remarkable speed, and by Tuesday had torn up his contract. There are yoghurts with a longer shelf life than his future at that club after full time. He leaves with 19 appearances, two assists and, one assumes, a bin bag containing his flip-flops.\n\n" +
+      'And so, Chris, this trophy is yours. Other managers in the league have players who score, players who defend and players who are still employed on Wednesday. You went a different way. You found a man with so much passion that there was no legal way to keep it in the building.\n\n' +
+      'It earns you no extra points, sadly. Put it on the mantelpiece anyway, and maybe have a quiet word with the rest of your defence about indoor enthusiasm.',
   },
   {
     id: 'days-at-top',

@@ -97,10 +97,12 @@ describe('computeSweepstakeAwards', () => {
     expect(passion).toBeDefined();
     expect(passion!.winners.map((winner) => winner.id)).toEqual(['chris']);
     expect(passion!.kind).toBe('honorary');
-    expect(passion!.description).toMatch(/incredible passion/i);
+    expect(passion!.title).toBe('The Incredible Passion Award');
+    expect(passion!.description).toContain('former left-back');
     expect(passion!.description).toContain('Chris');
     expect(passion!.description).toContain('Tyrese Dyce');
     expect(passion!.description).toContain('Aldershot');
+    expect(passion!.description).toContain('mantelpiece');
     expect(passion!.description).not.toMatch(/[—–]/);
   });
 
