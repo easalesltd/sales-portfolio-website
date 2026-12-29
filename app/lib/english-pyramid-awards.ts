@@ -186,6 +186,10 @@ export const SWEEPSTAKE_AWARDS_CONFIG: readonly SweepstakeAwardConfig[] = [
   },
 ];
 
+function isHonoraryAwardId(id: SweepstakeAwardId): id is SweepstakeHonoraryAwardId {
+  return id === 'sexiest-slut-drop' || id === 'incredible-passion';
+}
+
 function increment(map: Map<string, number>, ids: string[], amount = 1) {
   for (const id of ids) {
     map.set(id, (map.get(id) || 0) + amount);
@@ -396,7 +400,7 @@ export function computeSweepstakeAwards(
   };
 
   return SWEEPSTAKE_AWARDS_CONFIG.flatMap((award) => {
-    if (award.kind === 'honorary' || award.id === 'sexiest-slut-drop') {
+    if (award.kind === 'honorary' || isHonoraryAwardId(award.id)) {
       const winner = standings.find((player) => player.id === award.winnerPlayerId);
       if (!winner) return [];
       return [{ ...award, value: 1, winners: [winner] }];
