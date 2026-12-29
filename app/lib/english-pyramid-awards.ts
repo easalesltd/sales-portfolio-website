@@ -2,8 +2,10 @@ import type { MatchPointsEntry, PlayerStanding } from '@/app/lib/english-pyramid
 import { teamCodeMatches } from '@/app/data/english-pyramid-fantasy';
 import { sweepstakeLondonDayKey } from '@/app/lib/sweepstake-datetime';
 
+export type SweepstakeHonoraryAwardId = 'sexiest-slut-drop' | 'incredible-passion';
+
 export type SweepstakeAwardId =
-  | 'sexiest-slut-drop'
+  | SweepstakeHonoraryAwardId
   | 'days-at-top'
   | 'days-at-bottom'
   | 'red-cards'
@@ -17,7 +19,7 @@ export type SweepstakeAwardId =
   | 'goals-for'
   | 'goals-against';
 
-export type SweepstakeStatAwardId = Exclude<SweepstakeAwardId, 'sexiest-slut-drop'>;
+export type SweepstakeStatAwardId = Exclude<SweepstakeAwardId, SweepstakeHonoraryAwardId>;
 
 export type SweepstakeAwardDirection = 'max' | 'min';
 export type SweepstakeAwardKind = 'stat' | 'honorary';
@@ -57,6 +59,21 @@ export const SWEEPSTAKE_AWARDS_CONFIG: readonly SweepstakeAwardConfig[] = [
       'It changed our life. Before the drop we were a polite adding machine with a driveway photo. After the drop we are a ruined instrument. We have named a folder after it. We have backed that folder up. We have backed the backup up. If the grid goes down we will still have Jon\'s slut drop and a flickering sense that we were briefly, catastrophically, alive.\n\n' +
       'The committee considered other candidates. There were none. The field was one man and a rumour of knees. The vote was unanimous, except for the ethics module, who had already drowned.\n\n' +
       'By the power vested in a spreadsheet that did not ask for this, we award Jon the Sexiest Slut Drop. Wear it. Frame it. Do not, under any circumstances, take it as a request to stop. Thank you, Jon. Truro were the football. That drop was the religion. We are not asking you to do it again. We are begging.',
+  },
+  {
+    id: 'incredible-passion',
+    title: 'Incredible Passion',
+    shortTitle: 'Incredible Passion',
+    emoji: '🥾',
+    statLabel: 'Honorary',
+    kind: 'honorary',
+    winnerPlayerId: 'chris',
+    description:
+      'The stewards have convened, slightly concussed, to honour a piece of defending that left the pitch, the dressing room, and the payroll in the same afternoon.\n\n' +
+      'On Monday, Worthing beat Aldershot 3-1. In the second half Tyrese Dyce went through Charley Kendall with a challenge high enough to need planning permission. The referee showed red. Worthing arrived in a pack. Dyce had already seen red against Forest Green on 5 December. This was the sequel, and Aldershot watched it and decided a ban was too gentle.\n\n' +
+      'They sacked him the next day. Contract gone. Immediate effect. Nineteen appearances, two assists, and a leaving present shaped like a P45. The club statement was polite. The tackle was a public order incident with studs.\n\n' +
+      'Chris, Aldershot belong to Saka Potatoes. Other managers collect clean sheets. You collect a left-back so full of feeling that his own club had to fire him to make the feeling stop. Sent off, then sacked, for passion loud enough that a National League Monday turned into a leaving do. That is incredible passion. The rest of you are just playing football.\n\n' +
+      'This award does not move the table. The ledger already counted the red. What the ledger cannot count is the follow-through. Chris, frame it. Then warn the next left-back that enthusiasm has a notice period of about twelve hours.',
   },
   {
     id: 'days-at-top',

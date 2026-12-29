@@ -61,9 +61,10 @@ const tom = standing({ id: 'tom', name: 'Tom', teams: ['CHE'], redCards: 1, loss
 const alex = standing({ id: 'alex', name: 'Alex', teamName: 'Alex FC', teams: ['LIV'], redCards: 0, losses: 4, draws: 5, goalsFor: 8, goalsAgainst: 11 });
 
 describe('computeSweepstakeAwards', () => {
-  it('returns one result per award config when the honorary winner is in the field', () => {
+  it('returns one result per award config when the honorary winners are in the field', () => {
     const jon = standing({ id: 'jon', name: 'Jon', teamName: 'You Can Leif Your Hat On FC', teams: ['CHE'] });
-    const awards = computeSweepstakeAwards([dan, tom, alex, jon], []);
+    const chris = standing({ id: 'chris', name: 'Chris', teamName: 'Saka Potatoes', teams: ['ALD'] });
+    const awards = computeSweepstakeAwards([dan, tom, alex, jon, chris], []);
     expect(awards.map((award) => award.id)).toEqual(SWEEPSTAKE_AWARDS_CONFIG.map((award) => award.id));
   });
 
@@ -82,6 +83,25 @@ describe('computeSweepstakeAwards', () => {
     expect(drop!.description).toMatch(/slut drop/i);
     expect(drop!.description).toContain('Jon');
     expect(drop!.description).not.toMatch(/[—–]/);
+  });
+
+  it('hides Incredible Passion unless Chris is in the field', () => {
+    const awards = computeSweepstakeAwards([dan, tom, alex], []);
+    expect(awards.map((award) => award.id)).not.toContain('incredible-passion');
+  });
+
+  it('awards Incredible Passion to Chris for the Aldershot sacking, with no dashes', () => {
+    const chris = standing({ id: 'chris', name: 'Chris', teamName: 'Saka Potatoes', teams: ['ALD'] });
+    const awards = computeSweepstakeAwards([dan, tom, alex, chris], []);
+    const passion = awards.find((award) => award.id === 'incredible-passion');
+    expect(passion).toBeDefined();
+    expect(passion!.winners.map((winner) => winner.id)).toEqual(['chris']);
+    expect(passion!.kind).toBe('honorary');
+    expect(passion!.description).toMatch(/incredible passion/i);
+    expect(passion!.description).toContain('Chris');
+    expect(passion!.description).toContain('Tyrese Dyce');
+    expect(passion!.description).toContain('Aldershot');
+    expect(passion!.description).not.toMatch(/[—–]/);
   });
 
   it('leaves max awards empty when every stat is zero, but least-reds still has a winner', () => {
