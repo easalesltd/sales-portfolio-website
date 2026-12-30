@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Tuesday night was a proper fucking mess, and then South Shields turned up after the rest of the country had already gone to bed. ESPN could not find the North East if you stapled a postcode to its forehead.\n\nJon is still top on 619, which is disgusting given Oxford United got turned over 2-1 at Bromley, Portsmouth leaked 4-2 at Millwall, Newport County and Salford City both served 0-0 sludge, and Birmingham City lost 4-3 at home to Cardiff. Stockport County at least nicked a 1-1 with Huddersfield and two reds, because Jon farms points out of chaos like a rat in a Greggs bin.\n\nScott is two points back on 617 after Hull City got spanked 5-0 by Leeds, Burton Albion lost 4-1 at Barnsley, Crawley went 3-0 at Colchester, Bolton lost 3-2 at Middlesbrough, Chesterfield lost 2-1 at Walsall, and Wolves bored the arse off Watford in a 0-0. Luton Town winning 3-1 at AFC Wimbledon was the one grown-up away day. Then Darlington lost 2-1 at South Shields and Scott collected a fat zero. Objection overruled, you daft sod.\n\nChris on 594 had Forest Green smash Solihull 6-0, Wednesday hammer Mansfield 5-0, and West Ham win 3-0 at Southampton. Lincoln, Barnet, Cheltenham and AFC Wimbledon still turned up looking like a wet paper bag in a pub car park.\n\nBen is on 578 after Grimsby beat Oldham 2-1, Middlesbrough edged Bolton 3-2, and Cardiff nicked 4-3 at Birmingham. Huddersfield, Notts County and Fleetwood all drew, which is the football equivalent of a damp handshake and a muttered alright.\n\nAsh finally got South Shields over the line 2-1 against Darlington, plus 3, and now sits on 532. Preston winning 6-0 at West Brom and MK Dons winning 2-1 at Plymouth were the other adult results. Orient, Wealdstone and York all drew, Shrewsbury played a 0-0, and Southampton lost 3-0 to West Ham. One club doing a job, the rest pissing about on the touchline.\n\nNest on 497 had Leeds smash Hull 5-0 and Blackburn win 1-0 at Wrexham. Bromley beat Oxford 2-1. Accrington drew 3-3 with Rotherham, Sheffield United and Leicester both drew, and Bristol Rovers lost 1-0 at Port Vale. Nest is still hanging around like a fart in a Tesla.\n\nDave is last on 473. Burnley 1-0 Lincoln, Cambridge 1-0 Doncaster, Port Vale 1-0 Bristol Rovers, then City and Everton served a 0-0, Tranmere lost at Crewe, Charlton lost at Norwich, and Plymouth lost 2-1 at home to MK Dons. Creamy Creamers my arse.\n\nTable: Jon 619, Scott 617, Chris 594, Ben 578, Ash 532, Nest 497, Dave 473.';
+  'Jon\'s Fulham lost 2-1 at home to Arsenal. No win points, net zero. Then Chelsea won 4-0 at Ipswich. Plus 4 for the away win, plus 1 for the clean sheet, plus 1 for three or more, net plus 6. Jon is on 625.\n\nScott\'s Arsenal won 2-1 at Fulham. Plus 4 for the away win, net plus 4. Scott is on 621.\n\nChris\'s Palace lost 2-0 at home to Bournemouth. No win points, net zero. Then Newcastle drew 2-2 with Forest. Plus 1 for the draw, plus 1 for the red, net plus 2. Chris is on 596.\n\nBen\'s Coventry City lost 3-1 at home to Brentford. No win points, minus 1 for leaking three, plus 1 for the red, net zero. Ben is on 578.\n\nAsh\'s United and Sunderland played each other and finished 2-0. Plus 3 for the home win, plus 1 for the clean sheet for one, no win points for the other. Ash is on 536.\n\nDave\'s Ipswich lost 4-0 at home to Chelsea. No win points, minus 1 for leaking three, net minus 1. Dave is on 472.\n\nTable: Jon 625, Scott 621, Chris 596, Ben 578, Ash 536, Nest 497, Dave 472.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -18045,6 +18045,72 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayTeam: { name: 'Darlington', tla: 'DAR' },
     homeGoals: 2,
     awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-30-cov-bre',
+    utcDate: '2026-12-30T19:30Z',
+    homeTeam: { name: 'Coventry City', tla: 'COV' },
+    awayTeam: { name: 'Brentford', tla: 'BRE' },
+    homeGoals: 1,
+    awayGoals: 3,
+    homeRedCards: 1,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-30-cry-bou',
+    utcDate: '2026-12-30T19:30Z',
+    homeTeam: { name: 'Crystal Palace', tla: 'CRY' },
+    awayTeam: { name: 'AFC Bournemouth', tla: 'BOU' },
+    homeGoals: 0,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-30-ful-ars',
+    utcDate: '2026-12-30T19:30Z',
+    homeTeam: { name: 'Fulham', tla: 'FUL' },
+    awayTeam: { name: 'Arsenal', tla: 'ARS' },
+    homeGoals: 1,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-30-mun-sun',
+    utcDate: '2026-12-30T19:30Z',
+    homeTeam: { name: 'Manchester United', tla: 'MUN' },
+    awayTeam: { name: 'Sunderland', tla: 'SUN' },
+    homeGoals: 2,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-30-new-nfo',
+    utcDate: '2026-12-30T19:30Z',
+    homeTeam: { name: 'Newcastle United', tla: 'NEW' },
+    awayTeam: { name: 'Nottingham Forest', tla: 'NFO' },
+    homeGoals: 2,
+    awayGoals: 2,
+    homeRedCards: 1,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-30-ips-che',
+    utcDate: '2026-12-30T20:15Z',
+    homeTeam: { name: 'Ipswich Town', tla: 'IPS' },
+    awayTeam: { name: 'Chelsea', tla: 'CHE' },
+    homeGoals: 0,
+    awayGoals: 4,
     homeRedCards: 0,
     awayRedCards: 0,
   },
