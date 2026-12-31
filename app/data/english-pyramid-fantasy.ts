@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Jon\'s Fulham lost 2-1 at home to Arsenal. No win points, net zero. Then Chelsea won 4-0 at Ipswich. Plus 4 for the away win, plus 1 for the clean sheet, plus 1 for three or more, net plus 6. Jon is on 625.\n\nScott\'s Arsenal won 2-1 at Fulham. Plus 4 for the away win, net plus 4. Scott is on 621.\n\nChris\'s Palace lost 2-0 at home to Bournemouth. No win points, net zero. Then Newcastle drew 2-2 with Forest. Plus 1 for the draw, plus 1 for the red, net plus 2. Chris is on 596.\n\nBen\'s Coventry City lost 3-1 at home to Brentford. No win points, minus 1 for leaking three, plus 1 for the red, net zero. Ben is on 578.\n\nAsh\'s United and Sunderland played each other and finished 2-0. Plus 3 for the home win, plus 1 for the clean sheet for one, no win points for the other. Ash is on 536.\n\nDave\'s Ipswich lost 4-0 at home to Chelsea. No win points, minus 1 for leaking three, net minus 1. Dave is on 472.\n\nTable: Jon 625, Scott 621, Chris 596, Ben 578, Ash 536, Nest 497, Dave 472.';
+  'Jon\'s Fulham lost 2-1 at home to Arsenal. No win points, net zero. Then Chelsea won 4-0 at Ipswich. Plus 4 for the away win, plus 1 for the clean sheet, plus 1 for three or more, net plus 6. Jon is on 625.\n\nScott\'s Arsenal won 2-1 at Fulham. Plus 4 for the away win, net plus 4. Scott is on 621.\n\nChris\'s Palace lost 2-0 at home to Bournemouth. No win points, net zero. Then Newcastle drew 2-2 with Forest. Plus 1 for the draw, plus 1 for the red, net plus 2. Chris is on 596.\n\nBen\'s Coventry City lost 3-1 at home to Brentford. No win points, minus 1 for leaking three, plus 1 for the red, net zero. Then Liverpool won 5-2 at Villa. Plus 4 for the away win, plus 1 for three or more, net plus 5. Ben is on 583.\n\nAsh\'s United and Sunderland played each other and finished 2-0. Plus 3 for the home win, plus 1 for the clean sheet for one, no win points for the other. Ash is on 536.\n\nNest\'s Villa lost 5-2 at home to Liverpool. No win points, minus 1 for leaking three, plus 1 for the red, net zero. Nest is on 497.\n\nDave\'s Ipswich lost 4-0 at home to Chelsea. No win points, minus 1 for leaking three, net minus 1. Dave is on 472.\n\nTable: Jon 625, Scott 621, Chris 596, Ben 583, Ash 536, Nest 497, Dave 472.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -18112,6 +18112,17 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     homeGoals: 0,
     awayGoals: 4,
     homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2026-12-30-avl-liv',
+    utcDate: '2026-12-30T20:15Z',
+    homeTeam: { name: 'Aston Villa', tla: 'AVL' },
+    awayTeam: { name: 'Liverpool', tla: 'LIV' },
+    homeGoals: 2,
+    awayGoals: 5,
+    homeRedCards: 1,
     awayRedCards: 0,
   },
 ];
