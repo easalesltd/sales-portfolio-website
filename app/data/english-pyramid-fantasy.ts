@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'That is 2026 done, you lot. Twenty-six goals across seven Premier League games, and the late kick-off at Villa Park was a full-blown arson.\n\nNest closes the year stuck on 497. Aston Villa were 2-0 up on Liverpool inside half an hour, then Tyrone Mings got himself sent off and Villa shipped five without reply. Losing 5-2 from there is like winning the raffle and setting fire to the hamper. The red card paid for the thrashing, so Nest broke even. Heroic accounting.\n\nBen takes those five points and climbs to 583. Five different Liverpool scorers, with Lewis Koumas and Florian Wirtz adding the late ones for pure spite. Earlier Coventry lost 3-1 at home to Brentford and Frank Onyeka walked too. Mulletman FC in one evening: absolute shite up front, glorious at the back.\n\nJon will see in the new year top on 625, the smug bastard. Fulham led Arsenal and still lost 2-1 at home, so Chelsea went to Ipswich and mugged Dave for the full six. 4-0, clean sheet, and Moises Caicedo scoring twice. Jon now has a four-point cushion built entirely on another man\'s misery.\n\nScott is on 621 after Arsenal\'s comeback at Fulham. Christos Tzolis won it before half-time and Arsenal spent the second half guarding that lead like the last Rolo in the tin. Four points, and somehow further behind than when he woke up. Win the battle, lose ground. Fucking typical.\n\nChris shuffles to 596. Harvey Barnes had Newcastle 2-0 up on Forest inside 20 minutes, Forest hauled it back to 2-2, and Dan Burn got sent off in stoppage time. Half of Chris\'s night came from a dismissal. Crystal Palace lost 2-0 at home to Bournemouth, a club none of us even owns. The Incredible Passion Award winner, undone by a free agent.\n\nAsh reaches 536 by playing himself. Manchester United beat Sunderland 2-0, Marcus Rashford scored after two minutes, and Ash had to celebrate and mourn in the same breath. Four points for FC Cajuicey from a private wank at Old Trafford.\n\nDave finishes 2026 rock bottom on 472, one worse off than on Tuesday. Ipswich getting battered 4-0 at home by Chelsea was the only result all night that left anybody worse off. The rest of us made resolutions. Dave has already broken his and it is still December.\n\nScott opens 2027 with Wolves at Millwall at half twelve on New Year\'s Day. Good luck finding the telly, you hungover twats.\n\nTable: Jon 625, Scott 621, Chris 596, Ben 583, Ash 536, Nest 497, Dave 472.';
+  'Scott\'s Wolves lost 2-0 at Millwall. No win points, net zero. Scott is on 621.\n\nJon still leads on 625 without a club kicking a ball. Dave is still last on 472.\n\nTable: Jon 625, Scott 621, Chris 596, Ben 583, Ash 536, Nest 497, Dave 472.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -18123,6 +18123,17 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     homeGoals: 2,
     awayGoals: 5,
     homeRedCards: 1,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-01-mil-wol',
+    utcDate: '2027-01-01T12:30Z',
+    homeTeam: { name: 'Millwall', tla: 'MIL' },
+    awayTeam: { name: 'Wolverhampton Wanderers', tla: 'WOL' },
+    homeGoals: 2,
+    awayGoals: 0,
+    homeRedCards: 0,
     awayRedCards: 0,
   },
 ];
