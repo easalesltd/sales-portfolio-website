@@ -18137,7 +18137,7 @@ export type EnglishPyramidFixture = {
   postponed?: boolean;
 };
 
-/** Sweepstake fixtures for all 98 clubs (PL → NL South; title + survival drafts). ESPN covers PL→NL; NL North/South from Football Web Pages. League matches only — cup ties excluded. Fetched 2026-12-27 via npm run english-pyramid:fetch-fixtures. */
+/** Sweepstake fixtures for all 98 clubs (PL → NL South; title + survival drafts). ESPN covers PL→NL; NL North/South from Football Web Pages. League matches only — cup ties excluded. Fetched 2027-01-01 via npm run english-pyramid:fetch-fixtures. */
 export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
   {
     id: '2026-08-08-bil-dov',
@@ -26230,14 +26230,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Billericay Town', tla: 'BIL' },
   },
   {
-    id: '2026-12-15-brw-fgr',
-    utcDate: '2026-12-15T19:45Z',
-    homeTeam: { name: 'Barrow', tla: 'BRW' },
-    awayTeam: { name: 'Forest Green Rovers', tla: 'FGR' },
-    /** League match postponed — no ledger result until it is rearranged. */
-    postponed: true,
-  },
-  {
     id: '2026-12-15-bsl-mkd',
     utcDate: '2026-12-15T19:45Z',
     homeTeam: { name: 'Barnsley', tla: 'BSL' },
@@ -26374,14 +26366,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2026-12-19T15:00:00Z',
     homeTeam: { name: 'Darlington', tla: 'DAR' },
     awayTeam: { name: 'Bedford Town', tla: 'BED' },
-  },
-  {
-    id: '2026-12-19-fnh-dag',
-    utcDate: '2026-12-19T15:00:00Z',
-    homeTeam: { name: 'Farnham Town', tla: 'FNH' },
-    awayTeam: { name: 'Dagenham & Redbridge', tla: 'DAG' },
-    /** League match postponed — no ledger result until it is rearranged. */
-    postponed: true,
   },
   {
     id: '2026-12-19-heb-brk',
@@ -27628,6 +27612,8 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-01-01T15:00Z',
     homeTeam: { name: 'Swindon Town', tla: 'SWI' },
     awayTeam: { name: 'Crawley Town', tla: 'CRA' },
+    /** League match postponed — no ledger result until it is rearranged. */
+    postponed: true,
   },
   {
     id: '2027-01-01-wal-cht',
@@ -28182,14 +28168,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Buxton', tla: 'BUX' },
   },
   {
-    id: '2027-01-09-bra-bro',
-    utcDate: '2027-01-09T15:00Z',
-    homeTeam: { name: 'Bradford City', tla: 'BRA' },
-    awayTeam: { name: 'Bromley', tla: 'BRO' },
-    /** League match postponed — no ledger result until it is rearranged. */
-    postponed: true,
-  },
-  {
     id: '2027-01-09-brst-rch',
     utcDate: '2027-01-09T15:00Z',
     homeTeam: { name: 'Bristol Rovers', tla: 'BRST' },
@@ -28248,26 +28226,10 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     postponed: true,
   },
   {
-    id: '2027-01-09-mnf-ply',
-    utcDate: '2027-01-09T15:00Z',
-    homeTeam: { name: 'Mansfield Town', tla: 'MNF' },
-    awayTeam: { name: 'Plymouth Argyle', tla: 'PLY' },
-    /** League match postponed — no ledger result until it is rearranged. */
-    postponed: true,
-  },
-  {
     id: '2027-01-09-nco-ley',
     utcDate: '2027-01-09T15:00Z',
     homeTeam: { name: 'Notts County', tla: 'NCO' },
     awayTeam: { name: 'Leyton Orient', tla: 'LEY' },
-    /** League match postponed — no ledger result until it is rearranged. */
-    postponed: true,
-  },
-  {
-    id: '2027-01-09-sal-cax',
-    utcDate: '2027-01-09T15:00Z',
-    homeTeam: { name: 'Salford City', tla: 'SAL' },
-    awayTeam: { name: 'Crewe Alexandra', tla: 'CAX' },
     /** League match postponed — no ledger result until it is rearranged. */
     postponed: true,
   },
@@ -28300,14 +28262,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-01-09T15:00Z',
     homeTeam: { name: 'Yeovil Town', tla: 'YEO' },
     awayTeam: { name: 'Hornchurch', tla: 'HRN' },
-  },
-  {
-    id: '2027-01-09-btn-blp',
-    utcDate: '2027-01-09T20:00Z',
-    homeTeam: { name: 'Burton Albion', tla: 'BTN' },
-    awayTeam: { name: 'Blackpool', tla: 'BLP' },
-    /** League match postponed — no ledger result until it is rearranged. */
-    postponed: true,
   },
   {
     id: '2027-01-12-brk-mor',
@@ -28406,12 +28360,6 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-01-16T12:30Z',
     homeTeam: { name: 'Wolverhampton Wanderers', tla: 'WOL' },
     awayTeam: { name: 'Burnley', tla: 'BUR' },
-  },
-  {
-    id: '2027-01-16-aft-dov',
-    utcDate: '2027-01-16T15:00:00Z',
-    homeTeam: { name: 'AFC Totton', tla: 'AFT' },
-    awayTeam: { name: 'Dover Athletic', tla: 'DOV' },
   },
   {
     id: '2027-01-16-chf-hbo',
@@ -28688,6 +28636,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-01-19T19:45:00Z',
     homeTeam: { name: 'Dover Athletic', tla: 'DOV' },
     awayTeam: { name: 'Billericay Town', tla: 'BIL' },
+  },
+  {
+    id: '2027-01-19-fnh-dag',
+    utcDate: '2027-01-19T19:45:00Z',
+    homeTeam: { name: 'Farnham Town', tla: 'FNH' },
+    awayTeam: { name: 'Dagenham & Redbridge', tla: 'DAG' },
   },
   {
     id: '2027-01-19-hrb-sby',
@@ -29944,6 +29898,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Maidstone United', tla: 'MAI' },
   },
   {
+    id: '2027-02-02-bra-bro',
+    utcDate: '2027-02-02T19:45Z',
+    homeTeam: { name: 'Bradford City', tla: 'BRA' },
+    awayTeam: { name: 'Bromley', tla: 'BRO' },
+  },
+  {
     id: '2027-02-02-lut-cam',
     utcDate: '2027-02-02T19:45Z',
     homeTeam: { name: 'Luton Town', tla: 'LUT' },
@@ -29960,6 +29920,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-02-02T19:45Z',
     homeTeam: { name: 'Walsall', tla: 'WAL' },
     awayTeam: { name: 'Barnet', tla: 'BAR' },
+  },
+  {
+    id: '2027-02-02-btn-blp',
+    utcDate: '2027-02-02T20:00Z',
+    homeTeam: { name: 'Burton Albion', tla: 'BTN' },
+    awayTeam: { name: 'Blackpool', tla: 'BLP' },
   },
   {
     id: '2027-02-05-alt-sol',
@@ -30392,6 +30358,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-02-09T19:30Z',
     homeTeam: { name: 'Hull City', tla: 'HUL' },
     awayTeam: { name: 'Sunderland', tla: 'SUN' },
+  },
+  {
+    id: '2027-02-09-aft-dov',
+    utcDate: '2027-02-09T19:45:00Z',
+    homeTeam: { name: 'AFC Totton', tla: 'AFT' },
+    awayTeam: { name: 'Dover Athletic', tla: 'DOV' },
   },
   {
     id: '2027-02-09-bed-spa',
@@ -31076,6 +31048,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-02-16T19:45Z',
     homeTeam: { name: 'Preston North End', tla: 'PNE' },
     awayTeam: { name: 'Birmingham City', tla: 'BIR' },
+  },
+  {
+    id: '2027-02-16-sal-cax',
+    utcDate: '2027-02-16T19:45Z',
+    homeTeam: { name: 'Salford City', tla: 'SAL' },
+    awayTeam: { name: 'Crewe Alexandra', tla: 'CAX' },
   },
   {
     id: '2027-02-16-scu-brw',
@@ -32176,6 +32154,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     awayTeam: { name: 'Arsenal', tla: 'ARS' },
   },
   {
+    id: '2027-03-02-brw-fgr',
+    utcDate: '2027-03-02T19:00Z',
+    homeTeam: { name: 'Barrow', tla: 'BRW' },
+    awayTeam: { name: 'Forest Green Rovers', tla: 'FGR' },
+  },
+  {
     id: '2027-03-02-hrb-dag',
     utcDate: '2027-03-02T19:45:00Z',
     homeTeam: { name: 'Hampton & Richmond Borough', tla: 'HRB' },
@@ -32222,6 +32206,12 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-03-02T19:45Z',
     homeTeam: { name: 'Milton Keynes Dons', tla: 'MKD' },
     awayTeam: { name: 'Stockport County', tla: 'STP' },
+  },
+  {
+    id: '2027-03-02-mnf-ply',
+    utcDate: '2027-03-02T19:45Z',
+    homeTeam: { name: 'Mansfield Town', tla: 'MNF' },
+    awayTeam: { name: 'Plymouth Argyle', tla: 'PLY' },
   },
   {
     id: '2027-03-02-rot-pvl',
