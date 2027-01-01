@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Happy fucking New Year. Scott sent Wolves to The Den at half twelve and Millwall stuffed them 2-0 before most of us had found our shoes. Mathis Servais scored twice inside 23 minutes, a 25-yarder then a penalty, and Wolves spent the afternoon looking like they left their attacking instincts in last night\'s prosecco. No win points, no reds, net zero. Scott stays glued on 621, four points off the top, watching 2027 start like a wet fart.\n\nJon is still top on 625 without a club kicking a ball. Smug bastard gets New Year\'s Day off while Scott\'s Championship pick gets rinsed by a club none of us even own.\n\nChris on 596, Ben on 583, Ash on 536 and Nest on 497 all sit tight. Their lot are still slogging through the 3pm sludge, so this lunchtime humiliation belongs entirely to Objection Overruled FC.\n\nDave remains last on 472. The Creamy Creamers did not have to play and he is still bottom. That is a special kind of useless.\n\nTable: Jon 625, Scott 621, Chris 596, Ben 583, Ash 536, Nest 497, Dave 472.';
+  'Scott\'s Wolves lost 2-0 at Millwall. No win points, net zero. Then Chesterfield won 2-0 at Rochdale. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Scott is on 626.\n\nDave is still last on 472.\n\nTable: Scott 626, Jon 625, Chris 596, Ben 583, Ash 536, Nest 497, Dave 472.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -18133,6 +18133,17 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayTeam: { name: 'Wolverhampton Wanderers', tla: 'WOL' },
     homeGoals: 2,
     awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-01-rch-chs',
+    utcDate: '2027-01-01T15:00Z',
+    homeTeam: { name: 'Rochdale', tla: 'RCH' },
+    awayTeam: { name: 'Chesterfield', tla: 'CHS' },
+    homeGoals: 0,
+    awayGoals: 2,
     homeRedCards: 0,
     awayRedCards: 0,
   },
