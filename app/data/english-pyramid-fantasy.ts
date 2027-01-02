@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Chris\'s Aldershot Town lost 4-0 at Wealdstone. No win points, minus 1 for leaking three, net minus 1. Chris is on 597.\n\nAsh\'s United lost 4-2 at Brighton. No win points, minus 1 for leaking three, net minus 1. Then Wealdstone beat Aldershot Town 4-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, plus 1 for three or more, net plus 5. Ash is on 551.\n\nJon still leads on 636 without a club kicking a ball. Dave is still last on 474.\n\nTable: Jon 636, Scott 630, Ben 601, Chris 597, Ash 551, Nest 510, Dave 474.';
+  'Jon\'s Salisbury drew 1-1 with Maidenhead United. Plus 1 for the draw, net plus 1. Then Altrincham beat Yeovil Town 3-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Fulham lost 1-0 at Forest. No win points, net zero. Then Stockport County beat Burton Albion 1-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Jon is on 645.\n\nScott\'s Horsham drew 1-1 with Hemel Hempstead Town. Plus 1 for the draw, net plus 1. Then Weston-super-Mare beat Slough Town 4-2 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Arsenal beat Ipswich 2-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Then Boreham Wood lost 3-2 at AFC Fylde. No win points, minus 1 for leaking three, plus 1 for the red, net zero. Then Luton Town lost 3-1 at Plymouth Argyle. No win points, minus 1 for leaking three, net minus 1. Then Burton Albion lost 1-0 at Stockport County. No win points, net zero. Then Hull City won 1-0 at Sunderland. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Kidderminster Harriers lost 2-0 at Worthing. No win points, net zero. Scott is on 643.\n\nBen\'s Dagenham & Redbridge beat Chelmsford City 1-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Then Morecambe beat Hebburn Town 6-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Hebburn Town lost 6-1 at Morecambe. No win points, minus 1 for leaking three, net minus 1. Then Liverpool beat Coventry City 2-1 at home. Plus 3 for the home win, net plus 3. Then Coventry City lost 2-1 at Liverpool. No win points, net zero. Then Tamworth beat Gateshead 5-3 at home. Plus 3 for the home win, plus 1 for three or more, minus 1 for leaking three, net plus 3. Ben is on 614.\n\nChris\'s Aldershot Town lost 4-0 at Wealdstone. No win points, minus 1 for leaking three, net minus 1. Then Chester FC won 5-0 at Scarborough Athletic. Plus 4 for the away win, plus 1 for the clean sheet, plus 1 for three or more, net plus 6. Then Palace drew 4-4 with Brentford. Plus 1 for the draw, plus 1 for three or more, minus 1 for leaking three, net plus 1. Chris is on 604.\n\nAsh\'s United lost 4-2 at Brighton. No win points, minus 1 for leaking three, net minus 1. Then Wealdstone beat Aldershot Town 4-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, plus 1 for three or more, net plus 5. Then Chelmsford City lost 1-0 at Dagenham & Redbridge. No win points, net zero. Then Carlisle United beat Solihull Moors 4-3 at home. Plus 3 for the home win, plus 1 for three or more, minus 1 for leaking three, net plus 3. Then Sunderland lost 1-0 at home to Hull City. No win points, net zero. Ash is on 554.\n\nNest\'s Farnham Town beat Walton & Hersham 3-2 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Southend United lost 1-0 at FC Halifax Town. No win points, net zero. Then Bristol Rovers served up a boring 0-0 against Northampton Town. Minus 1 for the 0-0, net minus 1. Nest is on 513.\n\nDave\'s Walton & Hersham lost 3-2 at Farnham Town. No win points, minus 1 for leaking three, net minus 1. Then Marine lost 5-2 at AFC Telford United. No win points, minus 1 for leaking three, net minus 1. Then Ipswich lost 2-0 at Arsenal. No win points, net zero. Then Cambridge United beat Mansfield Town 1-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Then Plymouth Argyle beat Luton Town 3-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Sutton United lost 3-2 at home to Harrogate Town. No win points, minus 1 for leaking three, net minus 1. Then Scunthorpe United lost 3-2 at Woking. No win points, minus 1 for leaking three, net minus 1. Dave is on 478.\n\nTable: Jon 645, Scott 643, Ben 614, Chris 604, Ash 554, Nest 513, Dave 478.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -18418,6 +18418,289 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     homeTeam: { name: 'Wealdstone', tla: 'WEA' },
     awayTeam: { name: 'Aldershot Town', tla: 'ALD' },
     homeGoals: 4,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
+    id: '2027-01-02-dag-clm',
+    utcDate: '2027-01-02T15:00:00Z',
+    homeTeam: { name: 'Dagenham & Redbridge', tla: 'DAG' },
+    awayTeam: { name: 'Chelmsford City', tla: 'CLM' },
+    homeGoals: 1,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
+  },
+  {
+    /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
+    id: '2027-01-02-fnh-wah',
+    utcDate: '2027-01-02T15:00:00Z',
+    homeTeam: { name: 'Farnham Town', tla: 'FNH' },
+    awayTeam: { name: 'Walton & Hersham', tla: 'WAH' },
+    homeGoals: 3,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
+  },
+  {
+    /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
+    id: '2027-01-02-hor-hem',
+    utcDate: '2027-01-02T15:00:00Z',
+    homeTeam: { name: 'Horsham', tla: 'HOR' },
+    awayTeam: { name: 'Hemel Hempstead Town', tla: 'HEM' },
+    homeGoals: 1,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
+  },
+  {
+    /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
+    id: '2027-01-02-mdh-sby',
+    utcDate: '2027-01-02T15:00:00Z',
+    homeTeam: { name: 'Maidenhead United', tla: 'MDH' },
+    awayTeam: { name: 'Salisbury', tla: 'SBY' },
+    homeGoals: 1,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
+  },
+  {
+    /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
+    id: '2027-01-02-mor-heb',
+    utcDate: '2027-01-02T15:00:00Z',
+    homeTeam: { name: 'Morecambe', tla: 'MOR' },
+    awayTeam: { name: 'Hebburn Town', tla: 'HEB' },
+    homeGoals: 6,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
+  },
+  {
+    /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
+    id: '2027-01-02-sca-chf',
+    utcDate: '2027-01-02T15:00:00Z',
+    homeTeam: { name: 'Scarborough Athletic', tla: 'SCA' },
+    awayTeam: { name: 'Chester FC', tla: 'CHF' },
+    homeGoals: 0,
+    awayGoals: 5,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
+  },
+  {
+    /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
+    id: '2027-01-02-tel-mar',
+    utcDate: '2027-01-02T15:00:00Z',
+    homeTeam: { name: 'AFC Telford United', tla: 'TEL' },
+    awayTeam: { name: 'Marine', tla: 'MAR' },
+    homeGoals: 5,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
+  },
+  {
+    /** Verified final score (Football Web Pages sync). Red cards not verified on FWP — redsUnchecked. */
+    id: '2027-01-02-wsm-slo',
+    utcDate: '2027-01-02T15:00:00Z',
+    homeTeam: { name: 'Weston-super-Mare', tla: 'WSM' },
+    awayTeam: { name: 'Slough Town', tla: 'SLO' },
+    homeGoals: 4,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+    redsUnchecked: true,
+  },
+  {
+    /** Verified final result (ESPN sync). FotMob cross-check unavailable: FotMob request failed (403) for https://www.fotmob.com/api/data/matches?date=20270102 */
+    id: '2027-01-02-alt-yeo',
+    utcDate: '2027-01-02T15:00Z',
+    homeTeam: { name: 'Altrincham', tla: 'ALT' },
+    awayTeam: { name: 'Yeovil Town', tla: 'YEO' },
+    homeGoals: 3,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-02-ars-ips',
+    utcDate: '2027-01-02T15:00Z',
+    homeTeam: { name: 'Arsenal', tla: 'ARS' },
+    awayTeam: { name: 'Ipswich Town', tla: 'IPS' },
+    homeGoals: 2,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-02-bre-cry',
+    utcDate: '2027-01-02T15:00Z',
+    homeTeam: { name: 'Brentford', tla: 'BRE' },
+    awayTeam: { name: 'Crystal Palace', tla: 'CRY' },
+    homeGoals: 4,
+    awayGoals: 4,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-02-cam-mnf',
+    utcDate: '2027-01-02T15:00Z',
+    homeTeam: { name: 'Cambridge United', tla: 'CAM' },
+    awayTeam: { name: 'Mansfield Town', tla: 'MNF' },
+    homeGoals: 1,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). FotMob cross-check unavailable: FotMob request failed (403) for https://www.fotmob.com/api/data/matches?date=20270102 */
+    id: '2027-01-02-car-sol',
+    utcDate: '2027-01-02T15:00Z',
+    homeTeam: { name: 'Carlisle United', tla: 'CAR' },
+    awayTeam: { name: 'Solihull Moors', tla: 'SOL' },
+    homeGoals: 4,
+    awayGoals: 3,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). FotMob cross-check unavailable: FotMob request failed (403) for https://www.fotmob.com/api/data/matches?date=20270102 */
+    id: '2027-01-02-fyl-bore',
+    utcDate: '2027-01-02T15:00Z',
+    homeTeam: { name: 'AFC Fylde', tla: 'FYL' },
+    awayTeam: { name: 'Boreham Wood', tla: 'BORE' },
+    homeGoals: 3,
+    awayGoals: 2,
+    homeRedCards: 1,
+    awayRedCards: 1,
+  },
+  {
+    /** Verified final result (ESPN sync). FotMob cross-check unavailable: FotMob request failed (403) for https://www.fotmob.com/api/data/matches?date=20270102 */
+    id: '2027-01-02-hal-std',
+    utcDate: '2027-01-02T15:00Z',
+    homeTeam: { name: 'FC Halifax Town', tla: 'HAL' },
+    awayTeam: { name: 'Southend United', tla: 'STD' },
+    homeGoals: 1,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-02-liv-cov',
+    utcDate: '2027-01-02T15:00Z',
+    homeTeam: { name: 'Liverpool', tla: 'LIV' },
+    awayTeam: { name: 'Coventry City', tla: 'COV' },
+    homeGoals: 2,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-02-nfo-ful',
+    utcDate: '2027-01-02T15:00Z',
+    homeTeam: { name: 'Nottingham Forest', tla: 'NFO' },
+    awayTeam: { name: 'Fulham', tla: 'FUL' },
+    homeGoals: 1,
+    awayGoals: 0,
+    homeRedCards: 1,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-02-nht-brst',
+    utcDate: '2027-01-02T15:00Z',
+    homeTeam: { name: 'Northampton Town', tla: 'NHT' },
+    awayTeam: { name: 'Bristol Rovers', tla: 'BRST' },
+    homeGoals: 0,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-02-ply-lut',
+    utcDate: '2027-01-02T15:00Z',
+    homeTeam: { name: 'Plymouth Argyle', tla: 'PLY' },
+    awayTeam: { name: 'Luton Town', tla: 'LUT' },
+    homeGoals: 3,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-02-stp-btn',
+    utcDate: '2027-01-02T15:00Z',
+    homeTeam: { name: 'Stockport County', tla: 'STP' },
+    awayTeam: { name: 'Burton Albion', tla: 'BTN' },
+    homeGoals: 1,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-02-sun-hul',
+    utcDate: '2027-01-02T15:00Z',
+    homeTeam: { name: 'Sunderland', tla: 'SUN' },
+    awayTeam: { name: 'Hull City', tla: 'HUL' },
+    homeGoals: 0,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). FotMob cross-check unavailable: FotMob request failed (403) for https://www.fotmob.com/api/data/matches?date=20270102 */
+    id: '2027-01-02-sut-har',
+    utcDate: '2027-01-02T15:00Z',
+    homeTeam: { name: 'Sutton United', tla: 'SUT' },
+    awayTeam: { name: 'Harrogate Town', tla: 'HAR' },
+    homeGoals: 2,
+    awayGoals: 3,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). FotMob cross-check unavailable: FotMob request failed (403) for https://www.fotmob.com/api/data/matches?date=20270102 */
+    id: '2027-01-02-tam-gat',
+    utcDate: '2027-01-02T15:00Z',
+    homeTeam: { name: 'Tamworth', tla: 'TAM' },
+    awayTeam: { name: 'Gateshead', tla: 'GAT' },
+    homeGoals: 5,
+    awayGoals: 3,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). FotMob cross-check unavailable: FotMob request failed (403) for https://www.fotmob.com/api/data/matches?date=20270102 */
+    id: '2027-01-02-wok-scu',
+    utcDate: '2027-01-02T15:00Z',
+    homeTeam: { name: 'Woking', tla: 'WOK' },
+    awayTeam: { name: 'Scunthorpe United', tla: 'SCU' },
+    homeGoals: 3,
+    awayGoals: 2,
+    homeRedCards: 1,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). FotMob cross-check unavailable: FotMob request failed (403) for https://www.fotmob.com/api/data/matches?date=20270102 */
+    id: '2027-01-02-wor-kid',
+    utcDate: '2027-01-02T15:00Z',
+    homeTeam: { name: 'Worthing', tla: 'WOR' },
+    awayTeam: { name: 'Kidderminster Harriers', tla: 'KID' },
+    homeGoals: 2,
     awayGoals: 0,
     homeRedCards: 0,
     awayRedCards: 0,
