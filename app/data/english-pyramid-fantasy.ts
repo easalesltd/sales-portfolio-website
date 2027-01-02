@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Jon\'s Salisbury drew 1-1 with Maidenhead United. Plus 1 for the draw, net plus 1. Then Altrincham beat Yeovil Town 3-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Fulham lost 1-0 at Forest. No win points, net zero. Then Stockport County beat Burton Albion 1-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Jon is on 645.\n\nScott\'s Horsham drew 1-1 with Hemel Hempstead Town. Plus 1 for the draw, net plus 1. Then Weston-super-Mare beat Slough Town 4-2 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Arsenal beat Ipswich 2-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Then Boreham Wood lost 3-2 at AFC Fylde. No win points, minus 1 for leaking three, plus 1 for the red, net zero. Then Luton Town lost 3-1 at Plymouth Argyle. No win points, minus 1 for leaking three, net minus 1. Then Burton Albion lost 1-0 at Stockport County. No win points, net zero. Then Hull City won 1-0 at Sunderland. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Kidderminster Harriers lost 2-0 at Worthing. No win points, net zero. Scott is on 643.\n\nBen\'s Dagenham & Redbridge beat Chelmsford City 1-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Then Morecambe beat Hebburn Town 6-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Hebburn Town lost 6-1 at Morecambe. No win points, minus 1 for leaking three, net minus 1. Then Liverpool beat Coventry City 2-1 at home. Plus 3 for the home win, net plus 3. Then Coventry City lost 2-1 at Liverpool. No win points, net zero. Then Tamworth beat Gateshead 5-3 at home. Plus 3 for the home win, plus 1 for three or more, minus 1 for leaking three, net plus 3. Ben is on 614.\n\nChris\'s Aldershot Town lost 4-0 at Wealdstone. No win points, minus 1 for leaking three, net minus 1. Then Chester FC won 5-0 at Scarborough Athletic. Plus 4 for the away win, plus 1 for the clean sheet, plus 1 for three or more, net plus 6. Then Palace drew 4-4 with Brentford. Plus 1 for the draw, plus 1 for three or more, minus 1 for leaking three, net plus 1. Chris is on 604.\n\nAsh\'s United lost 4-2 at Brighton. No win points, minus 1 for leaking three, net minus 1. Then Wealdstone beat Aldershot Town 4-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, plus 1 for three or more, net plus 5. Then Chelmsford City lost 1-0 at Dagenham & Redbridge. No win points, net zero. Then Carlisle United beat Solihull Moors 4-3 at home. Plus 3 for the home win, plus 1 for three or more, minus 1 for leaking three, net plus 3. Then Sunderland lost 1-0 at home to Hull City. No win points, net zero. Ash is on 554.\n\nNest\'s Farnham Town beat Walton & Hersham 3-2 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Southend United lost 1-0 at FC Halifax Town. No win points, net zero. Then Bristol Rovers served up a boring 0-0 against Northampton Town. Minus 1 for the 0-0, net minus 1. Nest is on 513.\n\nDave\'s Walton & Hersham lost 3-2 at Farnham Town. No win points, minus 1 for leaking three, net minus 1. Then Marine lost 5-2 at AFC Telford United. No win points, minus 1 for leaking three, net minus 1. Then Ipswich lost 2-0 at Arsenal. No win points, net zero. Then Cambridge United beat Mansfield Town 1-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Then Plymouth Argyle beat Luton Town 3-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Sutton United lost 3-2 at home to Harrogate Town. No win points, minus 1 for leaking three, net minus 1. Then Scunthorpe United lost 3-2 at Woking. No win points, minus 1 for leaking three, net minus 1. Dave is on 478.\n\nTable: Jon 645, Scott 643, Ben 614, Chris 604, Ash 554, Nest 513, Dave 478.';
+  'Fucking hell, Saturday afternoon and the non-league froze like a broken Tesla heater. Buxton against Darlington, Chesham against Dorking, Oxford City against King\'s Lynn, Spennymoor against Worksop, South Shields against Radcliffe: all postponed. Five games sat on the sofa while everyone else got on with being shit in the cold.\n\nJon still leads on 649, the smug bastard. Bedford Town beat Brackley 3-2 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Truro City lost 1-0 at AFC Totton, late slap in the face, net zero. Macclesfield lost 2-1 at Hednesford, net zero. Six points clear of Scott and acting like he invented grass.\n\nScott is stuck on 643 because Darlington and Oxford City both got snowed off. No football, no points, still second, still waiting for a thaw like a man outside a closed chippy.\n\nBen is on 615. Dover Athletic lost 1-0 at home to Maidstone, then Fuad Sesay got a red for a late hack. No win points, plus 1 for the red, net plus 1. A consolation point for watching your own lad get sent off. Beautiful.\n\nChris is on 611. Maidstone United won 1-0 at Dover. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Hednesford Town beat Macclesfield 2-1 at home. Plus 3 for the home win, net plus 3. Then Tonbridge Angels lost 3-1 at Hampton. No win points, minus 1 for leaking three, net minus 1. Climbed past nobody. Still fourth. Still Saka Potatoes.\n\nAsh is on 558. AFC Totton beat Truro 1-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Spalding United lost 2-1 at home to Hereford, net zero. South Shields never even kicked off. Tiny bump, still miles off the top four.\n\nNest is on 514. Harborough Town drew 2-2 at Merthyr. Plus 1 for the draw, net plus 1. Buxton and Chesham both postponed, so Nest collected a single pity point and called it a day.\n\nDave is still last on 481. Torquay United beat Farnborough 2-1 at home. Plus 3 for the home win, net plus 3. Worksop sat in the postponed pile. Three points, still the Creamy Creamers at the bottom, still a long way from anyone who looks like they give a shit.\n\nTable: Jon 649, Scott 643, Ben 615, Chris 611, Ash 558, Nest 514, Dave 481.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -18705,6 +18705,94 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     homeRedCards: 0,
     awayRedCards: 0,
   },
+  {
+    /** Verified final result (BBC Sport / Football Web Pages / FotMob). No red cards. */
+    id: '2027-01-02-aft-tru',
+    utcDate: '2027-01-02T15:00:00Z',
+    homeTeam: { name: 'AFC Totton', tla: 'AFT' },
+    awayTeam: { name: 'Truro City', tla: 'TRU' },
+    homeGoals: 1,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (BBC Sport / Football Web Pages / FotMob). Brackley: Kieran Coates 42'. */
+    id: '2027-01-02-bed-brk',
+    utcDate: '2027-01-02T15:00:00Z',
+    homeTeam: { name: 'Bedford Town', tla: 'BED' },
+    awayTeam: { name: 'Brackley Town', tla: 'BRK' },
+    homeGoals: 3,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 1,
+  },
+  {
+    /** Verified final result (BBC Sport / Football Web Pages / FotMob). Dover: Fuad Sesay 79'. */
+    id: '2027-01-02-dov-mai',
+    utcDate: '2027-01-02T15:00:00Z',
+    homeTeam: { name: 'Dover Athletic', tla: 'DOV' },
+    awayTeam: { name: 'Maidstone United', tla: 'MAI' },
+    homeGoals: 0,
+    awayGoals: 1,
+    homeRedCards: 1,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (BBC Sport / Football Web Pages / FotMob). No red cards. */
+    id: '2027-01-02-hed-mac',
+    utcDate: '2027-01-02T15:00:00Z',
+    homeTeam: { name: 'Hednesford Town', tla: 'HED' },
+    awayTeam: { name: 'Macclesfield', tla: 'MAC' },
+    homeGoals: 2,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (BBC Sport / Football Web Pages / FotMob). No red cards. */
+    id: '2027-01-02-hrb-ton',
+    utcDate: '2027-01-02T15:00:00Z',
+    homeTeam: { name: 'Hampton & Richmond Borough', tla: 'HRB' },
+    awayTeam: { name: 'Tonbridge Angels', tla: 'TON' },
+    homeGoals: 3,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (BBC Sport / Football Web Pages / FotMob). No red cards. */
+    id: '2027-01-02-mer-hbo',
+    utcDate: '2027-01-02T15:00:00Z',
+    homeTeam: { name: 'Merthyr Town', tla: 'MER' },
+    awayTeam: { name: 'Harborough Town', tla: 'HBO' },
+    homeGoals: 2,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (BBC Sport / Football Web Pages / FotMob). No red cards. */
+    id: '2027-01-02-spa-her',
+    utcDate: '2027-01-02T15:00:00Z',
+    homeTeam: { name: 'Spalding United', tla: 'SPA' },
+    awayTeam: { name: 'Hereford', tla: 'HER' },
+    homeGoals: 1,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (BBC Sport / Football Web Pages / club report). No red cards. */
+    id: '2027-01-02-tor-far',
+    utcDate: '2027-01-02T15:00:00Z',
+    homeTeam: { name: 'Torquay United', tla: 'TOR' },
+    awayTeam: { name: 'Farnborough', tla: 'FAR' },
+    homeGoals: 2,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
 ];
 
 export type EnglishPyramidFixture = {
@@ -28266,12 +28354,16 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-01-02T15:00:00Z',
     homeTeam: { name: 'Buxton', tla: 'BUX' },
     awayTeam: { name: 'Darlington', tla: 'DAR' },
+    /** BBC Sport, Sky Sports and Football Web Pages marked postponed. */
+    postponed: true,
   },
   {
     id: '2027-01-02-chu-dor',
     utcDate: '2027-01-02T15:00:00Z',
     homeTeam: { name: 'Chesham United', tla: 'CHU' },
     awayTeam: { name: 'Dorking Wanderers', tla: 'DOR' },
+    /** BBC Sport and Football Web Pages marked postponed. */
+    postponed: true,
   },
   {
     id: '2027-01-02-dag-clm',
@@ -28332,6 +28424,8 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-01-02T15:00:00Z',
     homeTeam: { name: 'Oxford City', tla: 'OXC' },
     awayTeam: { name: 'King\'s Lynn Town', tla: 'KLT' },
+    /** BBC Sport, Sky Sports and Football Web Pages marked postponed. */
+    postponed: true,
   },
   {
     id: '2027-01-02-sca-chf',
@@ -28350,12 +28444,16 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-01-02T15:00:00Z',
     homeTeam: { name: 'Spennymoor Town', tla: 'SPE' },
     awayTeam: { name: 'Worksop Town', tla: 'WRK' },
+    /** BBC Sport, Sky Sports and Football Web Pages marked postponed. */
+    postponed: true,
   },
   {
     id: '2027-01-02-ssh-rad',
     utcDate: '2027-01-02T15:00:00Z',
     homeTeam: { name: 'South Shields', tla: 'SSH' },
     awayTeam: { name: 'Radcliffe', tla: 'RAD' },
+    /** BBC Sport, Sky Sports and Football Web Pages marked postponed. */
+    postponed: true,
   },
   {
     id: '2027-01-02-tel-mar',
