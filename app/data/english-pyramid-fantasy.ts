@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Scott\'s Wolves lost 2-0 at Millwall. No win points, net zero. Then Chesterfield won 2-0 at Rochdale. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Scott is on 626.\n\nDave is still last on 472.\n\nTable: Scott 626, Jon 625, Chris 596, Ben 583, Ash 536, Nest 497, Dave 472.';
+  'Jon\'s Birmingham City beat Portsmouth 2-1 at home. Plus 3 for the home win, net plus 3. Then Portsmouth lost 2-1 at Birmingham City. No win points, net zero. Then Oxford United lost 1-0 at Leyton Orient. No win points, net zero. Then Newport County beat Barnet 2-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Then Salford City won 2-1 at York City. Plus 4 for the away win, net plus 4. Jon is on 636.\n\nScott\'s Wolves lost 2-0 at Millwall. No win points, net zero. Then Chesterfield won 2-0 at Rochdale. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Bolton Wanderers won 2-1 at Wrexham. Plus 4 for the away win, net plus 4. Scott is on 630.\n\nBen\'s Notts County won 2-1 at Barnsley. Plus 4 for the away win, net plus 4. Then Grimsby Town beat Tranmere Rovers 3-2 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Middlesbrough beat Preston North End 7-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Then Fleetwood Town won 1-0 at Port Vale. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Huddersfield Town drew 1-1 with Wednesday. Plus 1 for the draw, net plus 1. Then Cardiff City lost 2-1 at Southampton. No win points, net zero. Ben is on 601.\n\nChris\'s West Ham won 2-1 at Bristol City. Plus 4 for the away win, net plus 4. Then Lincoln City lost 3-0 at Norwich City. No win points, minus 1 for leaking three, net minus 1. Then Barnet lost 2-0 at Newport County. No win points, net zero. Then Wednesday drew 1-1 with Huddersfield Town. Plus 1 for the draw, net plus 1. Then Cheltenham Town lost 3-2 at Walsall. No win points, minus 1 for leaking three, net minus 1. Then AFC Wimbledon lost 3-0 at home to Peterborough United. No win points, minus 1 for leaking three, net minus 1. Chris is on 598.\n\nAsh\'s Shrewsbury Town lost 1-0 at Accrington Stanley. No win points, net zero. Then Leyton Orient beat Oxford United 1-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Then Preston North End lost 7-1 at Middlesbrough. No win points, minus 1 for leaking three, net minus 1. Then MK Dons won 1-0 at Reading. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Southampton beat Cardiff City 2-1 at home. Plus 3 for the home win, net plus 3. Then York City lost 2-1 at home to Salford City. No win points, net zero. Ash is on 547.\n\nNest\'s Accrington Stanley beat Shrewsbury Town 1-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, net plus 4. Then Bromley lost 2-1 at home to Stevenage. No win points, net zero. Then Blackburn Rovers drew 1-1 with Derby County. Plus 1 for the draw, net plus 1. Then Leicester won 2-0 at Wycombe Wanderers. Plus 4 for the away win, plus 1 for the clean sheet, net plus 5. Then Sheffield United lost 4-2 at Burnley. No win points, minus 1 for leaking three, net minus 1. Then Leeds United beat Everton 3-1 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Nest is on 510.\n\nDave\'s Tranmere Rovers lost 3-2 at Grimsby Town. No win points, minus 1 for leaking three, net minus 1. Then Port Vale lost 1-0 at home to Fleetwood Town. No win points, net zero. Then Charlton Athletic lost 3-1 at Swansea City. No win points, minus 1 for leaking three, net minus 1. Then Burnley beat Sheffield United 4-2 at home. Plus 3 for the home win, plus 1 for three or more, net plus 4. Dave is on 474.\n\nTable: Jon 636, Scott 630, Ben 601, Chris 598, Ash 547, Nest 510, Dave 474.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -18147,6 +18147,259 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     homeRedCards: 0,
     awayRedCards: 0,
   },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-01-acc-shr',
+    utcDate: '2027-01-01T15:00Z',
+    homeTeam: { name: 'Accrington Stanley', tla: 'ACC' },
+    awayTeam: { name: 'Shrewsbury Town', tla: 'SHR' },
+    homeGoals: 1,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-01-bir-por',
+    utcDate: '2027-01-01T15:00Z',
+    homeTeam: { name: 'Birmingham City', tla: 'BIR' },
+    awayTeam: { name: 'Portsmouth', tla: 'POR' },
+    homeGoals: 2,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-01-brc-whu',
+    utcDate: '2027-01-01T15:00Z',
+    homeTeam: { name: 'Bristol City', tla: 'BRC' },
+    awayTeam: { name: 'West Ham United', tla: 'WHU' },
+    homeGoals: 1,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-01-bro-ste',
+    utcDate: '2027-01-01T15:00Z',
+    homeTeam: { name: 'Bromley', tla: 'BRO' },
+    awayTeam: { name: 'Stevenage', tla: 'STE' },
+    homeGoals: 1,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-01-bsl-nco',
+    utcDate: '2027-01-01T15:00Z',
+    homeTeam: { name: 'Barnsley', tla: 'BSL' },
+    awayTeam: { name: 'Notts County', tla: 'NCO' },
+    homeGoals: 1,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-01-der-blk',
+    utcDate: '2027-01-01T15:00Z',
+    homeTeam: { name: 'Derby County', tla: 'DER' },
+    awayTeam: { name: 'Blackburn Rovers', tla: 'BLK' },
+    homeGoals: 1,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-01-gri-trn',
+    utcDate: '2027-01-01T15:00Z',
+    homeTeam: { name: 'Grimsby Town', tla: 'GRI' },
+    awayTeam: { name: 'Tranmere Rovers', tla: 'TRN' },
+    homeGoals: 3,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-01-ley-oxf',
+    utcDate: '2027-01-01T15:00Z',
+    homeTeam: { name: 'Leyton Orient', tla: 'LEY' },
+    awayTeam: { name: 'Oxford United', tla: 'OXF' },
+    homeGoals: 1,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-01-mid-pne',
+    utcDate: '2027-01-01T15:00Z',
+    homeTeam: { name: 'Middlesbrough', tla: 'MID' },
+    awayTeam: { name: 'Preston North End', tla: 'PNE' },
+    homeGoals: 7,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-01-nor-lin',
+    utcDate: '2027-01-01T15:00Z',
+    homeTeam: { name: 'Norwich City', tla: 'NOR' },
+    awayTeam: { name: 'Lincoln City', tla: 'LIN' },
+    homeGoals: 3,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-01-nwp-bar',
+    utcDate: '2027-01-01T15:00Z',
+    homeTeam: { name: 'Newport County', tla: 'NWP' },
+    awayTeam: { name: 'Barnet', tla: 'BAR' },
+    homeGoals: 2,
+    awayGoals: 0,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-01-pvl-fle',
+    utcDate: '2027-01-01T15:00Z',
+    homeTeam: { name: 'Port Vale', tla: 'PVL' },
+    awayTeam: { name: 'Fleetwood Town', tla: 'FLE' },
+    homeGoals: 0,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-01-rea-mkd',
+    utcDate: '2027-01-01T15:00Z',
+    homeTeam: { name: 'Reading', tla: 'REA' },
+    awayTeam: { name: 'Milton Keynes Dons', tla: 'MKD' },
+    homeGoals: 0,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-01-shw-hud',
+    utcDate: '2027-01-01T15:00Z',
+    homeTeam: { name: 'Sheffield Wednesday', tla: 'SHW' },
+    awayTeam: { name: 'Huddersfield Town', tla: 'HUD' },
+    homeGoals: 1,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-01-sou-cdf',
+    utcDate: '2027-01-01T15:00Z',
+    homeTeam: { name: 'Southampton', tla: 'SOU' },
+    awayTeam: { name: 'Cardiff City', tla: 'CDF' },
+    homeGoals: 2,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-01-swa-cha',
+    utcDate: '2027-01-01T15:00Z',
+    homeTeam: { name: 'Swansea City', tla: 'SWA' },
+    awayTeam: { name: 'Charlton Athletic', tla: 'CHA' },
+    homeGoals: 3,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-01-wal-cht',
+    utcDate: '2027-01-01T15:00Z',
+    homeTeam: { name: 'Walsall', tla: 'WAL' },
+    awayTeam: { name: 'Cheltenham Town', tla: 'CHT' },
+    homeGoals: 3,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-01-wim-pet',
+    utcDate: '2027-01-01T15:00Z',
+    homeTeam: { name: 'AFC Wimbledon', tla: 'WIM' },
+    awayTeam: { name: 'Peterborough United', tla: 'PET' },
+    homeGoals: 0,
+    awayGoals: 3,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-01-wxm-bol',
+    utcDate: '2027-01-01T15:00Z',
+    homeTeam: { name: 'Wrexham', tla: 'WXM' },
+    awayTeam: { name: 'Bolton Wanderers', tla: 'BOL' },
+    homeGoals: 1,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-01-wyc-lei',
+    utcDate: '2027-01-01T15:00Z',
+    homeTeam: { name: 'Wycombe Wanderers', tla: 'WYC' },
+    awayTeam: { name: 'Leicester City', tla: 'LEI' },
+    homeGoals: 0,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-01-yor-sal',
+    utcDate: '2027-01-01T15:00Z',
+    homeTeam: { name: 'York City', tla: 'YOR' },
+    awayTeam: { name: 'Salford City', tla: 'SAL' },
+    homeGoals: 1,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-01-bur-shu',
+    utcDate: '2027-01-01T17:30Z',
+    homeTeam: { name: 'Burnley', tla: 'BUR' },
+    awayTeam: { name: 'Sheffield United', tla: 'SHU' },
+    homeGoals: 4,
+    awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-01-lee-eve',
+    utcDate: '2027-01-01T20:00Z',
+    homeTeam: { name: 'Leeds United', tla: 'LEE' },
+    awayTeam: { name: 'Everton', tla: 'EVE' },
+    homeGoals: 3,
+    awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
 ];
 
 export type EnglishPyramidFixture = {
@@ -27852,6 +28105,8 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-01-02T15:00Z',
     homeTeam: { name: 'Forest Green Rovers', tla: 'FGR' },
     awayTeam: { name: 'Barrow', tla: 'BRW' },
+    /** ESPN marked postponed. */
+    postponed: true,
   },
   {
     id: '2027-01-02-fyl-bore',
@@ -27870,6 +28125,8 @@ export const ENGLISH_PYRAMID_FIXTURES: readonly EnglishPyramidFixture[] = [
     utcDate: '2027-01-02T15:00Z',
     homeTeam: { name: 'Hornchurch', tla: 'HRN' },
     awayTeam: { name: 'Hartlepool United', tla: 'HPL' },
+    /** ESPN marked postponed. */
+    postponed: true,
   },
   {
     id: '2027-01-02-liv-cov',
