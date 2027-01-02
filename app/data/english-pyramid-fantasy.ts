@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'Ash sent Manchester United to Brighton for the 12:30 and got a four-goal kicking. Brighton won 4-2. De Cuyper scored after nine minutes, Struijk then stuffed one past his own keeper, Mbeumo dragged them level twice, and the Seagulls still finished the fucking job. FC Cajuicey get nothing for the defeat and minus 1 for four conceded. Ash drops from 547 to 546. Two clean sheets at Old Trafford, then the first lunchtime of 2027 and United get their arse handed to them on the south coast.\n\nJon is still top on 636 and has not had to peel himself off the sofa. You Can Leif Your Hat On FC can watch Chelsea later and let Ash do the suffering. Scott is second on 630, six off, close enough to smell Jon\'s smugness. Ben is third on 601. Chris is fourth on 598, three behind Mulletman FC and already twitching about the 15:00s.\n\nNest is on 510. Dave is last on 474. The Creamy Creamers sat out the lunchtime kickings and are still stuck to the basement like chewing gum under a cinema seat.\n\nTable: Jon 636, Scott 630, Ben 601, Chris 598, Ash 546, Nest 510, Dave 474.';
+  'Chris\'s Aldershot Town lost 4-0 at Wealdstone. No win points, minus 1 for leaking three, net minus 1. Chris is on 597.\n\nAsh\'s United lost 4-2 at Brighton. No win points, minus 1 for leaking three, net minus 1. Then Wealdstone beat Aldershot Town 4-0 at home. Plus 3 for the home win, plus 1 for the clean sheet, plus 1 for three or more, net plus 5. Ash is on 551.\n\nJon still leads on 636 without a club kicking a ball. Dave is still last on 474.\n\nTable: Jon 636, Scott 630, Ben 601, Chris 597, Ash 551, Nest 510, Dave 474.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -18408,6 +18408,17 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayTeam: { name: 'Manchester United', tla: 'MUN' },
     homeGoals: 4,
     awayGoals: 2,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). FotMob cross-check unavailable: FotMob request failed (403) for https://www.fotmob.com/api/data/matches?date=20270102 */
+    id: '2027-01-02-wea-ald',
+    utcDate: '2027-01-02T13:00Z',
+    homeTeam: { name: 'Wealdstone', tla: 'WEA' },
+    awayTeam: { name: 'Aldershot Town', tla: 'ALD' },
+    homeGoals: 4,
+    awayGoals: 0,
     homeRedCards: 0,
     awayRedCards: 0,
   },
