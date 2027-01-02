@@ -348,7 +348,7 @@ export const ENGLISH_PYRAMID_SWEEPSTAKE_FAIRNESS =
   "Within each division we drafted two bands from August 2026 betting odds. Title band: clubs ranked 1-7 by pre-season outright winner odds. Survival band: the bottom 7 by relegation odds (or longest title shots where markets are thin) - R#1 is the relegation favourite. In every league, the same manager gets title rank k and survival rank k together (Arsenal #1 with Hull R#1, and so on). Draft seats were rotated for the August redraw (offset 3) so the Premier League favourite was not inherited by the same manager as the June draft - everyone still holds exactly one pick at every title rank and every survival rank across the seven rungs. National League North/South ranks use published favourites plus season-preview estimates where bookie boards are thin.";
 
 export const ENGLISH_PYRAMID_FANTASY_DAILY_UPDATE =
-  'New Year\'s Day kicked the hangover square in the bollocks. Jon woke up top and went to bed even more unbearable, now on 636. Birmingham City beat Portsmouth 2-1, Newport County stuffed Barnet 2-0 with a clean sheet, and Salford City nicked 2-1 at York City to go top of League Two. Oxford United lost 1-0 at Orient and Portsmouth got nothing at St Andrew\'s, so You Can Leif Your Hat On FC still banked eleven points while the rest of you were arguing about leftover pigs in blankets.\n\nScott is second on 630 and somehow only six off after Wolves got rinsed 2-0 at Millwall at lunchtime. Chesterfield then won 2-0 at Rochdale, clean sheet, and Bolton Wanderers nicked 2-1 at Wrexham. Objection Overruled FC did the grown-up afternoon work and still looks like the bloke who tidies the kitchen after everyone else has already started the next bottle.\n\nBen vaulted Chris and is third on 601. Middlesbrough hit seven past Preston, Grimsby Town came from 2-0 down to beat Tranmere 3-2, Fleetwood Town won 1-0 at Port Vale, and Notts County nicked 2-1 at Barnsley. Huddersfield drew 1-1 at Wednesday and Cardiff lost 2-1 at Southampton, which is Mulletman FC in one day: fireworks up front, damp socks in the Championship.\n\nChris drops to fourth on 598 after Saka Potatoes spent the afternoon leaking like a cheap paddling pool. West Ham won 2-1 at Bristol City, then Lincoln lost 3-0 at Norwich, Barnet lost 2-0 at Newport, Cheltenham lost 3-2 at Walsall, and AFC Wimbledon lost 3-0 at home to Peterborough. Wednesday\'s 1-1 with Huddersfield is the only reason he is not wearing a bin bag as a coat.\n\nAsh climbs to 547. MK Dons won 1-0 at Reading, Leyton Orient beat Oxford 1-0, Southampton beat Cardiff 2-1, then Preston got hammered 7-1 at Boro, Shrewsbury lost 1-0 at Accrington, and York lost 2-1 at home to Salford. FC Cajuicey collected the useful bits and left the Riverside looking like a crime scene.\n\nNest is on 510. Leeds beat Everton 3-1, Leicester won 2-0 at Wycombe, Accrington nicked 1-0 against Shrewsbury in stoppage time, Blackburn drew 1-1 at Derby, Bromley lost 2-1 at home to Stevenage, and Sheffield United were 2-0 up at Burnley and still lost 4-2. The Pterotractoryls turned a flying start into a punchline before the turkey sandwiches went cold.\n\nDave is still last on 474. Burnley came from 2-0 down to beat Sheffield United 4-2, which is the one decent thing The Creamy Creamers managed. Tranmere were 2-0 up at Grimsby and lost 3-2, Port Vale lost 1-0 at home to Fleetwood, and Charlton lost 3-1 at Swansea. Four clubs, Tranmere throwing away a 2-0 lead, and he is still staring at the bottom like it owes him money.\n\nTable: Jon 636, Scott 630, Ben 601, Chris 598, Ash 547, Nest 510, Dave 474.';
+  'Ash\'s United lost 4-2 at Brighton. No win points, minus 1 for leaking three, net minus 1. Ash is on 546.\n\nJon still leads on 636 without a club kicking a ball. Dave is still last on 474.\n\nTable: Jon 636, Scott 630, Ben 601, Chris 598, Ash 546, Nest 510, Dave 474.';
 
 export type EnglishPyramidOfficialStatement = {
   headline: string;
@@ -18397,6 +18397,17 @@ export const ENGLISH_PYRAMID_MANUAL_MATCHES: readonly EnglishPyramidManualMatch[
     awayTeam: { name: 'Everton', tla: 'EVE' },
     homeGoals: 3,
     awayGoals: 1,
+    homeRedCards: 0,
+    awayRedCards: 0,
+  },
+  {
+    /** Verified final result (ESPN sync). */
+    id: '2027-01-02-bha-mun',
+    utcDate: '2027-01-02T12:30Z',
+    homeTeam: { name: 'Brighton & Hove Albion', tla: 'BHA' },
+    awayTeam: { name: 'Manchester United', tla: 'MUN' },
+    homeGoals: 4,
+    awayGoals: 2,
     homeRedCards: 0,
     awayRedCards: 0,
   },
